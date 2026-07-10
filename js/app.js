@@ -1,54 +1,17 @@
 import {
   ERAS,
+  ERA_INFO,
   POSITIONS,
   POSITION_LABELS,
   PLAYERS,
+  REQUIRED_ERAS,
+  getPlayerSeasonMap,
   getTeamName,
   getPlayersForSpin,
   getRandomSpin,
 } from './data.js';
 import { ratePlayer, rateTeam, normalizeStat } from './ratings.js';
 import { simulateSeason } from './simulation.js';
-
-const REQUIRED_ERAS = ['60s', '70s', '80s', '90s', '2000s', '2010s'];
-
-const ERA_INFO = {
-  '60s': {
-    years: '1960-1970',
-    subtitle: 'THE ORIGINAL SIX',
-    description: 'Lower scoring, bruising hockey. Only six teams. Grinders and two-way players dominated. High defensive intensity, low pacing.',
-  },
-  '70s': {
-    years: '1970-1980',
-    subtitle: 'EXPANSION ERA',
-    description: 'Post-expansion chaos. Scoring rises. The WHA threat pushes player salaries up. Emphasis on toughness and blue-collar play.',
-  },
-  '80s': {
-    years: '1980-1990',
-    subtitle: 'GRETZKY\'S DOMINANCE',
-    description: 'Wide-open hockey. Slap shot reigns. Neutral zone traps begin to emerge. Regional dynasties compete for Cup.',
-  },
-  '90s': {
-    years: '1990-2000',
-    subtitle: 'TRAP ERA',
-    description: 'Neutral zone trap suffocates scoring. Defense rules. Lockout shortens 1994-95 season. Fighting still common.',
-  },
-  '2000s': {
-    years: '2000-2010',
-    subtitle: 'MODERN ERA BEGINS',
-    description: 'Post-lockout rules increase scoring. Hitting remains intense. Skill players flourish. European influence grows.',
-  },
-  '2010s': {
-    years: '2010-2020',
-    subtitle: 'THE ANALYTICS REVOLUTION', // Changed from THREE-POINT LINE HOCKEY
-    description: 'Pace and transition play maximized. Advanced analytics change how teams are built. Depth matters more than ever. Speed over physical size.',
-  },
-  '2020s': {
-    years: '2020-PRESENT',
-    subtitle: 'MODERN SPEED PEAK',
-    description: 'Elite transition game and highly creative, high-scoring offense. Mobile, puck-moving defensemen are vital. Heavy, slow-footed enforcers and stay-at-home defensemen struggle to keep up here.',
-  },
-};
 
 const state = {
   screen: 'home',
@@ -71,6 +34,121 @@ const state = {
 
 let globalEventsBound = false;
 const app = document.getElementById('app');
+const peakSeasonProfileCache = new Map();
+const peakImpactContextCache = new Map();
+const PLAYER_PRIMARY_POS_BY_ID = new Map(PLAYERS.map((player) => [player.id, player.positions ?? []]));
+
+function clampValue(value, min, max) {
+  return Math.max(min, Math.min(max, value));
+}
+
+function seasonStartYear(seasonLabel) {
+  const match = String(seasonLabel ?? '').match(/(\d{4})/);
+  return match ? Number(match[1]) : null;
+}
+
+function getScheduledGamesForSeason(seasonLabel) {
+  const year = seasonStartYear(seasonLabel);
+  if (!year) return 82;
+  if (year <= 1966) return 70;
+  if (year === 1967) return 74;
+  if (year === 1968) return 76;
+  if (year >= 1969 && year <= 1973) return 78;
+  if (year >= 1974 && year <= 1991) return 80;
+  if (year === 1992 || year === 1993) return 84;
+  if (year === 1994) return 48;
+  if (year === 2012) return 48;
+  if (year === 2019) return 70;
+  if (year === 2020) return 56;
+  return 82;
+}
+
+function getImpactContextForEra(era) {
+  if (peakImpactContextCache.has(era)) {
+    return peakImpactContextCache.get(era);
+  }
+
+  const eraSeasonMap = getPlayerSeasonMap(era);
+  const teamGoalsBySeasonTeam = new Map();
+  const teamDefensePmBySeasonTeam = new Map();
+  const maxGoalieGpBySeason = new Map();
+
+  for (const [playerId, rows] of Object.entries(eraSeasonMap)) {
+    const positions = PLAYER_PRIMARY_POS_BY_ID.get(playerId) ?? [];
+    const isGoalie = positions.includes('G');
+    const isDefense = !isGoalie && positions.some((pos) => ['LD', 'RD'].includes(pos));
+
+    for (const row of rows) {
+      const season = row?.season;
+      const team = row?.team;
+      const gp = row?.gp ?? 0;
+      if (!season || !team) continue;
+
+      if (isGoalie) {
+        const maxGp = maxGoalieGpBySeason.get(season) ?? 0;
+        if (gp > maxGp) maxGoalieGpBySeason.set(season, gp);
+        continue;
+      }
+
+      const goals = typeof row.g === 'number' ? row.g : 0;
+      const seasonTeamKey = `${season}|${team}`;
+      teamGoalsBySeasonTeam.set(seasonTeamKey, (teamGoalsBySeasonTeam.get(seasonTeamKey) ?? 0) + goals);
+
+      if (isDefense) {
+        const defenseEntry = teamDefensePmBySeasonTeam.get(seasonTeamKey) ?? { totalPm: 0, count: 0 };
+        defenseEntry.totalPm += typeof row.pm === 'number' ? row.pm : 0;
+        defenseEntry.count += 1;
+        teamDefensePmBySeasonTeam.set(seasonTeamKey, defenseEntry);
+      }
+    }
+  }
+
+  const leagueShareAggregate = new Map();
+  for (const [playerId, rows] of Object.entries(eraSeasonMap)) {
+    const positions = PLAYER_PRIMARY_POS_BY_ID.get(playerId) ?? [];
+    if (positions.includes('G')) continue;
+
+    for (const row of rows) {
+      const season = row?.season;
+      const team = row?.team;
+      const gp = row?.gp ?? 0;
+      if (!season || !team || gp <= 0) continue;
+
+      const seasonTeamKey = `${season}|${team}`;
+      const teamGoals = teamGoalsBySeasonTeam.get(seasonTeamKey) ?? 0;
+      const estimatedTeamPoints = teamGoals * 2.7;
+      if (estimatedTeamPoints <= 0) continue;
+
+      const points = typeof row.pts === 'number' ? row.pts : ((row.g ?? 0) + (row.a ?? 0));
+      const share = points / estimatedTeamPoints;
+
+      const agg = leagueShareAggregate.get(season) ?? { total: 0, count: 0 };
+      agg.total += share;
+      agg.count += 1;
+      leagueShareAggregate.set(season, agg);
+    }
+  }
+
+  const leagueAvgShareBySeason = new Map();
+  for (const [season, agg] of leagueShareAggregate.entries()) {
+    leagueAvgShareBySeason.set(season, agg.count ? (agg.total / agg.count) : 0.1);
+  }
+
+  const teamAvgDefensePmBySeasonTeam = new Map();
+  for (const [key, entry] of teamDefensePmBySeasonTeam.entries()) {
+    teamAvgDefensePmBySeasonTeam.set(key, entry.count ? (entry.totalPm / entry.count) : 0);
+  }
+
+  const context = {
+    teamGoalsBySeasonTeam,
+    teamAvgDefensePmBySeasonTeam,
+    leagueAvgShareBySeason,
+    maxGoalieGpBySeason,
+  };
+
+  peakImpactContextCache.set(era, context);
+  return context;
+}
 
 function render() {
   app.innerHTML = `
@@ -273,8 +351,373 @@ function renderRespinControls(sr) {
   `;
 }
 
+function normalizePlayerName(name) {
+  return (name ?? '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .trim()
+    .replace(/\s+/g, ' ');
+}
+
+function normalizeSeasonKey(key) {
+  return (key ?? '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/\d+$/, '')
+    .replace(/[^a-z]/g, '');
+}
+
+function getSeasonKeysForPlayer(player) {
+  const seasonMap = getPlayerSeasonMap(player.era);
+  const directIds = PLAYERS
+    .filter((entry) => entry.era === player.era && normalizePlayerName(entry.name) === normalizePlayerName(player.name))
+    .map((entry) => entry.id);
+
+  const normalizedNameKey = normalizePlayerName(player.name).replace(/[^a-z]/g, '');
+  const matchingSeasonKeys = Object.keys(seasonMap).filter((key) => {
+    return normalizeSeasonKey(key) === normalizedNameKey;
+  });
+
+  return [...new Set([...directIds, ...matchingSeasonKeys])];
+}
+
+function getDecadeWidePlayerProfile(name, era) {
+  const matchingPlayers = PLAYERS.filter((player) => player.era === era && normalizePlayerName(player.name) === normalizePlayerName(name));
+  if (!matchingPlayers.length) return null;
+
+  const numericTotals = {};
+  const numericCounts = {};
+  const positions = new Set();
+  const tags = new Set();
+
+  for (const player of matchingPlayers) {
+    for (const position of player.positions ?? []) positions.add(position);
+    for (const tag of player.tags ?? []) tags.add(tag);
+
+    for (const [field, value] of Object.entries(player)) {
+      if (typeof value !== 'number') continue;
+      numericTotals[field] = (numericTotals[field] ?? 0) + value;
+      numericCounts[field] = (numericCounts[field] ?? 0) + 1;
+    }
+  }
+
+  const profile = {
+    ...matchingPlayers[0],
+    positions: [...positions],
+    tags: [...tags],
+  };
+
+  for (const [field, total] of Object.entries(numericTotals)) {
+    profile[field] = total / (numericCounts[field] ?? 1);
+  }
+
+  return profile;
+}
+
+function getPeakSeasonProfile(player, assignedPos, simEra) {
+  const cacheKey = `${player.id}|${player.era}|${assignedPos}|${simEra}`;
+  if (peakSeasonProfileCache.has(cacheKey)) {
+    return peakSeasonProfileCache.get(cacheKey);
+  }
+
+  const candidateIds = getSeasonKeysForPlayer(player);
+  const eraSeasonMap = getPlayerSeasonMap(player.era);
+  const impactContext = getImpactContextForEra(player.era);
+
+  const allSeasons = candidateIds.flatMap((id) => eraSeasonMap[id] ?? []);
+  const teamScopedSeasons = player.team
+    ? allSeasons.filter((season) => season?.team === player.team)
+    : allSeasons;
+  const seasons = teamScopedSeasons.length ? teamScopedSeasons : allSeasons;
+
+  if (!seasons.length) {
+    const fallbackProfile = {
+      ...player,
+      seasonUsed: player.bestSeason || player.seasonUsed || null,
+      peakSeasonMissing: true,
+    };
+    peakSeasonProfileCache.set(cacheKey, fallbackProfile);
+    return fallbackProfile;
+  }
+
+  const isGoaliePlayer = player.positions.includes('G');
+  if (isGoaliePlayer) {
+    let bestGoalieProfile = null;
+    let bestGoalieScore = -Infinity;
+    let bestFallbackGoalieProfile = null;
+    let bestFallbackGoalieScore = -Infinity;
+
+    for (const season of seasons) {
+      const gp = season.gp ?? 0;
+      if (!gp) continue;
+
+      const hasExplicitGoalieStats =
+        typeof season.w === 'number' ||
+        typeof season.sv_pct === 'number' ||
+        typeof season.sv === 'number' ||
+        typeof season.gaa === 'number' ||
+        typeof season.so === 'number';
+
+      // Some imported historical goalie rows store wins in "g" and shutouts in "pts".
+      const inferredWins = typeof season.g === 'number' ? season.g : 0;
+      const inferredShutouts = typeof season.pts === 'number' ? season.pts : 0;
+
+      // Ignore placeholder goalie rows that only carry 0s and no goalie-specific fields.
+      if (!hasExplicitGoalieStats && inferredWins === 0 && inferredShutouts === 0) {
+        continue;
+      }
+
+      const wins = hasExplicitGoalieStats ? (season.w ?? inferredWins) : inferredWins;
+      const gaa = hasExplicitGoalieStats
+        ? (season.gaa ?? player.gaa)
+        : (typeof season.a === 'number' && season.a > 0 ? season.a / 10 : player.gaa);
+      const sv = hasExplicitGoalieStats
+        ? (season.sv_pct ?? season.sv ?? player.sv)
+        : player.sv;
+      const shutouts = hasExplicitGoalieStats ? (season.so ?? inferredShutouts) : inferredShutouts;
+
+      const seasonProfile = {
+        ...player,
+        sv,
+        gaa,
+        w: wins,
+        so: shutouts,
+        bestSeason: season.season,
+        seasonUsed: season.season,
+        peakSampleGp: gp,
+        peakSeasonStats: {
+          gp,
+          w: wins,
+          gaa,
+          sv,
+          so: shutouts,
+        },
+      };
+
+      const seasonRating = ratePlayer(seasonProfile, assignedPos, simEra);
+      const scheduledGames = getScheduledGamesForSeason(season.season);
+      const minQualifiedGp = Math.ceil(scheduledGames * 0.35);
+      const leagueMaxGoalieGp = impactContext.maxGoalieGpBySeason.get(season.season) ?? scheduledGames;
+      const workloadModifier = clampValue(gp / Math.max(leagueMaxGoalieGp, 1), 0.05, 1);
+      const rankingScore = seasonRating.overall * workloadModifier;
+
+      if (rankingScore > bestFallbackGoalieScore) {
+        bestFallbackGoalieScore = rankingScore;
+        bestFallbackGoalieProfile = seasonProfile;
+      }
+
+      if (gp < minQualifiedGp) {
+        continue;
+      }
+
+      if (rankingScore > bestGoalieScore) {
+        bestGoalieScore = rankingScore;
+        bestGoalieProfile = seasonProfile;
+      }
+    }
+
+    const resolvedGoalieProfile = bestGoalieProfile ?? bestFallbackGoalieProfile ?? {
+      ...player,
+      seasonUsed: player.bestSeason || player.seasonUsed || null,
+      peakSeasonMissing: true,
+    };
+    peakSeasonProfileCache.set(cacheKey, resolvedGoalieProfile);
+    return resolvedGoalieProfile;
+  }
+
+  const seasonByYear = new Map();
+  for (const season of seasons) {
+    const key = season.season;
+    if (!seasonByYear.has(key)) {
+      seasonByYear.set(key, {
+        season: season.season,
+        team: season.team ?? null,
+        teamGp: {},
+        gp: 0,
+        g: 0,
+        a: 0,
+        pts: 0,
+        pm: 0,
+        w: 0,
+        gaaWeighted: 0,
+        svWeighted: 0,
+        so: 0,
+        hasGoalieStats: false,
+      });
+    }
+    const entry = seasonByYear.get(key);
+    if (season.team) {
+      entry.teamGp[season.team] = (entry.teamGp[season.team] ?? 0) + (season.gp ?? 0);
+      const dominantTeam = Object.entries(entry.teamGp).sort((a, b) => b[1] - a[1])[0]?.[0];
+      entry.team = dominantTeam ?? entry.team;
+    }
+    entry.gp += season.gp ?? 0;
+    entry.g += season.g ?? 0;
+    entry.a += season.a ?? 0;
+    entry.pts += season.pts ?? ((season.g ?? 0) + (season.a ?? 0));
+    entry.pm += season.pm ?? 0;
+    if (typeof season.w === 'number' || typeof season.sv_pct === 'number' || typeof season.gaa === 'number' || typeof season.so === 'number') {
+      entry.hasGoalieStats = true;
+      entry.w += season.w ?? 0;
+      entry.so += season.so ?? 0;
+      entry.gaaWeighted += (season.gaa ?? 0) * (season.gp ?? 0);
+      entry.svWeighted += (season.sv_pct ?? 0) * (season.gp ?? 0);
+    }
+  }
+
+  let bestProfile = null;
+  let bestScore = -Infinity;
+
+  for (const season of seasonByYear.values()) {
+    if (!season.gp) continue;
+    const isGoalieSeason = player.positions.includes('G') && season.hasGoalieStats;
+    const seasonProfile = isGoalieSeason
+      ? {
+        ...player,
+        sv: season.svWeighted / Math.max(season.gp, 1),
+        gaa: season.gaaWeighted / Math.max(season.gp, 1),
+        w: season.w,
+        bestSeason: season.season,
+        seasonUsed: season.season,
+        peakSampleGp: season.gp,
+        peakSeasonStats: {
+          gp: season.gp,
+          w: season.w,
+          gaa: season.gaaWeighted / Math.max(season.gp, 1),
+          sv: season.svWeighted / Math.max(season.gp, 1),
+          so: season.so,
+        },
+      }
+      : {
+        ...player,
+        gpg: season.g / season.gp,
+        apg: season.a / season.gp,
+        ppg: season.pts / season.gp,
+        pm: season.pm / season.gp,
+        bestSeason: season.season,
+        seasonUsed: season.season,
+        peakSampleGp: season.gp,
+        peakSeasonStats: {
+          gp: season.gp,
+          g: season.g,
+          a: season.a,
+          pts: season.pts,
+          pm: season.pm,
+        },
+      };
+
+    const seasonRating = ratePlayer(seasonProfile, assignedPos, simEra);
+    const seasonTeamKey = `${season.season}|${season.team ?? ''}`;
+    const teamGoals = impactContext.teamGoalsBySeasonTeam.get(seasonTeamKey) ?? 0;
+    const estimatedTeamPoints = teamGoals * 2.7;
+    const pointsForImpact = season.pts;
+    const isDefenseman = player.positions.some((pos) => ['LD', 'RD'].includes(pos));
+    const adjustedPoints = isDefenseman ? pointsForImpact * 1.4 : pointsForImpact;
+    const offensiveShare = estimatedTeamPoints > 0 ? (adjustedPoints / estimatedTeamPoints) : 0;
+    const leagueAverageShare = impactContext.leagueAvgShareBySeason.get(season.season) ?? 0.1;
+
+    let impactMultiplier = 1 + (offensiveShare - leagueAverageShare);
+    impactMultiplier = clampValue(impactMultiplier, 0.8, 1.35);
+
+    if (isDefenseman) {
+      const teamDefensePmAverage = impactContext.teamAvgDefensePmBySeasonTeam.get(seasonTeamKey) ?? season.pm;
+      const defenseDelta = season.pm - teamDefensePmAverage;
+      const defenseImpactBonus = clampValue(defenseDelta / 35, -0.2, 0.2);
+      impactMultiplier = clampValue(impactMultiplier + defenseImpactBonus, 0.75, 1.45);
+    }
+
+    const sampleFactor = 0.65 + 0.35 * Math.min(1, season.gp / 41);
+    const rankingScore = seasonRating.overall * impactMultiplier * sampleFactor;
+
+    if (rankingScore > bestScore) {
+      bestScore = rankingScore;
+      bestProfile = seasonProfile;
+    }
+  }
+
+  const resolvedProfile = bestProfile ?? {
+    ...player,
+    seasonUsed: player.bestSeason || player.seasonUsed || null,
+    peakSeasonMissing: true,
+  };
+  peakSeasonProfileCache.set(cacheKey, resolvedProfile);
+  return resolvedProfile;
+}
+
+function getPlayerProfileForRatingMode(player, assignedPos, mode, simEra) {
+  if (mode !== 'peak') return player;
+  return getPeakSeasonProfile(player, assignedPos, simEra);
+}
+
+function formatPeakStats(profile) {
+  const isGoalie = profile.positions.includes('G');
+  const isDefenseman = !isGoalie && profile.positions.some((pos) => ['LD', 'RD'].includes(pos));
+  const seasonStats = profile.peakSeasonStats;
+
+  if (isGoalie) {
+    const gp = seasonStats?.gp ?? '--';
+    const wins = seasonStats?.w ?? profile.w ?? '--';
+    const gaa = seasonStats?.gaa ?? profile.gaa;
+    const sv = seasonStats?.sv ?? profile.sv;
+    const shutouts = seasonStats?.so ?? '--';
+    const gaaText = typeof gaa === 'number' ? gaa.toFixed(2) : '--';
+    const svText = typeof sv === 'number' ? sv.toFixed(3).replace(/^0/, '') : '--';
+    return `<span class="highlight">${gp} GP ${wins} W</span><br>${gaaText} GAA ${svText} SV ${shutouts} SHO`;
+  }
+
+  if (!seasonStats) {
+    return `<span class="highlight">${profile.ppg.toFixed(2)} P/G</span><br>${profile.gpg.toFixed(2)}G ${profile.apg.toFixed(2)}A`;
+  }
+
+  const plusMinus = typeof seasonStats.pm === 'number'
+    ? `${seasonStats.pm >= 0 ? '+' : ''}${seasonStats.pm}`
+    : '--';
+
+  if (isDefenseman) {
+    return `<span class="highlight">${seasonStats.g}G ${seasonStats.a}A ${seasonStats.pts}PTS</span><br>${seasonStats.gp} GP ${plusMinus} +/-`;
+  }
+
+  return `<span class="highlight">${seasonStats.g}G ${seasonStats.a}A ${seasonStats.pts}PTS</span><br>${seasonStats.gp} GP`;
+}
+
+function getMergedPlayersForSpin(teamId, era) {
+  const pool = getPlayersForSpin(teamId, era);
+  if (!pool.length) return [];
+
+  const mergedByName = new Map();
+
+  for (const player of pool) {
+    const key = `${teamId}|${era}|${normalizePlayerName(player.name)}`;
+    const existing = mergedByName.get(key);
+
+    if (!existing) {
+      const decadeProfile = getDecadeWidePlayerProfile(player.name, era) ?? player;
+
+      mergedByName.set(key, {
+        player: {
+          ...decadeProfile,
+          id: `${player.id}__${teamId}__${era}`,
+          positions: [...new Set(player.positions ?? [])],
+          tags: [...new Set([...(player.tags ?? []), ...(decadeProfile.tags ?? [])])],
+          team: player.team,
+          era: player.era,
+        },
+      });
+      continue;
+    }
+
+    existing.player.positions = [...new Set([...(existing.player.positions ?? []), ...(player.positions ?? [])])];
+    existing.player.tags = [...new Set([...(existing.player.tags ?? []), ...(player.tags ?? [])])];
+  }
+
+  return [...mergedByName.values()].map((entry) => entry.player);
+}
+
 function renderSpinPhase() {
   const sr = state.spinResult;
+  const mergedPoolCount = sr ? getMergedPlayersForSpin(sr.team.id, sr.era).length : 0;
   return `
     <div class="spin-card">
       <div class="spin-wheel ${sr ? '' : ''}" id="spinWheel">🏒</div>
@@ -282,7 +725,7 @@ function renderSpinPhase() {
         ${sr ? `${getTeamName(sr.team.id, sr.era)} · ${sr.era}` : 'Spin for Team & Era'}
       </div>
       <div class="spin-sub" id="spinSubText">
-        ${sr ? `${getPlayersForSpin(sr.team.id, sr.era).length} players available` : 'Tap spin to draft your pool'}
+        ${sr ? `${mergedPoolCount} players available` : 'Tap spin to draft your pool'}
       </div>
       <button class="btn btn-primary btn-block" style="margin-top:1rem" id="spinBtn">
         ${sr ? 'View Players' : 'Spin'}
@@ -294,7 +737,7 @@ function renderSpinPhase() {
 
 function renderPickPhase(openPos) {
   const sr = state.spinResult;
-  const pool = getPlayersForSpin(sr.team.id, sr.era);
+  const pool = getMergedPlayersForSpin(sr.team.id, sr.era);
   const visible = filterPlayers(pool, openPos);
 
   return `
@@ -341,22 +784,28 @@ function renderPlayerCard(player, openPos) {
   const isG = player.positions.includes('G');
   const eligible = isPlayerEligible(player, openPos);
   const selected = state.selectedPlayer?.id === player.id;
+  const assignedPos = openPos.find((pos) => player.positions.includes(pos)) || player.positions[0] || 'C';
+  const profile = getPlayerProfileForRatingMode(player, assignedPos, state.ratingMode, state.simEra || '60s');
+  const preview = ratePlayer(profile, assignedPos, state.simEra || '60s');
   const stats = state.showStats
-    ? isG
-      ? `<span class="highlight">${(player.sv * 100).toFixed(1)}% SV</span><br>${player.gaa} GAA`
-      : `<span class="highlight">${player.ppg} P/G</span><br>${player.gpg}G ${player.apg}A`
+    ? state.ratingMode === 'peak'
+      ? formatPeakStats(profile)
+      : isG
+        ? `<span class="highlight">${(Number(profile.sv ?? profile.ppg ?? 0) * 100).toFixed(1)}% SV</span><br>${Number(profile.gaa ?? profile.apg ?? 0).toFixed(2)} GAA`
+        : `<span class="highlight">${profile.ppg.toFixed(2)} P/G</span><br>${profile.gpg.toFixed(2)}G ${profile.apg.toFixed(2)}A`
     : '???';
-  const tags = (player.tags ?? []).slice(0, 2).join(' · ');
+  const archetypeLabel = preview.archetype ? `<div class="player-season">${preview.archetype}</div>` : '';
   const rating = state.showRatings
     ? `<div class="player-rating">${getPlayerPreviewRating(player, openPos, state.ratingMode)}</div>`
     : '';
-  const seasonLabel = state.showRatings && state.ratingMode === 'peak' ? `<div class="player-season">${getPeakSeasonLabel(player)}</div>` : '';
+  const seasonLabel = state.showRatings && state.ratingMode === 'peak' ? `<div class="player-season">${getPeakSeasonLabel(profile)}</div>` : '';
 
   return `
     <div class="player-card ${selected ? 'selected' : ''} ${eligible ? '' : 'disabled'}" data-player="${player.id}" data-eligible="${eligible}">
       <div class="player-info">
         <div class="pname">${player.name}</div>
-        <div class="pmeta">${player.positions.join('/')} ${tags ? '· ' + tags : ''}</div>
+        <div class="pmeta">${player.positions.join('/')}</div>
+        ${state.showRatings ? archetypeLabel : ''}
       </div>
       <div class="player-stats">${stats}${rating}${seasonLabel}</div>
     </div>
@@ -369,19 +818,16 @@ function getRatingModeLabel(mode) {
 
 function getPlayerPreviewRating(player, openPos, mode) {
   const assignedPos = openPos.find((pos) => player.positions.includes(pos)) || player.positions[0] || 'C';
-  const preview = ratePlayer(player, assignedPos, state.simEra || '60s');
-  const decadeAvg = Math.min(99, Math.max(60, Math.round(preview.overall)));
-  if (mode === 'peak') {
-    const boost = (player.tags?.includes('TIMELESS') ? 3 : 0) + (player.tags?.includes('OFF_ANCHOR') || player.tags?.includes('DEF_ANCHOR') ? 2 : 0);
-    return Math.min(99, decadeAvg + 4 + boost);
-  }
-  return decadeAvg;
+  const profile = getPlayerProfileForRatingMode(player, assignedPos, mode, state.simEra || '60s');
+  const preview = ratePlayer(profile, assignedPos, state.simEra || '60s');
+  return Math.min(99, Math.max(60, Math.round(preview.overall)));
 }
 
-function getPeakSeasonLabel(player) {
-  if (player.bestSeason) return `Season used: ${player.bestSeason}`;
-  if (player.seasonUsed) return `Season used: ${player.seasonUsed}`;
-  return 'Season used: Best season proxy';
+function getPeakSeasonLabel(profile) {
+  if (profile.bestSeason) return `Season used: ${profile.bestSeason}`;
+  if (profile.seasonUsed) return `Season used: ${profile.seasonUsed}`;
+  if (profile.peakSeasonMissing) return 'Season data unavailable';
+  return 'Season data unavailable';
 }
 
 function filterPlayers(pool, openPos) {
@@ -444,7 +890,8 @@ function bindDraftEvents(openPos) {
     card.addEventListener('click', () => {
       if (card.dataset.eligible !== 'true') return;
       const id = card.dataset.player;
-      state.selectedPlayer = PLAYERS.find((p) => p.id === id);
+      const pool = state.spinResult ? getMergedPlayersForSpin(state.spinResult.team.id, state.spinResult.era) : [];
+      state.selectedPlayer = pool.find((p) => p.id === id) ?? null;
       state.selectedPosition = null;
       render();
     });
@@ -493,7 +940,7 @@ function doSpin() {
       clearInterval(interval);
       if (wheel) wheel.classList.remove('spinning');
       const finalSpin = getRandomSpin();
-      const pool = getPlayersForSpin(finalSpin.team.id, finalSpin.era);
+      const pool = getMergedPlayersForSpin(finalSpin.team.id, finalSpin.era);
       if (pool.length === 0) {
         doSpin();
         return;
@@ -505,12 +952,12 @@ function doSpin() {
 }
 
 function getRandomEraExcept(currentEra, teamId) {
-  const availableEras = ERAS.filter((era) => era !== currentEra && getPlayersForSpin(teamId, era).length > 0);
+  const availableEras = ERAS.filter((era) => era !== currentEra && getMergedPlayersForSpin(teamId, era).length > 0);
   return availableEras.length ? availableEras[Math.floor(Math.random() * availableEras.length)] : currentEra;
 }
 
 function getRandomTeamExcept(currentTeamId, era) {
-  const availableTeams = getTeamsForEra(era).filter((team) => team.id !== currentTeamId && getPlayersForSpin(team.id, era).length > 0);
+  const availableTeams = getTeamsForEra(era).filter((team) => team.id !== currentTeamId && getMergedPlayersForSpin(team.id, era).length > 0);
   return availableTeams.length ? availableTeams[Math.floor(Math.random() * availableTeams.length)] : getTeamsForEra(era).find((team) => team.id === currentTeamId) ?? getTeamsForEra(era)[0];
 }
 
@@ -565,13 +1012,17 @@ function renderLineup() {
     <div class="section-title">Your Starting Six</div>
 
     <div class="roster-bar" style="grid-template-columns: repeat(2, 1fr)">
-      ${state.roster.map((slot) => `
+      ${state.roster.map((slot) => {
+        const ratingDetail = ratePlayer(slot.player, slot.position, state.simEra);
+        return `
         <div class="roster-slot filled">
           <div class="pos">${slot.position} · ${slot.player.era}</div>
           <div class="name">${slot.player.name}</div>
           <div class="era-tag">${getTeamName(slot.player.team, state.simEra)}</div>
+          ${ratingDetail.archetype ? `<div class="era-tag">${ratingDetail.archetype}</div>` : ''}
         </div>
-      `).join('')}
+      `;
+      }).join('')}
     </div>
 
     ${!canSim ? `
@@ -690,6 +1141,8 @@ function renderResults() {
 
   const r = state.lastResult;
   if (!r) return;
+  const finalTeamRating = r.teamRating ?? rateTeam(state.roster, state.simEra);
+  const resultGames = Array.isArray(r.results) ? r.results : [];
 
   const pct = (r.wins / 82 * 100).toFixed(1);
   let title, sub;
@@ -711,19 +1164,19 @@ function renderResults() {
     <div class="results-hero ${r.perfect ? 'perfect' : ''}">
       <div class="hero-title">${title}</div>
       <div class="hero-sub">${sub}</div>
-      <div style="margin-top:0.5rem;font-size:0.85rem;color:var(--muted)">${pct}% win rate · Rating ${Math.round(r.teamRating.overall)}</div>
+      <div style="margin-top:0.5rem;font-size:0.85rem;color:var(--muted)">${pct}% win rate · Rating ${Math.round(finalTeamRating.overall)}</div>
     </div>
 
     <div class="team-rating">
       <div class="rating-label">Final Team Breakdown</div>
       <div class="stat-bars">
-        ${renderStatBar('Offense', r.teamRating.offense, 0, 80)}
-        ${renderStatBar('Defense', r.teamRating.defense, 0, 80)}
+        ${renderStatBar('Offense', finalTeamRating.offense, 0, 80)}
+        ${renderStatBar('Defense', finalTeamRating.defense, 0, 80)}
       </div>
     </div>
 
     <div class="game-log" style="max-height:160px">
-      ${r.results.filter((g) => !g.won).map((g) => `
+      ${resultGames.filter((g) => !g.won).map((g) => `
         <div class="game-row loss">L Game ${g.game} vs ${g.opponent} (${g.score})</div>
       `).join('') || '<div style="text-align:center;color:var(--win);padding:0.5rem">Undefeated — no losses!</div>'}
     </div>

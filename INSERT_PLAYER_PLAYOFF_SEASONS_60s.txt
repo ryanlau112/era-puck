@@ -1,0 +1,947 @@
+export const PLAYER_PLAYOFF_SEASONS = {
+  'abmcdonald': [
+    { season: '1965-1966', gp: 10, g: 1, a: 4, pts: 5, pm: 5, team: 'det' },
+    { season: '1969-1970', gp: 16, g: 5, a: 10, pts: 15, pm: 1, team: 'stl' },
+  ],
+  'acebailey': [
+    { season: '1968-1969', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'bos' },
+  ],
+  'alarbour': [
+    { season: '1961-1962', gp: 8, g: 0, a: 0, pts: 0, pm: 1, team: 'tor' },
+    { season: '1964-1965', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'tor' },
+    { season: '1967-1968', gp: 14, g: 0, a: 3, pts: 3, pm: 6, team: 'stl' },
+    { season: '1968-1969', gp: 12, g: 0, a: 0, pts: 0, pm: 3, team: 'stl' },
+  ],
+  'albertlanglois': [
+    { season: '1961-1962', gp: 6, g: 0, a: 1, pts: 1, pm: -1, team: 'nyr' },
+    { season: '1964-1965', gp: 6, g: 1, a: 0, pts: 1, pm: -2, team: 'det' },
+  ],
+  'alexdelvecchio': [
+    { season: '1964-1965', gp: 7, g: 2, a: 3, pts: 5, pm: -4, team: 'det' },
+  ],
+  'alhamilton': [
+    { season: '1969-1970', gp: 5, g: 0, a: 0, pts: 0, pm: -1, team: 'nyr' },
+  ],
+  'alkarlander': [
+    { season: '1969-1970', gp: 4, g: 0, a: 1, pts: 1, pm: 1, team: 'det' },
+  ],
+  'allanstanley': [
+    { season: '1961-1962', gp: 12, g: 0, a: 3, pts: 3, pm: -1, team: 'tor' },
+    { season: '1964-1965', gp: 6, g: 0, a: 1, pts: 1, pm: -1, team: 'tor' },
+    { season: '1965-1966', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'tor' },
+    { season: '1966-1967', gp: 12, g: 0, a: 2, pts: 2, pm: 1, team: 'tor' },
+    { season: '1968-1969', gp: 3, g: 0, a: 1, pts: 1, pm: 0, team: 'phi' },
+  ],
+  'alsmith': [
+    { season: '1969-1970', gp: 3, w: 6, l: 11, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'pit' },
+    { season: '1969-1970', gp: 3, w: 5, l: 10, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'pit' },
+  ],
+  'andréboudrias': [
+    { season: '1969-1970', gp: 14, g: 2, a: 4, pts: 6, pm: -4, team: 'stl' },
+  ],
+  'andrélacroix': [
+    { season: '1967-1968', gp: 7, g: 2, a: 3, pts: 5, pm: -2, team: 'phi' },
+  ],
+  'andybathgate': [
+    { season: '1961-1962', gp: 6, g: 1, a: 2, pts: 3, pm: -5, team: 'nyr' },
+    { season: '1964-1965', gp: 6, g: 1, a: 0, pts: 1, pm: -1, team: 'tor' },
+    { season: '1965-1966', gp: 12, g: 6, a: 3, pts: 9, pm: 3, team: 'det' },
+  ],
+  'arniebrown': [
+    { season: '1967-1968', gp: 6, g: 0, a: 1, pts: 1, pm: -4, team: 'nyr' },
+    { season: '1968-1969', gp: 4, g: 0, a: 1, pts: 1, pm: 0, team: 'nyr' },
+  ],
+  'artstratton': [
+    { season: '1967-1968', gp: 5, g: 0, a: 0, pts: 0, pm: -1, team: 'phi' },
+  ],
+  'auterickson': [
+    { season: '1966-1967', gp: 1, g: 0, a: 0, pts: 0, pm: -1, team: 'tor' },
+  ],
+  'barclayplager': [
+    { season: '1967-1968', gp: 18, g: 2, a: 5, pts: 7, pm: -1, team: 'stl' },
+    { season: '1968-1969', gp: 12, g: 0, a: 4, pts: 4, pm: 0, team: 'stl' },
+    { season: '1969-1970', gp: 13, g: 0, a: 2, pts: 2, pm: -1, team: 'stl' },
+  ],
+  'berniegeoffrion': [
+    { season: '1966-1967', gp: 4, g: 2, a: 0, pts: 2, pm: -1, team: 'nyr' },
+    { season: '1967-1968', gp: 1, g: 0, a: 1, pts: 1, pm: 0, team: 'nyr' },
+  ],
+  'bernieparent': [
+    { season: '1967-1968', gp: 5, w: 5, l: 16, sv_pct: 4.0, gaa: 0.0, so: 0, team: 'phi' },
+    { season: '1967-1968', gp: 5, w: 5, l: 12, sv_pct: 1.0, gaa: 0.0, so: 1, team: 'phi' },
+    { season: '1968-1969', gp: 3, w: 7, l: 13, sv_pct: 2.0, gaa: 0.0, so: 0, team: 'phi' },
+    { season: '1968-1969', gp: 3, w: 4, l: 13, sv_pct: 2.0, gaa: 0.0, so: 0, team: 'phi' },
+  ],
+  'bertmarshall': [
+    { season: '1965-1966', gp: 12, g: 1, a: 3, pts: 4, pm: 3, team: 'det' },
+  ],
+  'bertolmstead': [
+    { season: '1961-1962', gp: 4, g: 0, a: 1, pts: 1, pm: 1, team: 'tor' },
+  ],
+  'billfairbairn': [
+    { season: '1969-1970', gp: 6, g: 0, a: 1, pts: 1, pm: 1, team: 'nyr' },
+  ],
+  'billflett': [
+    { season: '1967-1968', gp: 7, g: 1, a: 2, pts: 3, pm: -3, team: 'lak' },
+  ],
+  'billgadsby': [
+    { season: '1964-1965', gp: 7, g: 0, a: 3, pts: 3, pm: -3, team: 'det' },
+    { season: '1965-1966', gp: 12, g: 1, a: 3, pts: 4, pm: 1, team: 'det' },
+  ],
+  'billlesuk': [
+    { season: '1968-1969', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'bos' },
+    { season: '1969-1970', gp: 2, g: 0, a: 0, pts: 0, pm: 0, team: 'bos' },
+  ],
+  'billmccreary': [
+    { season: '1967-1968', gp: 15, g: 3, a: 2, pts: 5, pm: 0, team: 'stl' },
+    { season: '1968-1969', gp: 12, g: 1, a: 5, pts: 6, pm: 5, team: 'stl' },
+  ],
+  'billspeer': [
+    { season: '1969-1970', gp: 8, g: 1, a: 0, pts: 1, pm: -1, team: 'bos' },
+  ],
+  'billsutherland': [
+    { season: '1967-1968', gp: 7, g: 1, a: 3, pts: 4, pm: -1, team: 'phi' },
+    { season: '1968-1969', gp: 4, g: 1, a: 1, pts: 2, pm: -4, team: 'phi' },
+  ],
+  'billwhite': [
+    { season: '1968-1969', gp: 11, g: 1, a: 4, pts: 5, pm: -4, team: 'lak' },
+  ],
+  'billydea': [
+    { season: '1969-1970', gp: 4, g: 0, a: 1, pts: 1, pm: 0, team: 'det' },
+  ],
+  'billyharris': [
+    { season: '1961-1962', gp: 12, g: 2, a: 1, pts: 3, pm: 0, team: 'tor' },
+  ],
+  'billyinglis': [
+    { season: '1968-1969', gp: 11, g: 1, a: 2, pts: 3, pm: -4, team: 'lak' },
+  ],
+  'bobbaun': [
+    { season: '1961-1962', gp: 12, g: 0, a: 3, pts: 3, pm: 8, team: 'tor' },
+    { season: '1965-1966', gp: 4, g: 0, a: 1, pts: 1, pm: -1, team: 'tor' },
+    { season: '1966-1967', gp: 10, g: 0, a: 0, pts: 0, pm: -4, team: 'tor' },
+  ],
+  'bobblackburn': [
+    { season: '1969-1970', gp: 6, g: 0, a: 0, pts: 0, pm: 0, team: 'pit' },
+  ],
+  'bobbyorr': [
+    { season: '1967-1968', gp: 4, g: 0, a: 2, pts: 2, pm: -1, team: 'bos' },
+    { season: '1968-1969', gp: 10, g: 1, a: 7, pts: 8, pm: 9, team: 'bos' },
+    { season: '1969-1970', gp: 14, g: 9, a: 11, pts: 20, pm: 24, team: 'bos' },
+  ],
+  'bobbyrousseau': [
+    { season: '1961-1962', gp: 6, g: 0, a: 2, pts: 2, pm: -3, team: 'mtl' },
+    { season: '1964-1965', gp: 13, g: 5, a: 8, pts: 13, pm: -3, team: 'mtl' },
+    { season: '1965-1966', gp: 10, g: 4, a: 4, pts: 8, pm: -1, team: 'mtl' },
+    { season: '1968-1969', gp: 14, g: 3, a: 2, pts: 5, pm: 0, team: 'mtl' },
+  ],
+  'bobdillabough': [
+    { season: '1964-1965', gp: 4, g: 0, a: 0, pts: 0, pm: -1, team: 'det' },
+  ],
+  'bobnevin': [
+    { season: '1961-1962', gp: 12, g: 2, a: 4, pts: 6, pm: 2, team: 'tor' },
+    { season: '1966-1967', gp: 4, g: 0, a: 3, pts: 3, pm: -3, team: 'nyr' },
+    { season: '1967-1968', gp: 6, g: 0, a: 3, pts: 3, pm: -3, team: 'nyr' },
+    { season: '1969-1970', gp: 6, g: 1, a: 1, pts: 2, pm: -7, team: 'nyr' },
+  ],
+  'bobplager': [
+    { season: '1968-1969', gp: 9, g: 0, a: 4, pts: 4, pm: 7, team: 'stl' },
+  ],
+  'bobpulford': [
+    { season: '1961-1962', gp: 12, g: 7, a: 1, pts: 8, pm: 4, team: 'tor' },
+    { season: '1966-1967', gp: 12, g: 1, a: 10, pts: 11, pm: 3, team: 'tor' },
+    { season: '1968-1969', gp: 4, g: 0, a: 0, pts: 0, pm: -7, team: 'tor' },
+  ],
+  'bobwall': [
+    { season: '1964-1965', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'det' },
+    { season: '1965-1966', gp: 6, g: 0, a: 0, pts: 0, pm: 1, team: 'det' },
+    { season: '1967-1968', gp: 7, g: 0, a: 1, pts: 1, pm: -5, team: 'lak' },
+    { season: '1968-1969', gp: 8, g: 0, a: 2, pts: 2, pm: -5, team: 'lak' },
+  ],
+  'bobwoytowich': [
+    { season: '1969-1970', gp: 10, g: 1, a: 2, pts: 3, pm: -1, team: 'pit' },
+  ],
+  'bradpark': [
+    { season: '1968-1969', gp: 4, g: 0, a: 2, pts: 2, pm: -3, team: 'nyr' },
+    { season: '1969-1970', gp: 5, g: 1, a: 2, pts: 3, pm: -1, team: 'nyr' },
+  ],
+  'brenthughes': [
+    { season: '1967-1968', gp: 7, g: 0, a: 0, pts: 0, pm: -1, team: 'lak' },
+  ],
+  'brianconacher': [
+    { season: '1966-1967', gp: 12, g: 3, a: 2, pts: 5, pm: 0, team: 'tor' },
+  ],
+  'briansmith': [
+    { season: '1967-1968', gp: 7, g: 0, a: 0, pts: 0, pm: -7, team: 'lak' },
+  ],
+  'britselby': [
+    { season: '1965-1966', gp: 4, g: 0, a: 0, pts: 0, pm: -2, team: 'tor' },
+    { season: '1967-1968', gp: 7, g: 1, a: 1, pts: 2, pm: 0, team: 'phi' },
+    { season: '1968-1969', gp: 4, g: 0, a: 0, pts: 0, pm: -6, team: 'tor' },
+  ],
+  'brucegamble': [
+    { season: '1968-1969', gp: 3, w: 4, l: 24, sv_pct: 0.0, gaa: 1.0, so: 0, team: 'tor' },
+  ],
+  'brucemacgregor': [
+    { season: '1964-1965', gp: 7, g: 0, a: 2, pts: 2, pm: 0, team: 'det' },
+  ],
+  'bryanhextall': [
+    { season: '1969-1970', gp: 10, g: 0, a: 1, pts: 1, pm: -3, team: 'pit' },
+  ],
+  'bryanwatson': [
+    { season: '1965-1966', gp: 12, g: 2, a: 0, pts: 2, pm: 1, team: 'det' },
+  ],
+  'camillehenry': [
+    { season: '1961-1962', gp: 5, g: 0, a: 0, pts: 0, pm: -1, team: 'nyr' },
+  ],
+  'carlbrewer': [
+    { season: '1964-1965', gp: 6, g: 1, a: 2, pts: 3, pm: 7, team: 'tor' },
+    { season: '1969-1970', gp: 4, g: 0, a: 0, pts: 0, pm: 1, team: 'det' },
+  ],
+  'carolvadnais': [
+    { season: '1966-1967', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'mtl' },
+  ],
+  'charliehodge': [
+    { season: '1964-1965', gp: 5, w: 9, l: 9, sv_pct: 0.0, gaa: 0.0, so: 2, team: 'mtl' },
+    { season: '1964-1965', gp: 5, w: 0, l: 13, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'mtl' },
+  ],
+  'christianbordeleau': [
+    { season: '1968-1969', gp: 7, g: 1, a: 0, pts: 1, pm: 0, team: 'mtl' },
+  ],
+  'claudelaforge': [
+    { season: '1967-1968', gp: 5, g: 1, a: 2, pts: 3, pm: 0, team: 'phi' },
+  ],
+  'claudelarose': [
+    { season: '1964-1965', gp: 13, g: 0, a: 1, pts: 1, pm: -1, team: 'mtl' },
+    { season: '1965-1966', gp: 6, g: 0, a: 1, pts: 1, pm: -3, team: 'mtl' },
+    { season: '1966-1967', gp: 10, g: 1, a: 5, pts: 6, pm: 5, team: 'mtl' },
+    { season: '1967-1968', gp: 12, g: 3, a: 2, pts: 5, pm: 3, team: 'mtl' },
+  ],
+  'claudeprovost': [
+    { season: '1961-1962', gp: 6, g: 2, a: 2, pts: 4, pm: 5, team: 'mtl' },
+    { season: '1964-1965', gp: 13, g: 2, a: 6, pts: 8, pm: -4, team: 'mtl' },
+    { season: '1967-1968', gp: 13, g: 2, a: 8, pts: 10, pm: 3, team: 'mtl' },
+    { season: '1968-1969', gp: 10, g: 2, a: 2, pts: 4, pm: 3, team: 'mtl' },
+  ],
+  'craigcameron': [
+    { season: '1968-1969', gp: 2, g: 0, a: 0, pts: 0, pm: -1, team: 'stl' },
+  ],
+  'dalerolfe': [
+    { season: '1967-1968', gp: 7, g: 0, a: 1, pts: 1, pm: -2, team: 'lak' },
+  ],
+  'dallassmith': [
+    { season: '1967-1968', gp: 4, g: 0, a: 2, pts: 2, pm: -1, team: 'bos' },
+    { season: '1968-1969', gp: 10, g: 0, a: 3, pts: 3, pm: 10, team: 'bos' },
+    { season: '1969-1970', gp: 14, g: 0, a: 3, pts: 3, pm: 12, team: 'bos' },
+  ],
+  'dannyschock': [
+    { season: '1969-1970', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'bos' },
+  ],
+  'daveamadio': [
+    { season: '1967-1968', gp: 7, g: 0, a: 2, pts: 2, pm: 1, team: 'lak' },
+    { season: '1968-1969', gp: 9, g: 1, a: 0, pts: 1, pm: -3, team: 'lak' },
+  ],
+  'davebalon': [
+    { season: '1961-1962', gp: 6, g: 2, a: 3, pts: 5, pm: 0, team: 'nyr' },
+    { season: '1964-1965', gp: 10, g: 0, a: 0, pts: 0, pm: -1, team: 'mtl' },
+    { season: '1965-1966', gp: 9, g: 2, a: 3, pts: 5, pm: 3, team: 'mtl' },
+    { season: '1966-1967', gp: 9, g: 0, a: 2, pts: 2, pm: 3, team: 'mtl' },
+    { season: '1968-1969', gp: 4, g: 1, a: 0, pts: 1, pm: -2, team: 'nyr' },
+  ],
+  'davekeon': [
+    { season: '1961-1962', gp: 12, g: 5, a: 3, pts: 8, pm: 6, team: 'tor' },
+    { season: '1964-1965', gp: 6, g: 2, a: 2, pts: 4, pm: 1, team: 'tor' },
+    { season: '1965-1966', gp: 4, g: 0, a: 2, pts: 2, pm: -1, team: 'tor' },
+    { season: '1966-1967', gp: 12, g: 3, a: 5, pts: 8, pm: 1, team: 'tor' },
+  ],
+  'deanprentice': [
+    { season: '1961-1962', gp: 3, g: 0, a: 2, pts: 2, pm: -3, team: 'nyr' },
+    { season: '1965-1966', gp: 12, g: 5, a: 5, pts: 10, pm: 4, team: 'det' },
+    { season: '1969-1970', gp: 10, g: 2, a: 5, pts: 7, pm: -2, team: 'pit' },
+  ],
+  'dereksanderson': [
+    { season: '1967-1968', gp: 4, g: 0, a: 2, pts: 2, pm: 0, team: 'bos' },
+    { season: '1968-1969', gp: 9, g: 8, a: 2, pts: 10, pm: 8, team: 'bos' },
+  ],
+  'dickcherry': [
+    { season: '1968-1969', gp: 4, g: 1, a: 0, pts: 1, pm: -2, team: 'phi' },
+  ],
+  'dickduff': [
+    { season: '1964-1965', gp: 13, g: 3, a: 6, pts: 9, pm: -3, team: 'mtl' },
+    { season: '1965-1966', gp: 10, g: 2, a: 5, pts: 7, pm: 0, team: 'mtl' },
+    { season: '1966-1967', gp: 10, g: 2, a: 3, pts: 5, pm: 1, team: 'mtl' },
+    { season: '1967-1968', gp: 13, g: 3, a: 4, pts: 7, pm: 7, team: 'mtl' },
+    { season: '1968-1969', gp: 14, g: 6, a: 8, pts: 14, pm: 8, team: 'mtl' },
+  ],
+  'dickiemoore': [
+    { season: '1961-1962', gp: 6, g: 4, a: 2, pts: 6, pm: 4, team: 'mtl' },
+    { season: '1964-1965', gp: 5, g: 1, a: 1, pts: 2, pm: 2, team: 'tor' },
+    { season: '1967-1968', gp: 18, g: 7, a: 7, pts: 14, pm: -1, team: 'stl' },
+  ],
+  'dicksarrazin': [
+    { season: '1968-1969', gp: 4, g: 0, a: 0, pts: 0, pm: -5, team: 'phi' },
+  ],
+  'donawrey': [
+    { season: '1968-1969', gp: 10, g: 0, a: 1, pts: 1, pm: 4, team: 'bos' },
+    { season: '1969-1970', gp: 14, g: 0, a: 5, pts: 5, pm: 19, team: 'bos' },
+  ],
+  'donblackburn': [
+    { season: '1967-1968', gp: 7, g: 3, a: 0, pts: 3, pm: 1, team: 'phi' },
+    { season: '1968-1969', gp: 4, g: 0, a: 0, pts: 0, pm: -4, team: 'phi' },
+  ],
+  'donluce': [
+    { season: '1969-1970', gp: 5, g: 0, a: 1, pts: 1, pm: -4, team: 'nyr' },
+  ],
+  'donmarcotte': [
+    { season: '1969-1970', gp: 14, g: 2, a: 0, pts: 2, pm: 2, team: 'bos' },
+  ],
+  'donmarshall': [
+    { season: '1966-1967', gp: 4, g: 0, a: 1, pts: 1, pm: -4, team: 'nyr' },
+    { season: '1967-1968', gp: 6, g: 2, a: 1, pts: 3, pm: -2, team: 'nyr' },
+    { season: '1968-1969', gp: 4, g: 1, a: 0, pts: 1, pm: -2, team: 'nyr' },
+    { season: '1969-1970', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'nyr' },
+  ],
+  'donmckenney': [
+    { season: '1964-1965', gp: 6, g: 0, a: 0, pts: 0, pm: 0, team: 'tor' },
+  ],
+  'donsimmons': [
+    { season: '1961-1962', gp: 3, w: 6, l: 12, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'tor' },
+  ],
+  'dougfavell': [
+    { season: '1967-1968', gp: 2, w: 7, l: 7, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'phi' },
+    { season: '1967-1968', gp: 2, w: 1, l: 1, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'phi' },
+    { season: '1968-1969', gp: 1, w: 7, l: 9, sv_pct: 0.0, gaa: 0.0, so: 2, team: 'phi' },
+  ],
+  'dougharvey': [
+    { season: '1961-1962', gp: 6, g: 0, a: 1, pts: 1, pm: 1, team: 'nyr' },
+  ],
+  'dougvolmar': [
+    { season: '1969-1970', gp: 2, g: 1, a: 0, pts: 1, pm: 1, team: 'det' },
+  ],
+  'duanerupp': [
+    { season: '1969-1970', gp: 6, g: 2, a: 2, pts: 4, pm: -4, team: 'pit' },
+  ],
+  'duncmccallum': [
+    { season: '1969-1970', gp: 10, g: 1, a: 2, pts: 3, pm: 3, team: 'pit' },
+  ],
+  'earlingarfield': [
+    { season: '1961-1962', gp: 6, g: 3, a: 2, pts: 5, pm: -2, team: 'nyr' },
+    { season: '1966-1967', gp: 4, g: 1, a: 0, pts: 1, pm: -2, team: 'nyr' },
+  ],
+  'eddiejohnston': [
+    { season: '1968-1969', gp: 1, w: 11, l: 5, sv_pct: 2.0, gaa: 0.0, so: 1, team: 'bos' },
+    { season: '1969-1970', gp: 1, w: 1, l: 1, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'bos' },
+  ],
+  'eddiejoyal': [
+    { season: '1964-1965', gp: 7, g: 1, a: 1, pts: 2, pm: -1, team: 'det' },
+    { season: '1967-1968', gp: 7, g: 4, a: 1, pts: 5, pm: -3, team: 'lak' },
+  ],
+  'eddieshack': [
+    { season: '1961-1962', gp: 9, g: 0, a: 0, pts: 0, pm: -1, team: 'tor' },
+    { season: '1964-1965', gp: 5, g: 1, a: 0, pts: 1, pm: 1, team: 'tor' },
+    { season: '1965-1966', gp: 4, g: 2, a: 1, pts: 3, pm: -1, team: 'tor' },
+    { season: '1966-1967', gp: 8, g: 0, a: 0, pts: 0, pm: -2, team: 'tor' },
+    { season: '1967-1968', gp: 4, g: 0, a: 1, pts: 1, pm: 0, team: 'bos' },
+    { season: '1968-1969', gp: 9, g: 0, a: 2, pts: 2, pm: 3, team: 'bos' },
+  ],
+  'edgiacomin': [
+    { season: '1966-1967', gp: 4, w: 14, l: 10, sv_pct: 5.0, gaa: 0.0, so: 1, team: 'nyr' },
+    { season: '1966-1967', gp: 4, w: 2, l: 8, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'nyr' },
+    { season: '1967-1968', gp: 6, w: 4, l: 21, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'nyr' },
+    { season: '1968-1969', gp: 3, w: 10, l: 17, sv_pct: 1.0, gaa: 0.0, so: 1, team: 'nyr' },
+    { season: '1968-1969', gp: 3, w: 5, l: 7, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'nyr' },
+    { season: '1969-1970', gp: 5, w: 11, l: 11, sv_pct: 2.0, gaa: 0.0, so: 2, team: 'nyr' },
+    { season: '1969-1970', gp: 5, w: 0, l: 6, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'nyr' },
+  ],
+  'edhoekstra': [
+    { season: '1967-1968', gp: 7, g: 0, a: 1, pts: 1, pm: -3, team: 'phi' },
+  ],
+  'edlitzenberger': [
+    { season: '1961-1962', gp: 10, g: 0, a: 2, pts: 2, pm: 2, team: 'tor' },
+  ],
+  'edvanimpe': [
+    { season: '1967-1968', gp: 7, g: 0, a: 4, pts: 4, pm: -1, team: 'phi' },
+    { season: '1968-1969', gp: 1, g: 0, a: 0, pts: 0, pm: -1, team: 'phi' },
+  ],
+  'edwestfall': [
+    { season: '1968-1969', gp: 10, g: 3, a: 7, pts: 10, pm: 8, team: 'bos' },
+    { season: '1969-1970', gp: 14, g: 3, a: 5, pts: 8, pm: 10, team: 'bos' },
+  ],
+  'erniewakely': [
+    { season: '1969-1970', gp: 4, w: 2, l: 13, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'stl' },
+  ],
+  'floydsmith': [
+    { season: '1964-1965', gp: 7, g: 1, a: 3, pts: 4, pm: -5, team: 'det' },
+    { season: '1965-1966', gp: 12, g: 5, a: 2, pts: 7, pm: -1, team: 'det' },
+  ],
+  'forbeskennedy': [
+    { season: '1967-1968', gp: 7, g: 1, a: 4, pts: 5, pm: 0, team: 'phi' },
+    { season: '1968-1969', gp: 1, g: 0, a: 0, pts: 0, pm: -1, team: 'tor' },
+  ],
+  'frankmahovlich': [
+    { season: '1961-1962', gp: 12, g: 6, a: 6, pts: 12, pm: -2, team: 'tor' },
+    { season: '1969-1970', gp: 4, g: 0, a: 0, pts: 0, pm: -6, team: 'det' },
+  ],
+  'frankstmarseille': [
+    { season: '1968-1969', gp: 12, g: 3, a: 3, pts: 6, pm: 3, team: 'stl' },
+    { season: '1969-1970', gp: 15, g: 6, a: 7, pts: 13, pm: -2, team: 'stl' },
+  ],
+  'fredstanfield': [
+    { season: '1968-1969', gp: 10, g: 2, a: 2, pts: 4, pm: 2, team: 'bos' },
+    { season: '1969-1970', gp: 14, g: 4, a: 12, pts: 16, pm: 10, team: 'bos' },
+  ],
+  'garryunger': [
+    { season: '1969-1970', gp: 4, g: 0, a: 1, pts: 1, pm: -5, team: 'det' },
+  ],
+  'garybergman': [
+    { season: '1964-1965', gp: 5, g: 0, a: 1, pts: 1, pm: -2, team: 'det' },
+    { season: '1965-1966', gp: 12, g: 0, a: 3, pts: 3, pm: 1, team: 'det' },
+    { season: '1969-1970', gp: 4, g: 0, a: 1, pts: 1, pm: -5, team: 'det' },
+  ],
+  'garycroteau': [
+    { season: '1968-1969', gp: 11, g: 3, a: 2, pts: 5, pm: -7, team: 'lak' },
+  ],
+  'garydoak': [
+    { season: '1969-1970', gp: 8, g: 0, a: 0, pts: 0, pm: 0, team: 'bos' },
+  ],
+  'garydornhoefer': [
+    { season: '1967-1968', gp: 3, g: 0, a: 0, pts: 0, pm: -3, team: 'phi' },
+    { season: '1968-1969', gp: 4, g: 0, a: 1, pts: 1, pm: 0, team: 'phi' },
+  ],
+  'garysabourin': [
+    { season: '1967-1968', gp: 18, g: 4, a: 2, pts: 6, pm: -2, team: 'stl' },
+    { season: '1968-1969', gp: 12, g: 6, a: 5, pts: 11, pm: 5, team: 'stl' },
+    { season: '1969-1970', gp: 16, g: 5, a: 0, pts: 5, pm: -2, team: 'stl' },
+  ],
+  'georgearmstrong': [
+    { season: '1961-1962', gp: 12, g: 7, a: 5, pts: 12, pm: 6, team: 'tor' },
+    { season: '1965-1966', gp: 4, g: 0, a: 1, pts: 1, pm: -1, team: 'tor' },
+    { season: '1968-1969', gp: 4, g: 0, a: 0, pts: 0, pm: -5, team: 'tor' },
+  ],
+  'gerrycheevers': [
+    { season: '1967-1968', gp: 4, w: 13, l: 13, sv_pct: 2.0, gaa: 4.0, so: 2, team: 'bos' },
+    { season: '1967-1968', gp: 4, w: 4, l: 13, sv_pct: 4.0, gaa: 0.0, so: 1, team: 'bos' },
+    { season: '1968-1969', gp: 9, w: 14, l: 14, sv_pct: 1.0, gaa: 2.0, so: 0, team: 'bos' },
+    { season: '1969-1970', gp: 13, w: 14, l: 18, sv_pct: 2.0, gaa: 0.0, so: 0, team: 'bos' },
+  ],
+  'gerrydesjardins': [
+    { season: '1968-1969', gp: 9, w: 5, l: 13, sv_pct: 2.0, gaa: 1.0, so: 1, team: 'lak' },
+  ],
+  'gerrymelnyk': [
+    { season: '1967-1968', gp: 17, g: 2, a: 6, pts: 8, pm: -9, team: 'stl' },
+  ],
+  'gillestremblay': [
+    { season: '1965-1966', gp: 10, g: 4, a: 5, pts: 9, pm: 6, team: 'mtl' },
+    { season: '1966-1967', gp: 10, g: 0, a: 1, pts: 1, pm: 0, team: 'mtl' },
+    { season: '1967-1968', gp: 9, g: 1, a: 5, pts: 6, pm: 4, team: 'mtl' },
+  ],
+  'gillesvillemure': [
+    { season: '1968-1969', gp: 1, w: 2, l: 18, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'nyr' },
+    { season: '1968-1969', gp: 1, w: 3, l: 13, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'nyr' },
+  ],
+  'glennhall': [
+    { season: '1967-1968', gp: 18, w: 17, l: 7, sv_pct: 0.0, gaa: 1.0, so: 0, team: 'stl' },
+    { season: '1967-1968', gp: 18, w: 9, l: 9, sv_pct: 4.0, gaa: 0.0, so: 1, team: 'stl' },
+    { season: '1969-1970', gp: 7, w: 5, l: 17, sv_pct: 2.0, gaa: 0.0, so: 1, team: 'stl' },
+    { season: '1969-1970', gp: 7, w: 2, l: 4, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'stl' },
+  ],
+  'glensather': [
+    { season: '1967-1968', gp: 3, g: 0, a: 0, pts: 0, pm: 1, team: 'bos' },
+  ],
+  'gordiehowe': [
+    { season: '1964-1965', gp: 7, g: 4, a: 2, pts: 6, pm: -1, team: 'det' },
+    { season: '1965-1966', gp: 12, g: 4, a: 6, pts: 10, pm: 4, team: 'det' },
+  ],
+  'gordlabossiere': [
+    { season: '1967-1968', gp: 7, g: 2, a: 3, pts: 5, pm: 2, team: 'lak' },
+  ],
+  'gumpworsley': [
+    { season: '1961-1962', gp: 6, w: 4, l: 13, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'nyr' },
+    { season: '1964-1965', gp: 8, w: 3, l: 10, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'mtl' },
+    { season: '1965-1966', gp: 10, w: 4, l: 14, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'mtl' },
+    { season: '1966-1967', gp: 2, w: 7, l: 8, sv_pct: 1.0, gaa: 1.0, so: 0, team: 'mtl' },
+    { season: '1966-1967', gp: 2, w: 0, l: 10, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'mtl' },
+    { season: '1967-1968', gp: 12, w: 2, l: 7, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'mtl' },
+    { season: '1968-1969', gp: 7, w: 0, l: 0, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'mtl' },
+  ],
+  'hankbassen': [
+    { season: '1965-1966', gp: 1, w: 5, l: 10, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'det' },
+  ],
+  'hankmonteith': [
+    { season: '1969-1970', gp: 4, g: 0, a: 0, pts: 0, pm: 1, team: 'det' },
+  ],
+  'harryhowell': [
+    { season: '1961-1962', gp: 6, g: 0, a: 1, pts: 1, pm: -4, team: 'nyr' },
+    { season: '1966-1967', gp: 4, g: 0, a: 0, pts: 0, pm: -2, team: 'nyr' },
+    { season: '1967-1968', gp: 6, g: 1, a: 0, pts: 1, pm: -6, team: 'nyr' },
+    { season: '1968-1969', gp: 2, g: 0, a: 0, pts: 0, pm: -1, team: 'nyr' },
+  ],
+  'henririchard': [
+    { season: '1961-1962', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'mtl' },
+    { season: '1964-1965', gp: 13, g: 7, a: 4, pts: 11, pm: -5, team: 'mtl' },
+    { season: '1965-1966', gp: 8, g: 1, a: 4, pts: 5, pm: 3, team: 'mtl' },
+    { season: '1966-1967', gp: 10, g: 4, a: 6, pts: 10, pm: 4, team: 'mtl' },
+    { season: '1967-1968', gp: 13, g: 4, a: 4, pts: 8, pm: 5, team: 'mtl' },
+  ],
+  'howiehughes': [
+    { season: '1968-1969', gp: 7, g: 0, a: 0, pts: 0, pm: -7, team: 'lak' },
+  ],
+  'howiemenard': [
+    { season: '1967-1968', gp: 7, g: 0, a: 5, pts: 5, pm: -2, team: 'lak' },
+  ],
+  'irvspencer': [
+    { season: '1961-1962', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'nyr' },
+    { season: '1964-1965', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'det' },
+    { season: '1965-1966', gp: 3, g: 0, a: 0, pts: 0, pm: 1, team: 'det' },
+  ],
+  'jackegers': [
+    { season: '1969-1970', gp: 5, g: 3, a: 1, pts: 4, pm: -6, team: 'nyr' },
+  ],
+  'jacqueslaperrière': [
+    { season: '1964-1965', gp: 6, g: 1, a: 1, pts: 2, pm: -3, team: 'mtl' },
+    { season: '1966-1967', gp: 9, g: 0, a: 1, pts: 1, pm: 1, team: 'mtl' },
+    { season: '1967-1968', gp: 13, g: 1, a: 3, pts: 4, pm: 7, team: 'mtl' },
+    { season: '1968-1969', gp: 14, g: 1, a: 3, pts: 4, pm: 6, team: 'mtl' },
+  ],
+  'jacqueslemieux': [
+    { season: '1968-1969', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'lak' },
+  ],
+  'jacquesplante': [
+    { season: '1961-1962', gp: 6, w: 3, l: 17, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'mtl' },
+    { season: '1968-1969', gp: 10, w: 2, l: 29, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'stl' },
+    { season: '1969-1970', gp: 6, w: 1, l: 18, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'stl' },
+  ],
+  'jctremblay': [
+    { season: '1961-1962', gp: 6, g: 0, a: 2, pts: 2, pm: -1, team: 'mtl' },
+    { season: '1964-1965', gp: 13, g: 1, a: 9, pts: 10, pm: 4, team: 'mtl' },
+    { season: '1965-1966', gp: 10, g: 2, a: 9, pts: 11, pm: 1, team: 'mtl' },
+    { season: '1966-1967', gp: 10, g: 2, a: 4, pts: 6, pm: 8, team: 'mtl' },
+    { season: '1967-1968', gp: 13, g: 3, a: 6, pts: 9, pm: 14, team: 'mtl' },
+    { season: '1968-1969', gp: 13, g: 1, a: 4, pts: 5, pm: 8, team: 'mtl' },
+  ],
+  'jean-guygendron': [
+    { season: '1968-1969', gp: 4, g: 0, a: 0, pts: 0, pm: -5, team: 'phi' },
+  ],
+  'jean-guytalbot': [
+    { season: '1961-1962', gp: 6, g: 1, a: 1, pts: 2, pm: -1, team: 'mtl' },
+    { season: '1964-1965', gp: 13, g: 0, a: 1, pts: 1, pm: -1, team: 'mtl' },
+    { season: '1966-1967', gp: 10, g: 0, a: 0, pts: 0, pm: 3, team: 'mtl' },
+    { season: '1967-1968', gp: 18, g: 0, a: 2, pts: 2, pm: 3, team: 'stl' },
+    { season: '1968-1969', gp: 12, g: 0, a: 2, pts: 2, pm: 9, team: 'stl' },
+    { season: '1969-1970', gp: 16, g: 1, a: 6, pts: 7, pm: 0, team: 'stl' },
+  ],
+  'jeanbéliveau': [
+    { season: '1961-1962', gp: 6, g: 2, a: 1, pts: 3, pm: -3, team: 'mtl' },
+    { season: '1964-1965', gp: 13, g: 8, a: 8, pts: 16, pm: -1, team: 'mtl' },
+    { season: '1965-1966', gp: 10, g: 5, a: 5, pts: 10, pm: 4, team: 'mtl' },
+    { season: '1966-1967', gp: 10, g: 6, a: 5, pts: 11, pm: 2, team: 'mtl' },
+    { season: '1967-1968', gp: 10, g: 7, a: 4, pts: 11, pm: 4, team: 'mtl' },
+  ],
+  'jeangauthier': [
+    { season: '1967-1968', gp: 7, g: 1, a: 3, pts: 4, pm: -2, team: 'phi' },
+  ],
+  'jeanpronovost': [
+    { season: '1969-1970', gp: 10, g: 3, a: 4, pts: 7, pm: 8, team: 'pit' },
+  ],
+  'jeanratelle': [
+    { season: '1968-1969', gp: 4, g: 1, a: 0, pts: 1, pm: -3, team: 'nyr' },
+  ],
+  'jimdorey': [
+    { season: '1968-1969', gp: 4, g: 0, a: 1, pts: 1, pm: -5, team: 'tor' },
+  ],
+  'jimjohnson': [
+    { season: '1968-1969', gp: 3, g: 0, a: 0, pts: 0, pm: -4, team: 'phi' },
+  ],
+  'jimmypeters': [
+    { season: '1968-1969', gp: 11, g: 0, a: 2, pts: 2, pm: -1, team: 'lak' },
+  ],
+  'jimneilson': [
+    { season: '1966-1967', gp: 4, g: 1, a: 0, pts: 1, pm: -5, team: 'nyr' },
+    { season: '1967-1968', gp: 6, g: 0, a: 2, pts: 2, pm: 1, team: 'nyr' },
+    { season: '1968-1969', gp: 4, g: 0, a: 3, pts: 3, pm: -3, team: 'nyr' },
+    { season: '1969-1970', gp: 6, g: 0, a: 1, pts: 1, pm: -4, team: 'nyr' },
+  ],
+  'jimroberts': [
+    { season: '1964-1965', gp: 13, g: 0, a: 0, pts: 0, pm: -1, team: 'mtl' },
+    { season: '1965-1966', gp: 10, g: 1, a: 1, pts: 2, pm: 0, team: 'mtl' },
+    { season: '1966-1967', gp: 4, g: 1, a: 0, pts: 1, pm: 1, team: 'mtl' },
+    { season: '1968-1969', gp: 12, g: 1, a: 4, pts: 5, pm: 9, team: 'stl' },
+    { season: '1969-1970', gp: 16, g: 2, a: 3, pts: 5, pm: -3, team: 'stl' },
+  ],
+  'joewatson': [
+    { season: '1967-1968', gp: 7, g: 1, a: 1, pts: 2, pm: 0, team: 'phi' },
+  ],
+  'johnferguson': [
+    { season: '1965-1966', gp: 10, g: 2, a: 0, pts: 2, pm: -2, team: 'mtl' },
+    { season: '1966-1967', gp: 10, g: 4, a: 2, pts: 6, pm: 4, team: 'mtl' },
+    { season: '1967-1968', gp: 13, g: 3, a: 5, pts: 8, pm: 5, team: 'mtl' },
+    { season: '1968-1969', gp: 14, g: 4, a: 3, pts: 7, pm: 3, team: 'mtl' },
+  ],
+  'johnmacmillan': [
+    { season: '1961-1962', gp: 3, g: 0, a: 0, pts: 0, pm: 0, team: 'tor' },
+  ],
+  'johnmckenzie': [
+    { season: '1967-1968', gp: 4, g: 1, a: 1, pts: 2, pm: -3, team: 'bos' },
+    { season: '1968-1969', gp: 10, g: 2, a: 2, pts: 4, pm: 4, team: 'bos' },
+    { season: '1969-1970', gp: 14, g: 5, a: 12, pts: 17, pm: 12, team: 'bos' },
+  ],
+  'johnmiszuk': [
+    { season: '1967-1968', gp: 7, g: 0, a: 3, pts: 3, pm: 1, team: 'phi' },
+  ],
+  'johnnybower': [
+    { season: '1961-1962', gp: 10, w: 15, l: 10, sv_pct: 1.0, gaa: 0.0, so: 2, team: 'tor' },
+    { season: '1964-1965', gp: 5, w: 8, l: 13, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'tor' },
+    { season: '1964-1965', gp: 5, w: 7, l: 6, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'tor' },
+    { season: '1965-1966', gp: 2, w: 1, l: 1, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'tor' },
+    { season: '1966-1967', gp: 4, w: 14, l: 13, sv_pct: 1.0, gaa: 0.0, so: 1, team: 'tor' },
+    { season: '1968-1969', gp: 4, w: 9, l: 20, sv_pct: 1.0, gaa: 2.0, so: 0, team: 'tor' },
+    { season: '1968-1969', gp: 4, w: 0, l: 3, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'tor' },
+  ],
+  'johnnybucyk': [
+    { season: '1967-1968', gp: 3, g: 0, a: 2, pts: 2, pm: -4, team: 'bos' },
+    { season: '1968-1969', gp: 10, g: 5, a: 6, pts: 11, pm: 5, team: 'bos' },
+  ],
+  'johnnywilson': [
+    { season: '1961-1962', gp: 6, g: 2, a: 2, pts: 4, pm: 0, team: 'nyr' },
+  ],
+  'keithmccreary': [
+    { season: '1961-1962', gp: 1, g: 0, a: 0, pts: 0, pm: -1, team: 'mtl' },
+    { season: '1969-1970', gp: 10, g: 0, a: 4, pts: 4, pm: 4, team: 'pit' },
+  ],
+  'kenschinkel': [
+    { season: '1961-1962', gp: 2, g: 1, a: 0, pts: 1, pm: 0, team: 'nyr' },
+    { season: '1966-1967', gp: 4, g: 0, a: 1, pts: 1, pm: -1, team: 'nyr' },
+  ],
+  'kentdouglas': [
+    { season: '1964-1965', gp: 5, g: 0, a: 1, pts: 1, pm: -1, team: 'tor' },
+  ],
+  'larrycahan': [
+    { season: '1961-1962', gp: 6, g: 0, a: 0, pts: 0, pm: -4, team: 'nyr' },
+  ],
+  'larryhillman': [
+    { season: '1965-1966', gp: 4, g: 1, a: 1, pts: 2, pm: -4, team: 'tor' },
+    { season: '1966-1967', gp: 12, g: 1, a: 2, pts: 3, pm: 4, team: 'tor' },
+    { season: '1968-1969', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'mtl' },
+  ],
+  'larryjeffrey': [
+    { season: '1964-1965', gp: 2, g: 0, a: 0, pts: 0, pm: 1, team: 'det' },
+    { season: '1966-1967', gp: 6, g: 0, a: 1, pts: 1, pm: -1, team: 'tor' },
+    { season: '1967-1968', gp: 3, g: 0, a: 0, pts: 0, pm: -1, team: 'nyr' },
+  ],
+  'larrykeenan': [
+    { season: '1967-1968', gp: 18, g: 4, a: 5, pts: 9, pm: 1, team: 'stl' },
+    { season: '1969-1970', gp: 16, g: 7, a: 6, pts: 13, pm: 3, team: 'stl' },
+  ],
+  'larryzeidel': [
+    { season: '1967-1968', gp: 7, g: 0, a: 1, pts: 1, pm: 0, team: 'phi' },
+  ],
+  'leoboivin': [
+    { season: '1965-1966', gp: 12, g: 0, a: 1, pts: 1, pm: 2, team: 'det' },
+  ],
+  'leonrochefort': [
+    { season: '1965-1966', gp: 4, g: 1, a: 1, pts: 2, pm: 4, team: 'mtl' },
+    { season: '1966-1967', gp: 10, g: 1, a: 1, pts: 2, pm: 1, team: 'mtl' },
+    { season: '1968-1969', gp: 3, g: 0, a: 0, pts: 0, pm: -2, team: 'phi' },
+  ],
+  'lesbinkley': [
+    { season: '1969-1970', gp: 7, w: 0, l: 1, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'pit' },
+    { season: '1969-1970', gp: 7, w: 4, l: 6, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'pit' },
+  ],
+  'louangotti': [
+    { season: '1967-1968', gp: 7, g: 0, a: 0, pts: 0, pm: 1, team: 'phi' },
+  ],
+  'loufontinato': [
+    { season: '1961-1962', gp: 6, g: 0, a: 1, pts: 1, pm: 1, team: 'mtl' },
+  ],
+  'luciengrenier': [
+    { season: '1968-1969', gp: 2, g: 0, a: 0, pts: 0, pm: 0, team: 'mtl' },
+  ],
+  'marcelpronovost': [
+    { season: '1964-1965', gp: 7, g: 0, a: 3, pts: 3, pm: -2, team: 'det' },
+    { season: '1965-1966', gp: 4, g: 0, a: 0, pts: 0, pm: 0, team: 'tor' },
+    { season: '1966-1967', gp: 12, g: 1, a: 0, pts: 1, pm: 3, team: 'tor' },
+  ],
+  'michelbriere': [
+    { season: '1969-1970', gp: 10, g: 5, a: 3, pts: 8, pm: 6, team: 'pit' },
+  ],
+  'mickeyredmond': [
+    { season: '1968-1969', gp: 14, g: 2, a: 3, pts: 5, pm: 1, team: 'mtl' },
+  ],
+  'mikebyers': [
+    { season: '1968-1969', gp: 4, g: 0, a: 1, pts: 1, pm: -2, team: 'phi' },
+  ],
+  'mikecorbett': [
+    { season: '1967-1968', gp: 2, g: 0, a: 1, pts: 1, pm: 0, team: 'lak' },
+  ],
+  'mikewalton': [
+    { season: '1966-1967', gp: 12, g: 4, a: 3, pts: 7, pm: -3, team: 'tor' },
+  ],
+  'milanmarcetta': [
+    { season: '1966-1967', gp: 3, g: 0, a: 0, pts: 0, pm: 0, team: 'tor' },
+  ],
+  'murrayhall': [
+    { season: '1964-1965', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'det' },
+    { season: '1965-1966', gp: 1, g: 0, a: 0, pts: 0, pm: -1, team: 'det' },
+  ],
+  'murrayoliver': [
+    { season: '1968-1969', gp: 4, g: 1, a: 2, pts: 3, pm: -3, team: 'tor' },
+  ],
+  'nickharbaruk': [
+    { season: '1969-1970', gp: 10, g: 3, a: 0, pts: 3, pm: -2, team: 'pit' },
+  ],
+  'nicklibett': [
+    { season: '1969-1970', gp: 4, g: 2, a: 0, pts: 2, pm: -1, team: 'det' },
+  ],
+  'noelpicard': [
+    { season: '1964-1965', gp: 4, g: 0, a: 1, pts: 1, pm: 0, team: 'mtl' },
+    { season: '1967-1968', gp: 13, g: 0, a: 3, pts: 3, pm: -7, team: 'stl' },
+    { season: '1968-1969', gp: 12, g: 1, a: 4, pts: 5, pm: 4, team: 'stl' },
+    { season: '1969-1970', gp: 16, g: 0, a: 2, pts: 2, pm: -3, team: 'stl' },
+  ],
+  'noelprice': [
+    { season: '1965-1966', gp: 3, g: 0, a: 1, pts: 1, pm: -1, team: 'mtl' },
+  ],
+  'normullman': [
+    { season: '1968-1969', gp: 4, g: 1, a: 0, pts: 1, pm: -2, team: 'tor' },
+  ],
+  'parkermacdonald': [
+    { season: '1964-1965', gp: 7, g: 1, a: 1, pts: 2, pm: -2, team: 'det' },
+    { season: '1965-1966', gp: 9, g: 0, a: 0, pts: 0, pm: -5, team: 'det' },
+  ],
+  'pathannigan': [
+    { season: '1961-1962', gp: 4, g: 0, a: 0, pts: 0, pm: 0, team: 'nyr' },
+    { season: '1967-1968', gp: 7, g: 1, a: 2, pts: 3, pm: -2, team: 'phi' },
+  ],
+  'patquinn': [
+    { season: '1968-1969', gp: 4, g: 0, a: 0, pts: 0, pm: -5, team: 'tor' },
+  ],
+  'paulhenderson': [
+    { season: '1964-1965', gp: 7, g: 0, a: 2, pts: 2, pm: -3, team: 'det' },
+    { season: '1965-1966', gp: 12, g: 3, a: 3, pts: 6, pm: -1, team: 'det' },
+    { season: '1968-1969', gp: 4, g: 0, a: 1, pts: 1, pm: -2, team: 'tor' },
+  ],
+  'petegoegan': [
+    { season: '1965-1966', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'det' },
+  ],
+  'petestemkowski': [
+    { season: '1964-1965', gp: 6, g: 0, a: 3, pts: 3, pm: 2, team: 'tor' },
+    { season: '1965-1966', gp: 4, g: 0, a: 0, pts: 0, pm: -1, team: 'tor' },
+    { season: '1969-1970', gp: 4, g: 1, a: 1, pts: 2, pm: -3, team: 'det' },
+  ],
+  'philesposito': [
+    { season: '1968-1969', gp: 10, g: 8, a: 10, pts: 18, pm: 6, team: 'bos' },
+    { season: '1969-1970', gp: 14, g: 13, a: 14, pts: 27, pm: 12, team: 'bos' },
+  ],
+  'philgoyette': [
+    { season: '1961-1962', gp: 6, g: 1, a: 4, pts: 5, pm: 4, team: 'mtl' },
+    { season: '1967-1968', gp: 6, g: 0, a: 1, pts: 1, pm: -3, team: 'nyr' },
+    { season: '1968-1969', gp: 3, g: 0, a: 0, pts: 0, pm: -1, team: 'nyr' },
+    { season: '1969-1970', gp: 16, g: 3, a: 11, pts: 14, pm: 5, team: 'stl' },
+  ],
+  'pierrepilote': [
+    { season: '1968-1969', gp: 4, g: 0, a: 1, pts: 1, pm: -1, team: 'tor' },
+  ],
+  'pitmartin': [
+    { season: '1964-1965', gp: 3, g: 0, a: 1, pts: 1, pm: 1, team: 'det' },
+  ],
+  'poulpopiel': [
+    { season: '1967-1968', gp: 3, g: 1, a: 0, pts: 1, pm: -3, team: 'lak' },
+    { season: '1969-1970', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'det' },
+  ],
+  'ralphbackstrom': [
+    { season: '1961-1962', gp: 5, g: 0, a: 1, pts: 1, pm: -2, team: 'mtl' },
+    { season: '1964-1965', gp: 13, g: 2, a: 3, pts: 5, pm: -2, team: 'mtl' },
+    { season: '1965-1966', gp: 10, g: 3, a: 4, pts: 7, pm: -1, team: 'mtl' },
+    { season: '1966-1967', gp: 10, g: 5, a: 2, pts: 7, pm: 2, team: 'mtl' },
+  ],
+  'rayfortin': [
+    { season: '1967-1968', gp: 3, g: 0, a: 0, pts: 0, pm: -2, team: 'stl' },
+    { season: '1969-1970', gp: 3, g: 0, a: 0, pts: 0, pm: 1, team: 'stl' },
+  ],
+  'redberenson': [
+    { season: '1961-1962', gp: 5, g: 2, a: 0, pts: 2, pm: 2, team: 'mtl' },
+    { season: '1964-1965', gp: 9, g: 0, a: 1, pts: 1, pm: 1, team: 'mtl' },
+    { season: '1966-1967', gp: 4, g: 0, a: 1, pts: 1, pm: -1, team: 'nyr' },
+    { season: '1967-1968', gp: 18, g: 5, a: 2, pts: 7, pm: -4, team: 'stl' },
+    { season: '1968-1969', gp: 12, g: 7, a: 3, pts: 10, pm: 3, team: 'stl' },
+    { season: '1969-1970', gp: 16, g: 7, a: 5, pts: 12, pm: -2, team: 'stl' },
+  ],
+  'redkelly': [
+    { season: '1964-1965', gp: 6, g: 3, a: 2, pts: 5, pm: 2, team: 'tor' },
+    { season: '1966-1967', gp: 12, g: 0, a: 5, pts: 5, pm: -3, team: 'tor' },
+  ],
+  'reggiefleming': [
+    { season: '1966-1967', gp: 4, g: 0, a: 2, pts: 2, pm: -1, team: 'nyr' },
+    { season: '1968-1969', gp: 3, g: 0, a: 0, pts: 0, pm: 0, team: 'nyr' },
+  ],
+  'rickley': [
+    { season: '1968-1969', gp: 3, g: 0, a: 0, pts: 0, pm: -3, team: 'tor' },
+  ],
+  'ricksmith': [
+    { season: '1968-1969', gp: 9, g: 0, a: 0, pts: 0, pm: 5, team: 'bos' },
+    { season: '1969-1970', gp: 14, g: 1, a: 3, pts: 4, pm: 10, team: 'bos' },
+  ],
+  'rodgilbert': [
+    { season: '1961-1962', gp: 4, g: 2, a: 3, pts: 5, pm: 2, team: 'nyr' },
+    { season: '1966-1967', gp: 4, g: 2, a: 2, pts: 4, pm: -2, team: 'nyr' },
+    { season: '1967-1968', gp: 6, g: 5, a: 0, pts: 5, pm: 3, team: 'nyr' },
+    { season: '1968-1969', gp: 4, g: 1, a: 0, pts: 1, pm: 0, team: 'nyr' },
+  ],
+  'rodseiling': [
+    { season: '1968-1969', gp: 4, g: 1, a: 0, pts: 1, pm: -3, team: 'nyr' },
+    { season: '1969-1970', gp: 2, g: 0, a: 0, pts: 0, pm: -2, team: 'nyr' },
+  ],
+  'rogercrozier': [
+    { season: '1964-1965', gp: 7, w: 5, l: 15, sv_pct: 3.0, gaa: 0.0, so: 1, team: 'det' },
+    { season: '1964-1965', gp: 7, w: 1, l: 12, sv_pct: 0.0, gaa: 1.0, so: 0, team: 'det' },
+    { season: '1965-1966', gp: 12, w: 16, l: 11, sv_pct: 2.0, gaa: 0.0, so: 1, team: 'det' },
+    { season: '1969-1970', gp: 1, w: 14, l: 10, sv_pct: 1.0, gaa: 4.0, so: 5, team: 'det' },
+  ],
+  'rogievachon': [
+    { season: '1966-1967', gp: 9, w: 6, l: 10, sv_pct: 5.0, gaa: 0.0, so: 1, team: 'mtl' },
+    { season: '1967-1968', gp: 2, w: 2, l: 14, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'mtl' },
+    { season: '1968-1969', gp: 8, w: 4, l: 16, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'mtl' },
+  ],
+  'ronanderson': [
+    { season: '1968-1969', gp: 4, g: 0, a: 0, pts: 0, pm: -2, team: 'lak' },
+    { season: '1969-1970', gp: 1, g: 0, a: 0, pts: 0, pm: -1, team: 'stl' },
+  ],
+  'ronellis': [
+    { season: '1964-1965', gp: 6, g: 3, a: 0, pts: 3, pm: 4, team: 'tor' },
+    { season: '1965-1966', gp: 4, g: 0, a: 0, pts: 0, pm: -2, team: 'tor' },
+    { season: '1966-1967', gp: 12, g: 2, a: 1, pts: 3, pm: -2, team: 'tor' },
+    { season: '1968-1969', gp: 4, g: 2, a: 1, pts: 3, pm: -2, team: 'tor' },
+  ],
+  'ronmurphy': [
+    { season: '1964-1965', gp: 5, g: 0, a: 1, pts: 1, pm: -3, team: 'det' },
+  ],
+  'ronschock': [
+    { season: '1967-1968', gp: 12, g: 1, a: 2, pts: 3, pm: -4, team: 'stl' },
+    { season: '1969-1970', gp: 10, g: 1, a: 6, pts: 7, pm: 0, team: 'pit' },
+  ],
+  'ronstewart': [
+    { season: '1961-1962', gp: 11, g: 1, a: 6, pts: 7, pm: -4, team: 'tor' },
+    { season: '1964-1965', gp: 6, g: 0, a: 1, pts: 1, pm: 1, team: 'tor' },
+    { season: '1967-1968', gp: 6, g: 1, a: 1, pts: 2, pm: -6, team: 'nyr' },
+    { season: '1969-1970', gp: 6, g: 0, a: 0, pts: 0, pm: -5, team: 'nyr' },
+  ],
+  'rosairepaiement': [
+    { season: '1967-1968', gp: 3, g: 3, a: 0, pts: 3, pm: 2, team: 'phi' },
+  ],
+  'royedwards': [
+    { season: '1969-1970', gp: 4, w: 11, l: 12, sv_pct: 2.0, gaa: 0.0, so: 1, team: 'det' },
+    { season: '1969-1970', gp: 4, w: 3, l: 7, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'det' },
+  ],
+  'réallemieux': [
+    { season: '1967-1968', gp: 7, g: 1, a: 1, pts: 2, pm: -1, team: 'lak' },
+    { season: '1968-1969', gp: 11, g: 1, a: 3, pts: 4, pm: -6, team: 'lak' },
+  ],
+  'sergesavard': [
+    { season: '1968-1969', gp: 14, g: 4, a: 6, pts: 10, pm: 2, team: 'mtl' },
+  ],
+  'sethmartin': [
+    { season: '1967-1968', gp: 2, w: 5, l: 18, sv_pct: 1.0, gaa: 0.0, so: 2, team: 'stl' },
+    { season: '1967-1968', gp: 2, w: 5, l: 10, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'stl' },
+  ],
+  'simonnolet': [
+    { season: '1967-1968', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'phi' },
+  ],
+  'skipkrake': [
+    { season: '1968-1969', gp: 6, g: 1, a: 0, pts: 1, pm: -1, team: 'lak' },
+  ],
+  'tedgreen': [
+    { season: '1967-1968', gp: 4, g: 1, a: 1, pts: 2, pm: -3, team: 'bos' },
+    { season: '1968-1969', gp: 10, g: 2, a: 7, pts: 9, pm: 3, team: 'bos' },
+  ],
+  'tedhampson': [
+    { season: '1961-1962', gp: 6, g: 0, a: 1, pts: 1, pm: 0, team: 'nyr' },
+  ],
+  'tedharris': [
+    { season: '1964-1965', gp: 13, g: 0, a: 5, pts: 5, pm: -1, team: 'mtl' },
+    { season: '1965-1966', gp: 10, g: 0, a: 0, pts: 0, pm: 2, team: 'mtl' },
+    { season: '1966-1967', gp: 10, g: 0, a: 1, pts: 1, pm: 6, team: 'mtl' },
+    { season: '1967-1968', gp: 13, g: 0, a: 4, pts: 4, pm: 10, team: 'mtl' },
+    { season: '1968-1969', gp: 14, g: 1, a: 2, pts: 3, pm: 1, team: 'mtl' },
+  ],
+  'tedirvine': [
+    { season: '1967-1968', gp: 6, g: 1, a: 3, pts: 4, pm: 0, team: 'lak' },
+    { season: '1968-1969', gp: 11, g: 5, a: 1, pts: 6, pm: -3, team: 'lak' },
+    { season: '1969-1970', gp: 6, g: 1, a: 2, pts: 3, pm: 2, team: 'nyr' },
+  ],
+  'tedlindsay': [
+    { season: '1964-1965', gp: 7, g: 3, a: 0, pts: 3, pm: -4, team: 'det' },
+  ],
+  'terrycrisp': [
+    { season: '1968-1969', gp: 12, g: 3, a: 4, pts: 7, pm: 8, team: 'stl' },
+    { season: '1969-1970', gp: 16, g: 2, a: 3, pts: 5, pm: -8, team: 'stl' },
+  ],
+  'terrygray': [
+    { season: '1967-1968', gp: 7, g: 0, a: 2, pts: 2, pm: -3, team: 'lak' },
+    { season: '1968-1969', gp: 11, g: 3, a: 2, pts: 5, pm: 1, team: 'stl' },
+    { season: '1969-1970', gp: 16, g: 2, a: 1, pts: 3, pm: -7, team: 'stl' },
+  ],
+  'terryharper': [
+    { season: '1965-1966', gp: 10, g: 2, a: 3, pts: 5, pm: 6, team: 'mtl' },
+    { season: '1966-1967', gp: 10, g: 0, a: 1, pts: 1, pm: 6, team: 'mtl' },
+    { season: '1967-1968', gp: 13, g: 0, a: 1, pts: 1, pm: 7, team: 'mtl' },
+    { season: '1968-1969', gp: 11, g: 0, a: 0, pts: 0, pm: 1, team: 'mtl' },
+  ],
+  'terrysawchuk': [
+    { season: '1964-1965', gp: 1, w: 1, l: 11, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'tor' },
+    { season: '1965-1966', gp: 2, w: 7, l: 13, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'tor' },
+    { season: '1965-1966', gp: 2, w: 4, l: 12, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'tor' },
+    { season: '1966-1967', gp: 10, w: 6, l: 12, sv_pct: 0.0, gaa: 1.0, so: 1, team: 'tor' },
+    { season: '1967-1968', gp: 5, w: 5, l: 15, sv_pct: 2.0, gaa: 0.0, so: 1, team: 'lak' },
+    { season: '1967-1968', gp: 5, w: 8, l: 9, sv_pct: 1.0, gaa: 0.0, so: 1, team: 'lak' },
+    { season: '1969-1970', gp: 3, w: 9, l: 9, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'nyr' },
+    { season: '1969-1970', gp: 3, w: 8, l: 7, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'nyr' },
+  ],
+  'timecclestone': [
+    { season: '1967-1968', gp: 12, g: 1, a: 2, pts: 3, pm: -2, team: 'stl' },
+    { season: '1968-1969', gp: 12, g: 2, a: 2, pts: 4, pm: 5, team: 'stl' },
+  ],
+  'timhorton': [
+    { season: '1965-1966', gp: 4, g: 1, a: 0, pts: 1, pm: -2, team: 'tor' },
+    { season: '1968-1969', gp: 4, g: 0, a: 0, pts: 0, pm: -6, team: 'tor' },
+    { season: '1969-1970', gp: 6, g: 1, a: 1, pts: 2, pm: -3, team: 'nyr' },
+  ],
+  'valfonteyne': [
+    { season: '1964-1965', gp: 5, g: 0, a: 1, pts: 1, pm: -2, team: 'det' },
+    { season: '1965-1966', gp: 12, g: 1, a: 0, pts: 1, pm: -1, team: 'det' },
+  ],
+  'vichadfield': [
+    { season: '1961-1962', gp: 4, g: 0, a: 0, pts: 0, pm: -1, team: 'nyr' },
+    { season: '1966-1967', gp: 4, g: 1, a: 0, pts: 1, pm: -3, team: 'nyr' },
+  ],
+  'walttkaczuk': [
+    { season: '1969-1970', gp: 6, g: 2, a: 1, pts: 3, pm: 1, team: 'nyr' },
+  ],
+  'warrengodfrey': [
+    { season: '1964-1965', gp: 4, g: 0, a: 1, pts: 1, pm: -2, team: 'det' },
+    { season: '1965-1966', gp: 4, g: 0, a: 0, pts: 0, pm: 0, team: 'det' },
+  ],
+  'waynecarleton': [
+    { season: '1969-1970', gp: 14, g: 2, a: 4, pts: 6, pm: 4, team: 'bos' },
+  ],
+  'waynecashman': [
+    { season: '1967-1968', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'bos' },
+    { season: '1969-1970', gp: 14, g: 5, a: 4, pts: 9, pm: 5, team: 'bos' },
+  ],
+  'wayneconnelly': [
+    { season: '1969-1970', gp: 4, g: 1, a: 3, pts: 4, pm: -7, team: 'det' },
+  ],
+  'waynehillman': [
+    { season: '1966-1967', gp: 4, g: 0, a: 0, pts: 0, pm: -7, team: 'nyr' },
+  ],
+  'waynerutledge': [
+    { season: '1967-1968', gp: 3, w: 3, l: 17, sv_pct: 2.0, gaa: 0.0, so: 1, team: 'lak' },
+    { season: '1968-1969', gp: 5, w: 3, l: 19, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'lak' },
+    { season: '1968-1969', gp: 5, w: 8, l: 7, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'lak' },
+  ],
+  'yvancournoyer': [
+    { season: '1964-1965', gp: 12, g: 3, a: 1, pts: 4, pm: -2, team: 'mtl' },
+    { season: '1965-1966', gp: 10, g: 2, a: 3, pts: 5, pm: 1, team: 'mtl' },
+    { season: '1966-1967', gp: 10, g: 2, a: 3, pts: 5, pm: -1, team: 'mtl' },
+    { season: '1967-1968', gp: 13, g: 6, a: 8, pts: 14, pm: 5, team: 'mtl' },
+    { season: '1968-1969', gp: 14, g: 4, a: 7, pts: 11, pm: 2, team: 'mtl' },
+  ],
+};

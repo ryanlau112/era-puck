@@ -1,0 +1,3537 @@
+export const PLAYER_PLAYOFF_SEASONS = {
+  'aaronbroten': [
+    { season: '1987-1988', gp: 20, g: 5, a: 11, pts: 16, pm: -9, team: 'njd' },
+  ],
+  'adamcreighton': [
+    { season: '1988-1989', gp: 15, g: 5, a: 6, pts: 11, pm: -1, team: 'chi' },
+    { season: '1989-1990', gp: 20, g: 3, a: 6, pts: 9, pm: 1, team: 'chi' },
+  ],
+  'adamgraves': [
+    { season: '1988-1989', gp: 5, g: 0, a: 0, pts: 0, pm: -1, team: 'det' },
+    { season: '1989-1990', gp: 22, g: 5, a: 6, pts: 11, pm: 1, team: 'edm' },
+  ],
+  'adamoates': [
+    { season: '1986-1987', gp: 16, g: 4, a: 7, pts: 11, pm: 7, team: 'det' },
+    { season: '1988-1989', gp: 6, g: 0, a: 8, pts: 8, pm: -1, team: 'det' },
+    { season: '1989-1990', gp: 12, g: 2, a: 12, pts: 14, pm: -10, team: 'stl' },
+  ],
+  'alainchevrier': [
+    { season: '1988-1989', gp: 16, w: 1, l: 15, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'chi' },
+  ],
+  'alainvigneault': [
+    { season: '1982-1983', gp: 4, g: 0, a: 1, pts: 1, pm: -1, team: 'stl' },
+  ],
+  'alanhaworth': [
+    { season: '1980-1981', gp: 7, g: 4, a: 4, pts: 8, pm: -3, team: 'buf' },
+    { season: '1981-1982', gp: 3, g: 0, a: 1, pts: 1, pm: -3, team: 'buf' },
+  ],
+  'alankerr': [
+    { season: '1984-1985', gp: 4, g: 1, a: 0, pts: 1, pm: 0, team: 'nyi' },
+    { season: '1987-1988', gp: 6, g: 1, a: 0, pts: 1, pm: 0, team: 'nyi' },
+  ],
+  'alexandermogilny': [
+    { season: '1989-1990', gp: 4, g: 0, a: 1, pts: 1, pm: -2, team: 'buf' },
+  ],
+  'alexeikasatonov': [
+    { season: '1989-1990', gp: 6, g: 0, a: 3, pts: 3, pm: -2, team: 'njd' },
+  ],
+  'alhill': [
+    { season: '1981-1982', gp: 3, g: 0, a: 0, pts: 0, pm: -2, team: 'phi' },
+    { season: '1986-1987', gp: 9, g: 2, a: 1, pts: 3, pm: 2, team: 'phi' },
+    { season: '1987-1988', gp: 1, g: 0, a: 1, pts: 1, pm: 1, team: 'phi' },
+  ],
+  'aliafrate': [
+    { season: '1986-1987', gp: 13, g: 1, a: 3, pts: 4, pm: 0, team: 'tor' },
+    { season: '1987-1988', gp: 6, g: 3, a: 4, pts: 7, pm: -4, team: 'tor' },
+  ],
+  'allanbester': [
+    { season: '1986-1987', gp: 1, w: 1, l: 6, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'tor' },
+    { season: '1986-1987', gp: 1, w: 8, l: 6, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'tor' },
+    { season: '1987-1988', gp: 5, w: 6, l: 18, sv_pct: 1.0, gaa: 0.0, so: 1, team: 'tor' },
+    { season: '1989-1990', gp: 4, w: 3, l: 12, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'tor' },
+  ],
+  'allenpedersen': [
+    { season: '1986-1987', gp: 4, g: 0, a: 0, pts: 0, pm: -5, team: 'bos' },
+    { season: '1987-1988', gp: 21, g: 0, a: 0, pts: 0, pm: 2, team: 'bos' },
+    { season: '1988-1989', gp: 10, g: 0, a: 0, pts: 0, pm: -2, team: 'bos' },
+  ],
+  'almacinnis': [
+    { season: '1983-1984', gp: 11, g: 2, a: 12, pts: 14, pm: -1, team: 'cgy' },
+    { season: '1984-1985', gp: 4, g: 1, a: 2, pts: 3, pm: -1, team: 'cgy' },
+    { season: '1985-1986', gp: 21, g: 4, a: 15, pts: 19, pm: 10, team: 'cgy' },
+    { season: '1988-1989', gp: 22, g: 7, a: 24, pts: 31, pm: 6, team: 'cgy' },
+    { season: '1989-1990', gp: 6, g: 2, a: 3, pts: 5, pm: 1, team: 'cgy' },
+  ],
+  'alsecord': [
+    { season: '1986-1987', gp: 4, g: 0, a: 0, pts: 0, pm: -2, team: 'chi' },
+    { season: '1988-1989', gp: 14, g: 0, a: 4, pts: 4, pm: 2, team: 'phi' },
+    { season: '1989-1990', gp: 12, g: 0, a: 0, pts: 0, pm: -2, team: 'chi' },
+  ],
+  'anatolisemenov': [
+    { season: '1989-1990', gp: 2, g: 0, a: 0, pts: 0, pm: -1, team: 'edm' },
+  ],
+  'anderscarlsson': [
+    { season: '1987-1988', gp: 3, g: 1, a: 0, pts: 1, pm: 1, team: 'njd' },
+  ],
+  'anderseldebrink': [
+    { season: '1981-1982', gp: 13, g: 0, a: 0, pts: 0, pm: 2, team: 'van' },
+  ],
+  'andershedberg': [
+    { season: '1980-1981', gp: 14, g: 8, a: 8, pts: 16, pm: 4, team: 'nyr' },
+    { season: '1982-1983', gp: 9, g: 4, a: 8, pts: 12, pm: 3, team: 'nyr' },
+    { season: '1983-1984', gp: 5, g: 1, a: 0, pts: 1, pm: 1, team: 'nyr' },
+    { season: '1984-1985', gp: 3, g: 2, a: 1, pts: 3, pm: -1, team: 'nyr' },
+  ],
+  'andershåkansson': [
+    { season: '1984-1985', gp: 3, g: 0, a: 0, pts: 0, pm: 0, team: 'lak' },
+  ],
+  'anderskallur': [
+    { season: '1980-1981', gp: 12, g: 4, a: 3, pts: 7, pm: 1, team: 'nyi' },
+    { season: '1981-1982', gp: 19, g: 1, a: 6, pts: 7, pm: 1, team: 'nyi' },
+    { season: '1983-1984', gp: 17, g: 2, a: 2, pts: 4, pm: 0, team: 'nyi' },
+  ],
+  'andrédoré': [
+    { season: '1982-1983', gp: 4, g: 0, a: 1, pts: 1, pm: -2, team: 'stl' },
+  ],
+  'andréstlaurent': [
+    { season: '1980-1981', gp: 3, g: 0, a: 1, pts: 1, pm: -3, team: 'lak' },
+  ],
+  'andybrickley': [
+    { season: '1987-1988', gp: 4, g: 0, a: 1, pts: 1, pm: 0, team: 'njd' },
+    { season: '1988-1989', gp: 10, g: 0, a: 2, pts: 2, pm: -6, team: 'bos' },
+  ],
+  'andymoog': [
+    { season: '1982-1983', gp: 16, w: 12, l: 21, sv_pct: 3.0, gaa: 0.0, so: 2, team: 'edm' },
+    { season: '1982-1983', gp: 16, w: 8, l: 8, sv_pct: 1.0, gaa: 0.0, so: 2, team: 'edm' },
+    { season: '1983-1984', gp: 7, w: 11, l: 12, sv_pct: 0.0, gaa: 0.0, so: 3, team: 'edm' },
+    { season: '1984-1985', gp: 2, w: 4, l: 19, sv_pct: 3.0, gaa: 0.0, so: 0, team: 'edm' },
+    { season: '1984-1985', gp: 2, w: 4, l: 13, sv_pct: 0.0, gaa: 1.0, so: 1, team: 'edm' },
+    { season: '1985-1986', gp: 1, w: 5, l: 5, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'edm' },
+    { season: '1987-1988', gp: 7, w: 5, l: 13, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'bos' },
+    { season: '1987-1988', gp: 7, w: 0, l: 1, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'bos' },
+    { season: '1988-1989', gp: 6, w: 16, l: 14, sv_pct: 0.0, gaa: 1.0, so: 3, team: 'bos' },
+    { season: '1988-1989', gp: 6, w: 4, l: 12, sv_pct: 2.0, gaa: 0.0, so: 0, team: 'bos' },
+    { season: '1989-1990', gp: 20, w: 14, l: 7, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'bos' },
+    { season: '1989-1990', gp: 20, w: 3, l: 13, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'bos' },
+  ],
+  'andyschliebener': [
+    { season: '1981-1982', gp: 3, g: 0, a: 0, pts: 0, pm: 0, team: 'van' },
+    { season: '1983-1984', gp: 3, g: 0, a: 0, pts: 0, pm: -2, team: 'van' },
+  ],
+  'arihaanpää': [
+    { season: '1986-1987', gp: 6, g: 0, a: 0, pts: 0, pm: -1, team: 'nyi' },
+  ],
+  'barrybeck': [
+    { season: '1981-1982', gp: 10, g: 1, a: 5, pts: 6, pm: -4, team: 'nyr' },
+    { season: '1984-1985', gp: 3, g: 0, a: 1, pts: 1, pm: -2, team: 'nyr' },
+  ],
+  'barrymelrose': [
+    { season: '1982-1983', gp: 4, g: 0, a: 1, pts: 1, pm: 4, team: 'tor' },
+  ],
+  'barrypederson': [
+    { season: '1981-1982', gp: 11, g: 7, a: 11, pts: 18, pm: 5, team: 'bos' },
+    { season: '1983-1984', gp: 3, g: 0, a: 1, pts: 1, pm: -3, team: 'bos' },
+    { season: '1985-1986', gp: 3, g: 1, a: 0, pts: 1, pm: 1, team: 'bos' },
+  ],
+  'behnwilson': [
+    { season: '1980-1981', gp: 12, g: 2, a: 10, pts: 12, pm: 7, team: 'phi' },
+  ],
+  'benoîthogue': [
+    { season: '1988-1989', gp: 5, g: 0, a: 0, pts: 0, pm: -1, team: 'buf' },
+    { season: '1989-1990', gp: 3, g: 0, a: 0, pts: 0, pm: 0, team: 'buf' },
+  ],
+  'berniefederko': [
+    { season: '1981-1982', gp: 10, g: 3, a: 15, pts: 18, pm: 8, team: 'stl' },
+    { season: '1982-1983', gp: 4, g: 2, a: 3, pts: 5, pm: -3, team: 'stl' },
+    { season: '1983-1984', gp: 11, g: 4, a: 4, pts: 8, pm: -5, team: 'stl' },
+    { season: '1985-1986', gp: 19, g: 7, a: 14, pts: 21, pm: 2, team: 'stl' },
+    { season: '1987-1988', gp: 10, g: 2, a: 6, pts: 8, pm: -6, team: 'stl' },
+    { season: '1988-1989', gp: 10, g: 4, a: 8, pts: 12, pm: -2, team: 'stl' },
+  ],
+  'bernienicholls': [
+    { season: '1981-1982', gp: 10, g: 4, a: 0, pts: 4, pm: -9, team: 'lak' },
+    { season: '1986-1987', gp: 5, g: 2, a: 5, pts: 7, pm: 1, team: 'lak' },
+    { season: '1987-1988', gp: 5, g: 2, a: 6, pts: 8, pm: -3, team: 'lak' },
+    { season: '1988-1989', gp: 11, g: 7, a: 9, pts: 16, pm: -2, team: 'lak' },
+    { season: '1989-1990', gp: 10, g: 7, a: 5, pts: 12, pm: 1, team: 'nyr' },
+  ],
+  'billbarber': [
+    { season: '1980-1981', gp: 12, g: 11, a: 5, pts: 16, pm: 7, team: 'phi' },
+    { season: '1981-1982', gp: 4, g: 1, a: 5, pts: 6, pm: 1, team: 'phi' },
+  ],
+  'billclement': [
+    { season: '1981-1982', gp: 3, g: 0, a: 0, pts: 0, pm: 0, team: 'cgy' },
+  ],
+  'billhajt': [
+    { season: '1981-1982', gp: 2, g: 0, a: 0, pts: 0, pm: -5, team: 'buf' },
+    { season: '1982-1983', gp: 10, g: 0, a: 0, pts: 0, pm: -1, team: 'buf' },
+  ],
+  'billkitchen': [
+    { season: '1981-1982', gp: 3, g: 0, a: 1, pts: 1, pm: 0, team: 'mtl' },
+  ],
+  'billodwyer': [
+    { season: '1989-1990', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'bos' },
+  ],
+  'billranford': [
+    { season: '1985-1986', gp: 2, w: 11, l: 9, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'bos' },
+    { season: '1985-1986', gp: 2, w: 2, l: 17, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'bos' },
+    { season: '1986-1987', gp: 2, w: 4, l: 16, sv_pct: 0.0, gaa: 1.0, so: 1, team: 'bos' },
+    { season: '1986-1987', gp: 2, w: 4, l: 10, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'bos' },
+    { season: '1989-1990', gp: 22, w: 5, l: 31, sv_pct: 2.0, gaa: 0.0, so: 2, team: 'edm' },
+    { season: '1989-1990', gp: 22, w: 11, l: 6, sv_pct: 4.0, gaa: 0.0, so: 1, team: 'edm' },
+  ],
+  'billroot': [
+    { season: '1986-1987', gp: 13, g: 1, a: 0, pts: 1, pm: 0, team: 'tor' },
+    { season: '1987-1988', gp: 2, g: 0, a: 0, pts: 0, pm: 0, team: 'phi' },
+  ],
+  'billstewart': [
+    { season: '1980-1981', gp: 4, g: 1, a: 0, pts: 1, pm: -3, team: 'stl' },
+  ],
+  'billwatson': [
+    { season: '1986-1987', gp: 4, g: 0, a: 1, pts: 1, pm: -1, team: 'chi' },
+  ],
+  'billycarroll': [
+    { season: '1980-1981', gp: 18, g: 3, a: 9, pts: 12, pm: 14, team: 'nyi' },
+    { season: '1981-1982', gp: 19, g: 2, a: 2, pts: 4, pm: 4, team: 'nyi' },
+    { season: '1982-1983', gp: 20, g: 1, a: 1, pts: 2, pm: -1, team: 'nyi' },
+    { season: '1983-1984', gp: 5, g: 0, a: 0, pts: 0, pm: 0, team: 'nyi' },
+    { season: '1984-1985', gp: 9, g: 0, a: 0, pts: 0, pm: 3, team: 'edm' },
+  ],
+  'billyharris': [
+    { season: '1980-1981', gp: 4, g: 2, a: 1, pts: 3, pm: -4, team: 'lak' },
+    { season: '1982-1983', gp: 4, g: 0, a: 1, pts: 1, pm: -4, team: 'tor' },
+  ],
+  'billysmith': [
+    { season: '1980-1981', gp: 17, w: 0, l: 0, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'nyi' },
+    { season: '1981-1982', gp: 18, w: 9, l: 12, sv_pct: 0.0, gaa: 0.0, so: 3, team: 'nyi' },
+    { season: '1981-1982', gp: 18, w: 3, l: 2, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'nyi' },
+    { season: '1982-1983', gp: 17, w: 2, l: 30, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'nyi' },
+    { season: '1983-1984', gp: 21, w: 8, l: 12, sv_pct: 0.0, gaa: 0.0, so: 2, team: 'nyi' },
+    { season: '1983-1984', gp: 21, w: 3, l: 16, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'nyi' },
+    { season: '1984-1985', gp: 6, w: 4, l: 16, sv_pct: 0.0, gaa: 1.0, so: 0, team: 'nyi' },
+    { season: '1985-1986', gp: 1, w: 11, l: 12, sv_pct: 0.0, gaa: 0.0, so: 2, team: 'nyi' },
+    { season: '1986-1987', gp: 2, w: 10, l: 8, sv_pct: 1.0, gaa: 0.0, so: 1, team: 'nyi' },
+    { season: '1986-1987', gp: 2, w: 1, l: 13, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'nyi' },
+  ],
+  'blairchapman': [
+    { season: '1980-1981', gp: 9, g: 2, a: 5, pts: 7, pm: -2, team: 'stl' },
+    { season: '1981-1982', gp: 3, g: 0, a: 0, pts: 0, pm: 0, team: 'stl' },
+  ],
+  'blairmacdonald': [
+    { season: '1980-1981', gp: 3, g: 0, a: 1, pts: 1, pm: -1, team: 'van' },
+    { season: '1981-1982', gp: 3, g: 0, a: 0, pts: 0, pm: -1, team: 'van' },
+    { season: '1982-1983', gp: 2, g: 0, a: 2, pts: 2, pm: 1, team: 'van' },
+  ],
+  'blakedunlop': [
+    { season: '1980-1981', gp: 11, g: 0, a: 3, pts: 3, pm: -3, team: 'stl' },
+    { season: '1981-1982', gp: 10, g: 2, a: 2, pts: 4, pm: -5, team: 'stl' },
+    { season: '1982-1983', gp: 4, g: 1, a: 1, pts: 2, pm: -3, team: 'stl' },
+    { season: '1983-1984', gp: 4, g: 0, a: 1, pts: 1, pm: -2, team: 'det' },
+  ],
+  'bobbassen': [
+    { season: '1986-1987', gp: 14, g: 1, a: 2, pts: 3, pm: 2, team: 'nyi' },
+  ],
+  'bobbeers': [
+    { season: '1989-1990', gp: 14, g: 1, a: 1, pts: 2, pm: 1, team: 'bos' },
+  ],
+  'bobbourne': [
+    { season: '1982-1983', gp: 20, g: 8, a: 20, pts: 28, pm: 19, team: 'nyi' },
+    { season: '1983-1984', gp: 8, g: 1, a: 1, pts: 2, pm: -2, team: 'nyi' },
+    { season: '1984-1985', gp: 10, g: 0, a: 2, pts: 2, pm: -2, team: 'nyi' },
+    { season: '1985-1986', gp: 3, g: 0, a: 0, pts: 0, pm: -2, team: 'nyi' },
+  ],
+  'bobbrooke': [
+    { season: '1984-1985', gp: 3, g: 0, a: 0, pts: 0, pm: 0, team: 'nyr' },
+    { season: '1989-1990', gp: 5, g: 0, a: 0, pts: 0, pm: 0, team: 'njd' },
+  ],
+  'bobbycarpenter': [
+    { season: '1986-1987', gp: 5, g: 1, a: 2, pts: 3, pm: -4, team: 'lak' },
+    { season: '1987-1988', gp: 5, g: 1, a: 1, pts: 2, pm: -7, team: 'lak' },
+    { season: '1988-1989', gp: 8, g: 1, a: 1, pts: 2, pm: -6, team: 'bos' },
+    { season: '1989-1990', gp: 21, g: 4, a: 6, pts: 10, pm: -3, team: 'bos' },
+  ],
+  'bobbyclarke': [
+    { season: '1980-1981', gp: 12, g: 3, a: 3, pts: 6, pm: 3, team: 'phi' },
+    { season: '1981-1982', gp: 4, g: 4, a: 2, pts: 6, pm: 3, team: 'phi' },
+  ],
+  'bobbygould': [
+    { season: '1980-1981', gp: 11, g: 3, a: 1, pts: 4, pm: 0, team: 'cgy' },
+    { season: '1989-1990', gp: 17, g: 0, a: 0, pts: 0, pm: -3, team: 'bos' },
+  ],
+  'bobbylalonde': [
+    { season: '1980-1981', gp: 3, g: 2, a: 1, pts: 3, pm: 3, team: 'bos' },
+  ],
+  'bobbyschmautz': [
+    { season: '1980-1981', gp: 3, g: 0, a: 0, pts: 0, pm: -1, team: 'van' },
+  ],
+  'bobbysimpson': [
+    { season: '1981-1982', gp: 2, g: 0, a: 0, pts: 0, pm: 0, team: 'pit' },
+  ],
+  'bobbysmith': [
+    { season: '1984-1985', gp: 12, g: 5, a: 6, pts: 11, pm: 2, team: 'mtl' },
+    { season: '1985-1986', gp: 20, g: 7, a: 8, pts: 15, pm: -2, team: 'mtl' },
+    { season: '1986-1987', gp: 17, g: 9, a: 9, pts: 18, pm: 0, team: 'mtl' },
+    { season: '1987-1988', gp: 11, g: 3, a: 4, pts: 7, pm: -5, team: 'mtl' },
+    { season: '1989-1990', gp: 11, g: 1, a: 4, pts: 5, pm: 3, team: 'mtl' },
+  ],
+  'bobcorkum': [
+    { season: '1989-1990', gp: 5, g: 1, a: 0, pts: 1, pm: 0, team: 'buf' },
+  ],
+  'bobcrawford': [
+    { season: '1982-1983', gp: 4, g: 0, a: 0, pts: 0, pm: -1, team: 'stl' },
+  ],
+  'bobfroese': [
+    { season: '1983-1984', gp: 3, w: 2, l: 16, sv_pct: 1.0, gaa: 0.0, so: 1, team: 'phi' },
+    { season: '1984-1985', gp: 4, w: 4, l: 2, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'phi' },
+    { season: '1985-1986', gp: 5, w: 16, l: 24, sv_pct: 5.0, gaa: 1.0, so: 1, team: 'phi' },
+    { season: '1986-1987', gp: 4, w: 11, l: 14, sv_pct: 0.0, gaa: 0.0, so: 3, team: 'nyr' },
+    { season: '1986-1987', gp: 4, w: 5, l: 10, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'nyr' },
+    { season: '1988-1989', gp: 2, w: 14, l: 20, sv_pct: 5.0, gaa: 0.0, so: 3, team: 'nyr' },
+  ],
+  'bobgainey': [
+    { season: '1980-1981', gp: 3, g: 0, a: 0, pts: 0, pm: -5, team: 'mtl' },
+    { season: '1981-1982', gp: 5, g: 0, a: 1, pts: 1, pm: -1, team: 'mtl' },
+    { season: '1982-1983', gp: 3, g: 0, a: 0, pts: 0, pm: -2, team: 'mtl' },
+    { season: '1983-1984', gp: 15, g: 1, a: 5, pts: 6, pm: 6, team: 'mtl' },
+    { season: '1984-1985', gp: 12, g: 1, a: 3, pts: 4, pm: -7, team: 'mtl' },
+    { season: '1985-1986', gp: 20, g: 5, a: 5, pts: 10, pm: 3, team: 'mtl' },
+    { season: '1986-1987', gp: 17, g: 1, a: 3, pts: 4, pm: -7, team: 'mtl' },
+  ],
+  'bobhalkidis': [
+    { season: '1987-1988', gp: 4, g: 0, a: 0, pts: 0, pm: -3, team: 'buf' },
+    { season: '1989-1990', gp: 8, g: 0, a: 1, pts: 1, pm: -7, team: 'lak' },
+  ],
+  'bobhess': [
+    { season: '1980-1981', gp: 1, g: 1, a: 0, pts: 1, pm: 2, team: 'buf' },
+  ],
+  'bobhoffmeyer': [
+    { season: '1981-1982', gp: 2, g: 0, a: 1, pts: 1, pm: 0, team: 'phi' },
+    { season: '1982-1983', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'phi' },
+  ],
+  'bobjanecyk': [
+    { season: '1984-1985', gp: 3, w: 4, l: 3, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'lak' },
+  ],
+  'bobjoyce': [
+    { season: '1987-1988', gp: 23, g: 8, a: 6, pts: 14, pm: -2, team: 'bos' },
+  ],
+  'bobmacmillan': [
+    { season: '1980-1981', gp: 16, g: 8, a: 6, pts: 14, pm: 1, team: 'cgy' },
+  ],
+  'bobmason': [
+    { season: '1987-1988', gp: 1, w: 4, l: 15, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'chi' },
+  ],
+  'bobmcgill': [
+    { season: '1985-1986', gp: 9, g: 0, a: 0, pts: 0, pm: -3, team: 'tor' },
+    { season: '1986-1987', gp: 3, g: 0, a: 0, pts: 0, pm: -1, team: 'tor' },
+    { season: '1987-1988', gp: 3, g: 0, a: 0, pts: 0, pm: 2, team: 'chi' },
+    { season: '1988-1989', gp: 16, g: 0, a: 0, pts: 0, pm: 2, team: 'chi' },
+    { season: '1989-1990', gp: 5, g: 0, a: 0, pts: 0, pm: 1, team: 'chi' },
+  ],
+  'bobmiller': [
+    { season: '1984-1985', gp: 2, g: 0, a: 1, pts: 1, pm: 1, team: 'lak' },
+  ],
+  'bobmongrain': [
+    { season: '1981-1982', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'buf' },
+    { season: '1983-1984', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'buf' },
+  ],
+  'bobmurdoch': [
+    { season: '1980-1981', gp: 16, g: 1, a: 4, pts: 5, pm: 3, team: 'cgy' },
+    { season: '1981-1982', gp: 3, g: 0, a: 0, pts: 0, pm: 0, team: 'cgy' },
+  ],
+  'bobmurray': [
+    { season: '1986-1987', gp: 4, g: 1, a: 0, pts: 1, pm: -2, team: 'chi' },
+    { season: '1988-1989', gp: 16, g: 2, a: 3, pts: 5, pm: 1, team: 'chi' },
+    { season: '1989-1990', gp: 16, g: 2, a: 4, pts: 6, pm: 8, team: 'chi' },
+  ],
+  'bobnystrom': [
+    { season: '1980-1981', gp: 18, g: 6, a: 6, pts: 12, pm: 7, team: 'nyi' },
+    { season: '1982-1983', gp: 20, g: 7, a: 6, pts: 13, pm: 9, team: 'nyi' },
+    { season: '1983-1984', gp: 15, g: 0, a: 2, pts: 2, pm: -5, team: 'nyi' },
+    { season: '1984-1985', gp: 10, g: 2, a: 2, pts: 4, pm: 1, team: 'nyi' },
+  ],
+  'bobprobert': [
+    { season: '1986-1987', gp: 16, g: 3, a: 4, pts: 7, pm: 2, team: 'det' },
+    { season: '1987-1988', gp: 16, g: 8, a: 13, pts: 21, pm: 8, team: 'det' },
+  ],
+  'bobsauvé': [
+    { season: '1982-1983', gp: 10, w: 8, l: 11, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'buf' },
+    { season: '1982-1983', gp: 10, w: 4, l: 12, sv_pct: 1.0, gaa: 0.0, so: 2, team: 'buf' },
+    { season: '1983-1984', gp: 2, w: 9, l: 12, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'buf' },
+    { season: '1983-1984', gp: 2, w: 3, l: 12, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'buf' },
+    { season: '1987-1988', gp: 5, w: 9, l: 8, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'njd' },
+  ],
+  'bobsweeney': [
+    { season: '1987-1988', gp: 23, g: 6, a: 8, pts: 14, pm: 8, team: 'bos' },
+    { season: '1988-1989', gp: 10, g: 2, a: 4, pts: 6, pm: 4, team: 'bos' },
+    { season: '1989-1990', gp: 20, g: 0, a: 2, pts: 2, pm: -7, team: 'bos' },
+  ],
+  'braddalgarno': [
+    { season: '1987-1988', gp: 4, g: 0, a: 0, pts: 0, pm: 0, team: 'nyi' },
+  ],
+  'bradlauer': [
+    { season: '1986-1987', gp: 6, g: 2, a: 0, pts: 2, pm: 1, team: 'nyi' },
+    { season: '1987-1988', gp: 5, g: 3, a: 1, pts: 4, pm: 5, team: 'nyi' },
+    { season: '1989-1990', gp: 4, g: 0, a: 2, pts: 2, pm: 4, team: 'nyi' },
+  ],
+  'bradmarsh': [
+    { season: '1980-1981', gp: 16, g: 0, a: 5, pts: 5, pm: 1, team: 'cgy' },
+    { season: '1985-1986', gp: 5, g: 0, a: 0, pts: 0, pm: -2, team: 'phi' },
+    { season: '1986-1987', gp: 26, g: 3, a: 4, pts: 7, pm: 2, team: 'phi' },
+    { season: '1987-1988', gp: 7, g: 1, a: 0, pts: 1, pm: -8, team: 'phi' },
+    { season: '1989-1990', gp: 5, g: 1, a: 0, pts: 1, pm: 1, team: 'tor' },
+  ],
+  'bradmaxwell': [
+    { season: '1985-1986', gp: 3, g: 0, a: 1, pts: 1, pm: -3, team: 'tor' },
+  ],
+  'bradmccrimmon': [
+    { season: '1980-1981', gp: 3, g: 0, a: 1, pts: 1, pm: 1, team: 'bos' },
+    { season: '1981-1982', gp: 2, g: 0, a: 0, pts: 0, pm: 1, team: 'bos' },
+    { season: '1982-1983', gp: 3, g: 0, a: 0, pts: 0, pm: 1, team: 'phi' },
+    { season: '1984-1985', gp: 11, g: 2, a: 1, pts: 3, pm: 5, team: 'phi' },
+    { season: '1985-1986', gp: 5, g: 2, a: 0, pts: 2, pm: 4, team: 'phi' },
+    { season: '1986-1987', gp: 26, g: 3, a: 5, pts: 8, pm: 9, team: 'phi' },
+    { season: '1987-1988', gp: 9, g: 2, a: 3, pts: 5, pm: 6, team: 'cgy' },
+    { season: '1989-1990', gp: 6, g: 0, a: 2, pts: 2, pm: 0, team: 'cgy' },
+  ],
+  'bradpalmer': [
+    { season: '1982-1983', gp: 7, g: 1, a: 0, pts: 1, pm: 0, team: 'bos' },
+  ],
+  'bradpark': [
+    { season: '1980-1981', gp: 3, g: 1, a: 3, pts: 4, pm: -1, team: 'bos' },
+    { season: '1981-1982', gp: 11, g: 1, a: 4, pts: 5, pm: 2, team: 'bos' },
+    { season: '1982-1983', gp: 16, g: 3, a: 9, pts: 12, pm: 9, team: 'bos' },
+    { season: '1983-1984', gp: 3, g: 0, a: 3, pts: 3, pm: 0, team: 'det' },
+    { season: '1984-1985', gp: 3, g: 0, a: 0, pts: 0, pm: -8, team: 'det' },
+  ],
+  'bradsmith': [
+    { season: '1984-1985', gp: 3, g: 0, a: 1, pts: 1, pm: -2, team: 'det' },
+    { season: '1985-1986', gp: 6, g: 2, a: 1, pts: 3, pm: 2, team: 'tor' },
+    { season: '1986-1987', gp: 11, g: 1, a: 1, pts: 2, pm: -2, team: 'tor' },
+  ],
+  'brendanshanahan': [
+    { season: '1987-1988', gp: 12, g: 2, a: 1, pts: 3, pm: 0, team: 'njd' },
+    { season: '1989-1990', gp: 6, g: 3, a: 3, pts: 6, pm: 0, team: 'njd' },
+  ],
+  'brentashton': [
+    { season: '1986-1987', gp: 16, g: 4, a: 9, pts: 13, pm: 5, team: 'det' },
+    { season: '1987-1988', gp: 16, g: 7, a: 5, pts: 12, pm: 4, team: 'det' },
+  ],
+  'brentgilchrist': [
+    { season: '1988-1989', gp: 9, g: 1, a: 1, pts: 2, pm: 0, team: 'mtl' },
+    { season: '1989-1990', gp: 8, g: 2, a: 0, pts: 2, pm: 2, team: 'mtl' },
+  ],
+  'brentpeterson': [
+    { season: '1982-1983', gp: 10, g: 1, a: 2, pts: 3, pm: -4, team: 'buf' },
+    { season: '1983-1984', gp: 3, g: 0, a: 1, pts: 1, pm: -2, team: 'buf' },
+    { season: '1984-1985', gp: 5, g: 0, a: 0, pts: 0, pm: -2, team: 'buf' },
+  ],
+  'brentsutter': [
+    { season: '1982-1983', gp: 20, g: 10, a: 11, pts: 21, pm: 18, team: 'nyi' },
+    { season: '1983-1984', gp: 20, g: 4, a: 10, pts: 14, pm: -2, team: 'nyi' },
+    { season: '1984-1985', gp: 10, g: 3, a: 3, pts: 6, pm: -4, team: 'nyi' },
+    { season: '1985-1986', gp: 3, g: 0, a: 1, pts: 1, pm: -3, team: 'nyi' },
+    { season: '1987-1988', gp: 6, g: 2, a: 1, pts: 3, pm: 2, team: 'nyi' },
+    { season: '1989-1990', gp: 5, g: 2, a: 3, pts: 5, pm: 0, team: 'nyi' },
+  ],
+  'brettcallighen': [
+    { season: '1980-1981', gp: 9, g: 4, a: 4, pts: 8, pm: 10, team: 'edm' },
+  ],
+  'bretthull': [
+    { season: '1985-1986', gp: 2, g: 0, a: 0, pts: 0, pm: 0, team: 'cgy' },
+    { season: '1986-1987', gp: 4, g: 2, a: 1, pts: 3, pm: 4, team: 'cgy' },
+    { season: '1987-1988', gp: 10, g: 7, a: 2, pts: 9, pm: 1, team: 'stl' },
+    { season: '1988-1989', gp: 10, g: 5, a: 5, pts: 10, pm: -4, team: 'stl' },
+    { season: '1989-1990', gp: 12, g: 13, a: 8, pts: 21, pm: 1, team: 'stl' },
+  ],
+  'brianbenning': [
+    { season: '1985-1986', gp: 6, g: 1, a: 2, pts: 3, pm: 1, team: 'stl' },
+    { season: '1986-1987', gp: 6, g: 0, a: 4, pts: 4, pm: 0, team: 'stl' },
+    { season: '1987-1988', gp: 10, g: 1, a: 6, pts: 7, pm: -7, team: 'stl' },
+    { season: '1988-1989', gp: 7, g: 1, a: 1, pts: 2, pm: -2, team: 'stl' },
+    { season: '1989-1990', gp: 7, g: 0, a: 2, pts: 2, pm: -9, team: 'lak' },
+  ],
+  'brianbradley': [
+    { season: '1985-1986', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'cgy' },
+  ],
+  'briancurran': [
+    { season: '1983-1984', gp: 3, g: 0, a: 0, pts: 0, pm: -2, team: 'bos' },
+    { season: '1985-1986', gp: 2, g: 0, a: 0, pts: 0, pm: -1, team: 'bos' },
+    { season: '1987-1988', gp: 6, g: 0, a: 0, pts: 0, pm: 0, team: 'tor' },
+  ],
+  'briandobbin': [
+    { season: '1988-1989', gp: 2, g: 0, a: 0, pts: 0, pm: 0, team: 'phi' },
+  ],
+  'brianengblom': [
+    { season: '1980-1981', gp: 3, g: 1, a: 0, pts: 1, pm: 0, team: 'mtl' },
+    { season: '1981-1982', gp: 5, g: 0, a: 2, pts: 2, pm: 1, team: 'mtl' },
+    { season: '1984-1985', gp: 3, g: 0, a: 0, pts: 0, pm: -4, team: 'lak' },
+  ],
+  'brianhayward': [
+    { season: '1986-1987', gp: 13, w: 10, l: 7, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'mtl' },
+    { season: '1986-1987', gp: 13, w: 9, l: 7, sv_pct: 1.0, gaa: 0.0, so: 1, team: 'mtl' },
+    { season: '1987-1988', gp: 4, w: 9, l: 12, sv_pct: 3.0, gaa: 1.0, so: 0, team: 'mtl' },
+    { season: '1987-1988', gp: 4, w: 7, l: 7, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'mtl' },
+    { season: '1988-1989', gp: 2, w: 5, l: 17, sv_pct: 3.0, gaa: 0.0, so: 0, team: 'mtl' },
+    { season: '1989-1990', gp: 1, w: 6, l: 18, sv_pct: 0.0, gaa: 0.0, so: 2, team: 'mtl' },
+    { season: '1989-1990', gp: 1, w: 1, l: 7, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'mtl' },
+  ],
+  'brianleetch': [
+    { season: '1988-1989', gp: 4, g: 3, a: 2, pts: 5, pm: -4, team: 'nyr' },
+  ],
+  'brianmaclellan': [
+    { season: '1984-1985', gp: 3, g: 0, a: 1, pts: 1, pm: 0, team: 'lak' },
+    { season: '1985-1986', gp: 16, g: 2, a: 4, pts: 6, pm: 1, team: 'nyr' },
+    { season: '1988-1989', gp: 21, g: 3, a: 2, pts: 5, pm: -4, team: 'cgy' },
+    { season: '1989-1990', gp: 6, g: 0, a: 2, pts: 2, pm: -7, team: 'cgy' },
+  ],
+  'brianpropp': [
+    { season: '1981-1982', gp: 4, g: 2, a: 2, pts: 4, pm: -1, team: 'phi' },
+    { season: '1983-1984', gp: 3, g: 0, a: 1, pts: 1, pm: -4, team: 'phi' },
+    { season: '1984-1985', gp: 19, g: 8, a: 10, pts: 18, pm: 2, team: 'phi' },
+    { season: '1985-1986', gp: 5, g: 0, a: 2, pts: 2, pm: -3, team: 'phi' },
+    { season: '1986-1987', gp: 26, g: 12, a: 16, pts: 28, pm: 11, team: 'phi' },
+    { season: '1988-1989', gp: 18, g: 14, a: 9, pts: 23, pm: 8, team: 'phi' },
+    { season: '1989-1990', gp: 20, g: 4, a: 9, pts: 13, pm: 5, team: 'bos' },
+  ],
+  'brianskrudland': [
+    { season: '1985-1986', gp: 20, g: 2, a: 4, pts: 6, pm: 8, team: 'mtl' },
+    { season: '1986-1987', gp: 14, g: 1, a: 5, pts: 6, pm: 2, team: 'mtl' },
+    { season: '1987-1988', gp: 11, g: 1, a: 5, pts: 6, pm: 5, team: 'mtl' },
+    { season: '1988-1989', gp: 21, g: 3, a: 7, pts: 10, pm: 3, team: 'mtl' },
+    { season: '1989-1990', gp: 11, g: 3, a: 5, pts: 8, pm: 5, team: 'mtl' },
+  ],
+  'briansutter': [
+    { season: '1980-1981', gp: 11, g: 6, a: 3, pts: 9, pm: -6, team: 'stl' },
+    { season: '1982-1983', gp: 4, g: 2, a: 1, pts: 3, pm: -2, team: 'stl' },
+    { season: '1984-1985', gp: 3, g: 2, a: 1, pts: 3, pm: -1, team: 'stl' },
+    { season: '1985-1986', gp: 9, g: 1, a: 2, pts: 3, pm: -4, team: 'stl' },
+  ],
+  'brucebell': [
+    { season: '1985-1986', gp: 14, g: 0, a: 2, pts: 2, pm: -5, team: 'stl' },
+  ],
+  'bruceboudreau': [
+    { season: '1980-1981', gp: 2, g: 1, a: 0, pts: 1, pm: -1, team: 'tor' },
+    { season: '1982-1983', gp: 4, g: 1, a: 0, pts: 1, pm: -2, team: 'tor' },
+  ],
+  'brucecassidy': [
+    { season: '1988-1989', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'chi' },
+  ],
+  'brucecrowder': [
+    { season: '1982-1983', gp: 17, g: 3, a: 1, pts: 4, pm: -6, team: 'bos' },
+    { season: '1983-1984', gp: 3, g: 0, a: 0, pts: 0, pm: -1, team: 'bos' },
+  ],
+  'brucedriver': [
+    { season: '1987-1988', gp: 20, g: 3, a: 7, pts: 10, pm: -1, team: 'njd' },
+    { season: '1989-1990', gp: 6, g: 1, a: 5, pts: 6, pm: 3, team: 'njd' },
+  ],
+  'bruceshoebottom': [
+    { season: '1987-1988', gp: 4, g: 1, a: 0, pts: 1, pm: 4, team: 'bos' },
+    { season: '1988-1989', gp: 10, g: 0, a: 2, pts: 2, pm: 0, team: 'bos' },
+  ],
+  'bryanerickson': [
+    { season: '1986-1987', gp: 3, g: 1, a: 1, pts: 2, pm: 0, team: 'lak' },
+  ],
+  'bryantrottier': [
+    { season: '1980-1981', gp: 18, g: 11, a: 18, pts: 29, pm: 18, team: 'nyi' },
+    { season: '1981-1982', gp: 19, g: 6, a: 23, pts: 29, pm: 9, team: 'nyi' },
+    { season: '1982-1983', gp: 17, g: 8, a: 12, pts: 20, pm: 8, team: 'nyi' },
+    { season: '1983-1984', gp: 21, g: 8, a: 6, pts: 14, pm: 4, team: 'nyi' },
+    { season: '1984-1985', gp: 10, g: 4, a: 2, pts: 6, pm: 0, team: 'nyi' },
+    { season: '1985-1986', gp: 3, g: 1, a: 1, pts: 2, pm: -1, team: 'nyi' },
+    { season: '1986-1987', gp: 14, g: 8, a: 3, pts: 11, pm: -6, team: 'nyi' },
+    { season: '1987-1988', gp: 6, g: 0, a: 0, pts: 0, pm: -9, team: 'nyi' },
+    { season: '1989-1990', gp: 4, g: 1, a: 0, pts: 1, pm: -4, team: 'nyi' },
+  ],
+  'butchgoring': [
+    { season: '1980-1981', gp: 18, g: 10, a: 10, pts: 20, pm: 6, team: 'nyi' },
+    { season: '1982-1983', gp: 20, g: 4, a: 8, pts: 12, pm: 5, team: 'nyi' },
+    { season: '1984-1985', gp: 5, g: 1, a: 1, pts: 2, pm: 1, team: 'bos' },
+  ],
+  'börjesalming': [
+    { season: '1982-1983', gp: 4, g: 1, a: 4, pts: 5, pm: -5, team: 'tor' },
+    { season: '1987-1988', gp: 6, g: 1, a: 3, pts: 4, pm: 1, team: 'tor' },
+  ],
+  'camneely': [
+    { season: '1983-1984', gp: 4, g: 2, a: 0, pts: 2, pm: -4, team: 'van' },
+    { season: '1985-1986', gp: 3, g: 0, a: 0, pts: 0, pm: -3, team: 'van' },
+    { season: '1986-1987', gp: 4, g: 5, a: 1, pts: 6, pm: -2, team: 'bos' },
+    { season: '1987-1988', gp: 23, g: 9, a: 8, pts: 17, pm: 1, team: 'bos' },
+    { season: '1988-1989', gp: 10, g: 7, a: 2, pts: 9, pm: -2, team: 'bos' },
+    { season: '1989-1990', gp: 21, g: 12, a: 16, pts: 28, pm: 7, team: 'bos' },
+  ],
+  'careywilson': [
+    { season: '1985-1986', gp: 9, g: 0, a: 2, pts: 2, pm: 1, team: 'cgy' },
+    { season: '1986-1987', gp: 6, g: 1, a: 1, pts: 2, pm: -1, team: 'cgy' },
+    { season: '1989-1990', gp: 10, g: 2, a: 1, pts: 3, pm: -5, team: 'nyr' },
+  ],
+  'carolvadnais': [
+    { season: '1980-1981', gp: 14, g: 1, a: 3, pts: 4, pm: 9, team: 'nyr' },
+    { season: '1981-1982', gp: 10, g: 1, a: 0, pts: 1, pm: 0, team: 'nyr' },
+  ],
+  'charliebourgeois': [
+    { season: '1981-1982', gp: 3, g: 0, a: 0, pts: 0, pm: -2, team: 'cgy' },
+    { season: '1983-1984', gp: 8, g: 0, a: 1, pts: 1, pm: -1, team: 'cgy' },
+    { season: '1986-1987', gp: 6, g: 0, a: 0, pts: 0, pm: -3, team: 'stl' },
+  ],
+  'charliehuddy': [
+    { season: '1982-1983', gp: 15, g: 1, a: 6, pts: 7, pm: 14, team: 'edm' },
+    { season: '1986-1987', gp: 21, g: 1, a: 7, pts: 8, pm: 12, team: 'edm' },
+    { season: '1987-1988', gp: 13, g: 4, a: 5, pts: 9, pm: 2, team: 'edm' },
+    { season: '1989-1990', gp: 22, g: 0, a: 6, pts: 6, pm: 11, team: 'edm' },
+  ],
+  'charliesimmer': [
+    { season: '1981-1982', gp: 10, g: 4, a: 7, pts: 11, pm: 1, team: 'lak' },
+    { season: '1984-1985', gp: 5, g: 2, a: 2, pts: 4, pm: 5, team: 'bos' },
+    { season: '1985-1986', gp: 3, g: 0, a: 0, pts: 0, pm: -1, team: 'bos' },
+    { season: '1986-1987', gp: 1, g: 0, a: 0, pts: 0, pm: 1, team: 'bos' },
+  ],
+  'chrischelios': [
+    { season: '1983-1984', gp: 15, g: 1, a: 9, pts: 10, pm: 3, team: 'mtl' },
+    { season: '1984-1985', gp: 9, g: 2, a: 8, pts: 10, pm: 2, team: 'mtl' },
+    { season: '1985-1986', gp: 20, g: 2, a: 9, pts: 11, pm: 3, team: 'mtl' },
+    { season: '1988-1989', gp: 21, g: 4, a: 15, pts: 19, pm: 2, team: 'mtl' },
+    { season: '1989-1990', gp: 5, g: 0, a: 1, pts: 1, pm: -4, team: 'mtl' },
+  ],
+  'chrisdahlquist': [
+    { season: '1988-1989', gp: 2, g: 0, a: 0, pts: 0, pm: 0, team: 'pit' },
+  ],
+  'chriskontos': [
+    { season: '1987-1988', gp: 4, g: 1, a: 0, pts: 1, pm: -3, team: 'lak' },
+    { season: '1988-1989', gp: 11, g: 9, a: 0, pts: 9, pm: -3, team: 'lak' },
+    { season: '1989-1990', gp: 5, g: 1, a: 0, pts: 1, pm: -6, team: 'lak' },
+  ],
+  'chriskotsopoulos': [
+    { season: '1980-1981', gp: 14, g: 0, a: 3, pts: 3, pm: 3, team: 'nyr' },
+    { season: '1986-1987', gp: 7, g: 0, a: 0, pts: 0, pm: 0, team: 'tor' },
+  ],
+  'chrisnilan': [
+    { season: '1980-1981', gp: 2, g: 0, a: 0, pts: 0, pm: -1, team: 'mtl' },
+    { season: '1982-1983', gp: 3, g: 0, a: 0, pts: 0, pm: -1, team: 'mtl' },
+    { season: '1984-1985', gp: 12, g: 2, a: 1, pts: 3, pm: -3, team: 'mtl' },
+    { season: '1985-1986', gp: 18, g: 1, a: 2, pts: 3, pm: 6, team: 'mtl' },
+    { season: '1986-1987', gp: 17, g: 3, a: 0, pts: 3, pm: -4, team: 'mtl' },
+    { season: '1988-1989', gp: 4, g: 0, a: 1, pts: 1, pm: -2, team: 'nyr' },
+  ],
+  'christerreri': [
+    { season: '1989-1990', gp: 4, w: 0, l: 0, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'njd' },
+    { season: '1989-1990', gp: 4, w: 5, l: 10, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'njd' },
+  ],
+  'christianruuttu': [
+    { season: '1987-1988', gp: 6, g: 2, a: 5, pts: 7, pm: -2, team: 'buf' },
+  ],
+  'clarkgillies': [
+    { season: '1980-1981', gp: 18, g: 6, a: 9, pts: 15, pm: 7, team: 'nyi' },
+    { season: '1981-1982', gp: 19, g: 8, a: 6, pts: 14, pm: 5, team: 'nyi' },
+    { season: '1982-1983', gp: 8, g: 0, a: 2, pts: 2, pm: -2, team: 'nyi' },
+    { season: '1983-1984', gp: 21, g: 12, a: 7, pts: 19, pm: 2, team: 'nyi' },
+    { season: '1984-1985', gp: 10, g: 1, a: 0, pts: 1, pm: 0, team: 'nyi' },
+    { season: '1985-1986', gp: 3, g: 1, a: 0, pts: 1, pm: -2, team: 'nyi' },
+    { season: '1987-1988', gp: 5, g: 0, a: 1, pts: 1, pm: -3, team: 'buf' },
+  ],
+  'claudelarose': [
+    { season: '1981-1982', gp: 2, g: 0, a: 0, pts: 0, pm: -1, team: 'nyr' },
+  ],
+  'claudelemieux': [
+    { season: '1986-1987', gp: 17, g: 4, a: 9, pts: 13, pm: 6, team: 'mtl' },
+    { season: '1989-1990', gp: 11, g: 1, a: 3, pts: 4, pm: 2, team: 'mtl' },
+  ],
+  'claudeloiselle': [
+    { season: '1983-1984', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'det' },
+    { season: '1987-1988', gp: 20, g: 4, a: 6, pts: 10, pm: 0, team: 'njd' },
+  ],
+  'claudevilgrain': [
+    { season: '1989-1990', gp: 4, g: 0, a: 0, pts: 0, pm: -2, team: 'njd' },
+  ],
+  'cliffronning': [
+    { season: '1985-1986', gp: 5, g: 1, a: 1, pts: 2, pm: 0, team: 'stl' },
+    { season: '1986-1987', gp: 4, g: 0, a: 1, pts: 1, pm: -1, team: 'stl' },
+    { season: '1988-1989', gp: 7, g: 1, a: 3, pts: 4, pm: 0, team: 'stl' },
+  ],
+  'clintmalarchuk': [
+    { season: '1988-1989', gp: 1, w: 1, l: 4, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'buf' },
+  ],
+  'colincampbell': [
+    { season: '1981-1982', gp: 16, g: 2, a: 2, pts: 4, pm: 7, team: 'van' },
+  ],
+  'corradomicalef': [
+    { season: '1983-1984', gp: 1, w: 4, l: 19, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'det' },
+    { season: '1984-1985', gp: 2, w: 1, l: 23, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'det' },
+    { season: '1984-1985', gp: 2, w: 3, l: 14, sv_pct: 0.0, gaa: 1.0, so: 1, team: 'det' },
+  ],
+  'craigcoxe': [
+    { season: '1985-1986', gp: 3, g: 0, a: 0, pts: 0, pm: -1, team: 'van' },
+  ],
+  'craigjanney': [
+    { season: '1988-1989', gp: 10, g: 4, a: 9, pts: 13, pm: 1, team: 'bos' },
+    { season: '1989-1990', gp: 18, g: 3, a: 19, pts: 22, pm: 3, team: 'bos' },
+  ],
+  'craiglaughlin': [
+    { season: '1981-1982', gp: 3, g: 0, a: 1, pts: 1, pm: 1, team: 'mtl' },
+  ],
+  'craigludwig': [
+    { season: '1982-1983', gp: 3, g: 0, a: 0, pts: 0, pm: 0, team: 'mtl' },
+    { season: '1983-1984', gp: 15, g: 0, a: 3, pts: 3, pm: 5, team: 'mtl' },
+    { season: '1986-1987', gp: 17, g: 2, a: 3, pts: 5, pm: 2, team: 'mtl' },
+    { season: '1987-1988', gp: 11, g: 1, a: 1, pts: 2, pm: 1, team: 'mtl' },
+    { season: '1989-1990', gp: 11, g: 0, a: 1, pts: 1, pm: 5, team: 'mtl' },
+  ],
+  'craigmactavish': [
+    { season: '1983-1984', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'bos' },
+    { season: '1986-1987', gp: 21, g: 1, a: 9, pts: 10, pm: 1, team: 'edm' },
+    { season: '1987-1988', gp: 19, g: 0, a: 1, pts: 1, pm: 0, team: 'edm' },
+    { season: '1988-1989', gp: 7, g: 0, a: 1, pts: 1, pm: 1, team: 'edm' },
+    { season: '1989-1990', gp: 22, g: 2, a: 6, pts: 8, pm: 6, team: 'edm' },
+  ],
+  'craigmuni': [
+    { season: '1986-1987', gp: 14, g: 0, a: 2, pts: 2, pm: 2, team: 'edm' },
+    { season: '1987-1988', gp: 19, g: 0, a: 4, pts: 4, pm: 6, team: 'edm' },
+    { season: '1988-1989', gp: 7, g: 0, a: 3, pts: 3, pm: -1, team: 'edm' },
+    { season: '1989-1990', gp: 22, g: 0, a: 3, pts: 3, pm: 7, team: 'edm' },
+  ],
+  'craigramsay': [
+    { season: '1980-1981', gp: 8, g: 2, a: 4, pts: 6, pm: 4, team: 'buf' },
+    { season: '1982-1983', gp: 10, g: 2, a: 3, pts: 5, pm: 0, team: 'buf' },
+  ],
+  'craigsimpson': [
+    { season: '1987-1988', gp: 19, g: 13, a: 6, pts: 19, pm: 3, team: 'edm' },
+    { season: '1988-1989', gp: 7, g: 2, a: 0, pts: 2, pm: -3, team: 'edm' },
+    { season: '1989-1990', gp: 22, g: 16, a: 15, pts: 31, pm: 11, team: 'edm' },
+  ],
+  'curtbrackenbury': [
+    { season: '1980-1981', gp: 2, g: 0, a: 0, pts: 0, pm: 0, team: 'edm' },
+  ],
+  'curtfraser': [
+    { season: '1980-1981', gp: 3, g: 1, a: 0, pts: 1, pm: 1, team: 'van' },
+    { season: '1981-1982', gp: 17, g: 3, a: 7, pts: 10, pm: -6, team: 'van' },
+    { season: '1986-1987', gp: 2, g: 1, a: 1, pts: 2, pm: -1, team: 'chi' },
+  ],
+  'curtgiles': [
+    { season: '1986-1987', gp: 5, g: 0, a: 0, pts: 0, pm: 1, team: 'nyr' },
+  ],
+  'curtisjoseph': [
+    { season: '1989-1990', gp: 6, w: 6, l: 17, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'stl' },
+    { season: '1989-1990', gp: 6, w: 1, l: 2, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'stl' },
+  ],
+  'daledegray': [
+    { season: '1987-1988', gp: 5, g: 0, a: 1, pts: 1, pm: -3, team: 'tor' },
+    { season: '1988-1989', gp: 8, g: 1, a: 2, pts: 3, pm: -2, team: 'lak' },
+  ],
+  'dalehenry': [
+    { season: '1986-1987', gp: 8, g: 0, a: 0, pts: 0, pm: -5, team: 'nyi' },
+  ],
+  'danamurzyn': [
+    { season: '1987-1988', gp: 5, g: 2, a: 0, pts: 2, pm: 2, team: 'cgy' },
+    { season: '1988-1989', gp: 21, g: 0, a: 3, pts: 3, pm: 2, team: 'cgy' },
+    { season: '1989-1990', gp: 6, g: 2, a: 2, pts: 4, pm: 2, team: 'cgy' },
+  ],
+  'dandaoust': [
+    { season: '1986-1987', gp: 13, g: 5, a: 2, pts: 7, pm: -2, team: 'tor' },
+    { season: '1989-1990', gp: 5, g: 0, a: 1, pts: 1, pm: 1, team: 'tor' },
+  ],
+  'danielmarois': [
+    { season: '1987-1988', gp: 3, g: 1, a: 0, pts: 1, pm: -1, team: 'tor' },
+  ],
+  'danlabraaten': [
+    { season: '1980-1981', gp: 5, g: 1, a: 0, pts: 1, pm: -3, team: 'cgy' },
+    { season: '1981-1982', gp: 3, g: 0, a: 0, pts: 0, pm: -2, team: 'cgy' },
+  ],
+  'danmaloney': [
+    { season: '1980-1981', gp: 3, g: 0, a: 0, pts: 0, pm: 0, team: 'tor' },
+  ],
+  'dannybolduc': [
+    { season: '1983-1984', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'cgy' },
+  ],
+  'dannygare': [
+    { season: '1980-1981', gp: 3, g: 3, a: 0, pts: 3, pm: 2, team: 'buf' },
+    { season: '1983-1984', gp: 4, g: 2, a: 0, pts: 2, pm: 2, team: 'det' },
+    { season: '1984-1985', gp: 2, g: 0, a: 0, pts: 0, pm: -2, team: 'det' },
+  ],
+  'danquinn': [
+    { season: '1984-1985', gp: 3, g: 0, a: 0, pts: 0, pm: -1, team: 'cgy' },
+    { season: '1985-1986', gp: 18, g: 8, a: 7, pts: 15, pm: 0, team: 'cgy' },
+    { season: '1988-1989', gp: 11, g: 6, a: 3, pts: 9, pm: -6, team: 'pit' },
+  ],
+  'danvincelette': [
+    { season: '1986-1987', gp: 3, g: 0, a: 0, pts: 0, pm: -4, team: 'chi' },
+    { season: '1987-1988', gp: 4, g: 0, a: 0, pts: 0, pm: -2, team: 'chi' },
+    { season: '1988-1989', gp: 5, g: 0, a: 0, pts: 0, pm: 0, team: 'chi' },
+  ],
+  'darcyrota': [
+    { season: '1980-1981', gp: 3, g: 2, a: 1, pts: 3, pm: 2, team: 'van' },
+    { season: '1981-1982', gp: 17, g: 6, a: 3, pts: 9, pm: 7, team: 'van' },
+    { season: '1982-1983', gp: 3, g: 0, a: 0, pts: 0, pm: -1, team: 'van' },
+  ],
+  'darenpuppa': [
+    { season: '1987-1988', gp: 3, w: 1, l: 2, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'buf' },
+    { season: '1989-1990', gp: 6, w: 5, l: 15, sv_pct: 1.0, gaa: 0.0, so: 1, team: 'buf' },
+  ],
+  'darreneliot': [
+    { season: '1986-1987', gp: 1, w: 2, l: 3, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'lak' },
+  ],
+  'darrenpang': [
+    { season: '1987-1988', gp: 4, w: 2, l: 12, sv_pct: 1.0, gaa: 0.0, so: 1, team: 'chi' },
+    { season: '1988-1989', gp: 2, w: 1, l: 14, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'chi' },
+    { season: '1988-1989', gp: 2, w: 1, l: 14, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'chi' },
+  ],
+  'darrenturcotte': [
+    { season: '1988-1989', gp: 1, g: 0, a: 0, pts: 0, pm: -1, team: 'nyr' },
+  ],
+  'darrenveitch': [
+    { season: '1986-1987', gp: 12, g: 3, a: 4, pts: 7, pm: 3, team: 'det' },
+    { season: '1987-1988', gp: 11, g: 1, a: 5, pts: 6, pm: -1, team: 'det' },
+  ],
+  'darrinshannon': [
+    { season: '1988-1989', gp: 2, g: 0, a: 0, pts: 0, pm: -1, team: 'buf' },
+  ],
+  'darrylsittler': [
+    { season: '1980-1981', gp: 3, g: 0, a: 0, pts: 0, pm: -2, team: 'tor' },
+    { season: '1981-1982', gp: 4, g: 3, a: 1, pts: 4, pm: -2, team: 'phi' },
+    { season: '1983-1984', gp: 3, g: 0, a: 2, pts: 2, pm: -1, team: 'phi' },
+    { season: '1984-1985', gp: 2, g: 0, a: 2, pts: 2, pm: 0, team: 'det' },
+  ],
+  'darrylsutter': [
+    { season: '1986-1987', gp: 2, g: 0, a: 0, pts: 0, pm: 0, team: 'chi' },
+  ],
+  'darylevans': [
+    { season: '1981-1982', gp: 10, g: 5, a: 8, pts: 13, pm: 9, team: 'lak' },
+    { season: '1986-1987', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'tor' },
+  ],
+  'darylstanley': [
+    { season: '1983-1984', gp: 3, g: 0, a: 0, pts: 0, pm: -3, team: 'phi' },
+    { season: '1986-1987', gp: 13, g: 0, a: 0, pts: 0, pm: -3, team: 'phi' },
+  ],
+  'daveandreychuk': [
+    { season: '1983-1984', gp: 2, g: 0, a: 1, pts: 1, pm: -2, team: 'buf' },
+    { season: '1984-1985', gp: 5, g: 4, a: 3, pts: 7, pm: 4, team: 'buf' },
+    { season: '1988-1989', gp: 5, g: 0, a: 3, pts: 3, pm: 0, team: 'buf' },
+    { season: '1989-1990', gp: 6, g: 2, a: 5, pts: 7, pm: 2, team: 'buf' },
+  ],
+  'davebarr': [
+    { season: '1982-1983', gp: 10, g: 0, a: 0, pts: 0, pm: -1, team: 'bos' },
+    { season: '1985-1986', gp: 11, g: 1, a: 1, pts: 2, pm: 1, team: 'stl' },
+    { season: '1987-1988', gp: 16, g: 5, a: 7, pts: 12, pm: -2, team: 'det' },
+    { season: '1988-1989', gp: 6, g: 3, a: 1, pts: 4, pm: 1, team: 'det' },
+  ],
+  'davebrown': [
+    { season: '1983-1984', gp: 2, g: 0, a: 0, pts: 0, pm: 0, team: 'phi' },
+    { season: '1984-1985', gp: 11, g: 0, a: 0, pts: 0, pm: -1, team: 'phi' },
+    { season: '1985-1986', gp: 5, g: 0, a: 0, pts: 0, pm: -3, team: 'phi' },
+    { season: '1986-1987', gp: 26, g: 1, a: 2, pts: 3, pm: 1, team: 'phi' },
+    { season: '1987-1988', gp: 7, g: 1, a: 0, pts: 1, pm: -4, team: 'phi' },
+    { season: '1988-1989', gp: 7, g: 0, a: 0, pts: 0, pm: -2, team: 'edm' },
+    { season: '1989-1990', gp: 3, g: 0, a: 0, pts: 0, pm: 0, team: 'edm' },
+  ],
+  'davechristian': [
+    { season: '1989-1990', gp: 21, g: 4, a: 1, pts: 5, pm: -6, team: 'bos' },
+  ],
+  'davedonnelly': [
+    { season: '1983-1984', gp: 3, g: 0, a: 0, pts: 0, pm: 1, team: 'bos' },
+    { season: '1984-1985', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'bos' },
+  ],
+  'davefarrish': [
+    { season: '1980-1981', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'tor' },
+  ],
+  'davehannan': [
+    { season: '1987-1988', gp: 12, g: 1, a: 1, pts: 2, pm: -3, team: 'edm' },
+    { season: '1988-1989', gp: 8, g: 0, a: 1, pts: 1, pm: 0, team: 'pit' },
+  ],
+  'davehindmarch': [
+    { season: '1980-1981', gp: 6, g: 0, a: 0, pts: 0, pm: -2, team: 'cgy' },
+    { season: '1982-1983', gp: 4, g: 0, a: 0, pts: 0, pm: -2, team: 'cgy' },
+  ],
+  'davehunter': [
+    { season: '1980-1981', gp: 9, g: 0, a: 0, pts: 0, pm: -5, team: 'edm' },
+    { season: '1983-1984', gp: 17, g: 5, a: 5, pts: 10, pm: 9, team: 'edm' },
+    { season: '1985-1986', gp: 10, g: 2, a: 3, pts: 5, pm: 7, team: 'edm' },
+    { season: '1986-1987', gp: 21, g: 3, a: 3, pts: 6, pm: 4, team: 'edm' },
+    { season: '1988-1989', gp: 6, g: 0, a: 0, pts: 0, pm: -2, team: 'edm' },
+  ],
+  'davelangevin': [
+    { season: '1980-1981', gp: 18, g: 0, a: 3, pts: 3, pm: 10, team: 'nyi' },
+    { season: '1983-1984', gp: 12, g: 0, a: 4, pts: 4, pm: 3, team: 'nyi' },
+    { season: '1984-1985', gp: 3, g: 0, a: 0, pts: 0, pm: -1, team: 'nyi' },
+  ],
+  'davelewis': [
+    { season: '1981-1982', gp: 10, g: 0, a: 4, pts: 4, pm: 1, team: 'lak' },
+  ],
+  'davelowry': [
+    { season: '1988-1989', gp: 10, g: 0, a: 5, pts: 5, pm: 0, team: 'stl' },
+    { season: '1989-1990', gp: 12, g: 2, a: 1, pts: 3, pm: -7, team: 'stl' },
+  ],
+  'davelumley': [
+    { season: '1981-1982', gp: 5, g: 2, a: 1, pts: 3, pm: 3, team: 'edm' },
+    { season: '1984-1985', gp: 8, g: 0, a: 0, pts: 0, pm: -5, team: 'edm' },
+    { season: '1985-1986', gp: 3, g: 0, a: 2, pts: 2, pm: 0, team: 'edm' },
+  ],
+  'davemaloney': [
+    { season: '1980-1981', gp: 2, g: 0, a: 2, pts: 2, pm: 0, team: 'nyr' },
+    { season: '1981-1982', gp: 10, g: 1, a: 4, pts: 5, pm: 1, team: 'nyr' },
+    { season: '1982-1983', gp: 7, g: 1, a: 6, pts: 7, pm: 2, team: 'nyr' },
+    { season: '1983-1984', gp: 1, g: 0, a: 0, pts: 0, pm: -1, team: 'nyr' },
+    { season: '1984-1985', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'buf' },
+  ],
+  'davemanson': [
+    { season: '1987-1988', gp: 5, g: 0, a: 0, pts: 0, pm: 1, team: 'chi' },
+    { season: '1988-1989', gp: 16, g: 0, a: 8, pts: 8, pm: -2, team: 'chi' },
+  ],
+  'davepasin': [
+    { season: '1985-1986', gp: 3, g: 0, a: 1, pts: 1, pm: 1, team: 'bos' },
+  ],
+  'davepichette': [
+    { season: '1983-1984', gp: 9, g: 1, a: 2, pts: 3, pm: -1, team: 'stl' },
+  ],
+  'davepoulin': [
+    { season: '1982-1983', gp: 3, g: 1, a: 3, pts: 4, pm: 1, team: 'phi' },
+    { season: '1984-1985', gp: 11, g: 3, a: 5, pts: 8, pm: -1, team: 'phi' },
+    { season: '1985-1986', gp: 5, g: 2, a: 0, pts: 2, pm: -3, team: 'phi' },
+    { season: '1986-1987', gp: 15, g: 3, a: 3, pts: 6, pm: 0, team: 'phi' },
+    { season: '1987-1988', gp: 7, g: 2, a: 6, pts: 8, pm: 5, team: 'phi' },
+    { season: '1989-1990', gp: 18, g: 8, a: 5, pts: 13, pm: 1, team: 'bos' },
+  ],
+  'davereid': [
+    { season: '1984-1985', gp: 5, g: 1, a: 0, pts: 1, pm: 0, team: 'bos' },
+    { season: '1989-1990', gp: 3, g: 0, a: 0, pts: 0, pm: -2, team: 'tor' },
+  ],
+  'daverichter': [
+    { season: '1985-1986', gp: 5, g: 0, a: 0, pts: 0, pm: 0, team: 'phi' },
+  ],
+  'davesemenko': [
+    { season: '1981-1982', gp: 4, g: 0, a: 0, pts: 0, pm: -1, team: 'edm' },
+    { season: '1982-1983', gp: 15, g: 1, a: 1, pts: 2, pm: -1, team: 'edm' },
+    { season: '1984-1985', gp: 14, g: 0, a: 0, pts: 0, pm: 2, team: 'edm' },
+  ],
+  'daveshand': [
+    { season: '1980-1981', gp: 3, g: 0, a: 0, pts: 0, pm: -4, team: 'tor' },
+  ],
+  'davesilk': [
+    { season: '1981-1982', gp: 9, g: 2, a: 4, pts: 6, pm: 0, team: 'nyr' },
+    { season: '1983-1984', gp: 3, g: 0, a: 0, pts: 0, pm: -3, team: 'bos' },
+  ],
+  'davetaylor': [
+    { season: '1984-1985', gp: 3, g: 2, a: 2, pts: 4, pm: 0, team: 'lak' },
+    { season: '1987-1988', gp: 5, g: 3, a: 3, pts: 6, pm: -3, team: 'lak' },
+    { season: '1988-1989', gp: 11, g: 1, a: 5, pts: 6, pm: 0, team: 'lak' },
+  ],
+  'davidbruce': [
+    { season: '1985-1986', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'van' },
+  ],
+  'davidfenyves': [
+    { season: '1983-1984', gp: 2, g: 0, a: 0, pts: 0, pm: 1, team: 'buf' },
+  ],
+  'davidmaley': [
+    { season: '1987-1988', gp: 20, g: 3, a: 1, pts: 4, pm: -2, team: 'njd' },
+  ],
+  'davidshaw': [
+    { season: '1988-1989', gp: 4, g: 0, a: 2, pts: 2, pm: -3, team: 'nyr' },
+  ],
+  'deankennedy': [
+    { season: '1986-1987', gp: 5, g: 0, a: 2, pts: 2, pm: 1, team: 'lak' },
+    { season: '1988-1989', gp: 11, g: 0, a: 2, pts: 2, pm: -2, team: 'lak' },
+    { season: '1989-1990', gp: 6, g: 1, a: 1, pts: 2, pm: -3, team: 'buf' },
+  ],
+  'deantalafous': [
+    { season: '1980-1981', gp: 14, g: 3, a: 5, pts: 8, pm: 3, team: 'nyr' },
+  ],
+  'deniscyr': [
+    { season: '1984-1985', gp: 3, g: 0, a: 0, pts: 0, pm: -1, team: 'stl' },
+  ],
+  'denispotvin': [
+    { season: '1980-1981', gp: 18, g: 8, a: 17, pts: 25, pm: 18, team: 'nyi' },
+    { season: '1982-1983', gp: 20, g: 8, a: 12, pts: 20, pm: 20, team: 'nyi' },
+    { season: '1983-1984', gp: 20, g: 1, a: 5, pts: 6, pm: -4, team: 'nyi' },
+    { season: '1986-1987', gp: 10, g: 2, a: 3, pts: 5, pm: -7, team: 'nyi' },
+  ],
+  'denissavard': [
+    { season: '1986-1987', gp: 4, g: 1, a: 0, pts: 1, pm: -3, team: 'chi' },
+    { season: '1988-1989', gp: 16, g: 8, a: 11, pts: 19, pm: 8, team: 'chi' },
+    { season: '1989-1990', gp: 20, g: 7, a: 15, pts: 22, pm: 0, team: 'chi' },
+  ],
+  'derekking': [
+    { season: '1987-1988', gp: 5, g: 0, a: 2, pts: 2, pm: 2, team: 'nyi' },
+    { season: '1989-1990', gp: 4, g: 0, a: 0, pts: 0, pm: -3, team: 'nyi' },
+  ],
+  'dereklaxdal': [
+    { season: '1989-1990', gp: 1, g: 0, a: 2, pts: 2, pm: 2, team: 'nyi' },
+  ],
+  'dereksmith': [
+    { season: '1980-1981', gp: 8, g: 1, a: 4, pts: 5, pm: -3, team: 'buf' },
+  ],
+  'derricksmith': [
+    { season: '1984-1985', gp: 19, g: 2, a: 5, pts: 7, pm: 3, team: 'phi' },
+    { season: '1986-1987', gp: 26, g: 6, a: 4, pts: 10, pm: 4, team: 'phi' },
+    { season: '1988-1989', gp: 19, g: 5, a: 2, pts: 7, pm: 3, team: 'phi' },
+  ],
+  'dickredmond': [
+    { season: '1980-1981', gp: 3, g: 0, a: 1, pts: 1, pm: -5, team: 'bos' },
+  ],
+  'donalddufresne': [
+    { season: '1988-1989', gp: 6, g: 1, a: 1, pts: 2, pm: 2, team: 'mtl' },
+    { season: '1989-1990', gp: 10, g: 0, a: 1, pts: 1, pm: 6, team: 'mtl' },
+  ],
+  'donedwards': [
+    { season: '1980-1981', gp: 8, w: 18, l: 11, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'buf' },
+    { season: '1980-1981', gp: 8, w: 5, l: 14, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'buf' },
+    { season: '1981-1982', gp: 4, w: 9, l: 8, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'buf' },
+    { season: '1982-1983', gp: 5, w: 8, l: 12, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'cgy' },
+  ],
+  'donjackson': [
+    { season: '1984-1985', gp: 9, g: 0, a: 0, pts: 0, pm: 4, team: 'edm' },
+    { season: '1985-1986', gp: 8, g: 0, a: 0, pts: 0, pm: 3, team: 'edm' },
+  ],
+  'donlever': [
+    { season: '1980-1981', gp: 16, g: 4, a: 7, pts: 11, pm: 1, team: 'cgy' },
+  ],
+  'donluce': [
+    { season: '1980-1981', gp: 4, g: 0, a: 2, pts: 2, pm: -2, team: 'lak' },
+  ],
+  'donmaloney': [
+    { season: '1981-1982', gp: 10, g: 5, a: 5, pts: 10, pm: -2, team: 'nyr' },
+    { season: '1984-1985', gp: 3, g: 4, a: 0, pts: 4, pm: 3, team: 'nyr' },
+    { season: '1986-1987', gp: 6, g: 2, a: 1, pts: 3, pm: 3, team: 'nyr' },
+    { season: '1989-1990', gp: 5, g: 0, a: 0, pts: 0, pm: -1, team: 'nyi' },
+  ],
+  'donmarcotte': [
+    { season: '1981-1982', gp: 11, g: 0, a: 4, pts: 4, pm: 0, team: 'bos' },
+  ],
+  'donnachbaur': [
+    { season: '1986-1987', gp: 7, g: 1, a: 1, pts: 2, pm: 2, team: 'phi' },
+    { season: '1987-1988', gp: 2, g: 0, a: 0, pts: 0, pm: -1, team: 'phi' },
+  ],
+  'donsweeney': [
+    { season: '1989-1990', gp: 21, g: 1, a: 5, pts: 6, pm: -10, team: 'bos' },
+  ],
+  'dougbodger': [
+    { season: '1988-1989', gp: 5, g: 1, a: 1, pts: 2, pm: 2, team: 'buf' },
+    { season: '1989-1990', gp: 6, g: 1, a: 5, pts: 6, pm: -4, team: 'buf' },
+  ],
+  'dougbrown': [
+    { season: '1989-1990', gp: 6, g: 0, a: 1, pts: 1, pm: -1, team: 'njd' },
+  ],
+  'dougcrossman': [
+    { season: '1983-1984', gp: 3, g: 0, a: 0, pts: 0, pm: -2, team: 'phi' },
+    { season: '1986-1987', gp: 26, g: 4, a: 14, pts: 18, pm: 0, team: 'phi' },
+    { season: '1987-1988', gp: 7, g: 1, a: 1, pts: 2, pm: -9, team: 'phi' },
+    { season: '1988-1989', gp: 2, g: 0, a: 1, pts: 1, pm: 1, team: 'lak' },
+  ],
+  'dougevans': [
+    { season: '1986-1987', gp: 5, g: 0, a: 0, pts: 0, pm: -2, team: 'stl' },
+    { season: '1988-1989', gp: 7, g: 1, a: 2, pts: 3, pm: 0, team: 'stl' },
+  ],
+  'douggilmour': [
+    { season: '1983-1984', gp: 11, g: 2, a: 9, pts: 11, pm: 2, team: 'stl' },
+    { season: '1984-1985', gp: 3, g: 1, a: 1, pts: 2, pm: -4, team: 'stl' },
+    { season: '1985-1986', gp: 19, g: 9, a: 12, pts: 21, pm: 3, team: 'stl' },
+    { season: '1986-1987', gp: 6, g: 2, a: 2, pts: 4, pm: 1, team: 'stl' },
+    { season: '1987-1988', gp: 10, g: 3, a: 14, pts: 17, pm: 3, team: 'stl' },
+    { season: '1988-1989', gp: 22, g: 11, a: 11, pts: 22, pm: 12, team: 'cgy' },
+    { season: '1989-1990', gp: 6, g: 3, a: 1, pts: 4, pm: -6, team: 'cgy' },
+  ],
+  'doughalward': [
+    { season: '1980-1981', gp: 2, g: 0, a: 1, pts: 1, pm: 0, team: 'van' },
+    { season: '1981-1982', gp: 15, g: 2, a: 4, pts: 6, pm: 4, team: 'van' },
+    { season: '1985-1986', gp: 3, g: 0, a: 0, pts: 0, pm: -2, team: 'van' },
+    { season: '1987-1988', gp: 8, g: 1, a: 4, pts: 5, pm: 5, team: 'det' },
+    { season: '1988-1989', gp: 2, g: 0, a: 0, pts: 0, pm: -2, team: 'edm' },
+  ],
+  'doughicks': [
+    { season: '1980-1981', gp: 9, g: 1, a: 1, pts: 2, pm: -1, team: 'edm' },
+  ],
+  'dougjarvis': [
+    { season: '1980-1981', gp: 3, g: 0, a: 0, pts: 0, pm: -2, team: 'mtl' },
+    { season: '1981-1982', gp: 5, g: 1, a: 0, pts: 1, pm: -1, team: 'mtl' },
+  ],
+  'dougkeans': [
+    { season: '1981-1982', gp: 2, w: 12, l: 12, sv_pct: 4.0, gaa: 0.0, so: 1, team: 'lak' },
+    { season: '1981-1982', gp: 2, w: 4, l: 13, sv_pct: 0.0, gaa: 2.0, so: 0, team: 'lak' },
+    { season: '1986-1987', gp: 2, w: 10, l: 13, sv_pct: 1.0, gaa: 0.0, so: 1, team: 'bos' },
+    { season: '1986-1987', gp: 2, w: 2, l: 12, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'bos' },
+  ],
+  'douglidster': [
+    { season: '1983-1984', gp: 2, g: 0, a: 1, pts: 1, pm: -1, team: 'van' },
+    { season: '1988-1989', gp: 7, g: 1, a: 1, pts: 2, pm: 1, team: 'van' },
+  ],
+  'dougrisebrough': [
+    { season: '1980-1981', gp: 3, g: 1, a: 0, pts: 1, pm: -5, team: 'mtl' },
+    { season: '1981-1982', gp: 5, g: 2, a: 1, pts: 3, pm: 3, team: 'mtl' },
+    { season: '1982-1983', gp: 9, g: 1, a: 3, pts: 4, pm: -9, team: 'cgy' },
+    { season: '1983-1984', gp: 11, g: 2, a: 1, pts: 3, pm: -7, team: 'cgy' },
+    { season: '1985-1986', gp: 22, g: 7, a: 9, pts: 16, pm: 9, team: 'cgy' },
+  ],
+  'dougsmith': [
+    { season: '1981-1982', gp: 10, g: 3, a: 2, pts: 5, pm: -2, team: 'lak' },
+    { season: '1984-1985', gp: 3, g: 1, a: 0, pts: 1, pm: -2, team: 'lak' },
+    { season: '1987-1988', gp: 1, g: 0, a: 0, pts: 0, pm: -2, team: 'buf' },
+    { season: '1988-1989', gp: 4, g: 0, a: 0, pts: 0, pm: -2, team: 'van' },
+  ],
+  'dougsoetaert': [
+    { season: '1984-1985', gp: 1, w: 5, l: 11, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'mtl' },
+  ],
+  'dougsulliman': [
+    { season: '1980-1981', gp: 3, g: 1, a: 0, pts: 1, pm: -3, team: 'nyr' },
+    { season: '1987-1988', gp: 9, g: 0, a: 3, pts: 3, pm: -2, team: 'njd' },
+    { season: '1988-1989', gp: 4, g: 0, a: 0, pts: 0, pm: 0, team: 'phi' },
+  ],
+  'dougwickenheiser': [
+    { season: '1983-1984', gp: 11, g: 2, a: 2, pts: 4, pm: 0, team: 'stl' },
+    { season: '1985-1986', gp: 19, g: 2, a: 5, pts: 7, pm: 1, team: 'stl' },
+  ],
+  'dougwilson': [
+    { season: '1988-1989', gp: 4, g: 1, a: 2, pts: 3, pm: 1, team: 'chi' },
+    { season: '1989-1990', gp: 20, g: 3, a: 12, pts: 15, pm: 5, team: 'chi' },
+  ],
+  'duanesutter': [
+    { season: '1980-1981', gp: 12, g: 3, a: 1, pts: 4, pm: 3, team: 'nyi' },
+    { season: '1981-1982', gp: 19, g: 5, a: 5, pts: 10, pm: 6, team: 'nyi' },
+    { season: '1982-1983', gp: 20, g: 9, a: 12, pts: 21, pm: 16, team: 'nyi' },
+    { season: '1984-1985', gp: 10, g: 0, a: 2, pts: 2, pm: -5, team: 'nyi' },
+    { season: '1985-1986', gp: 3, g: 0, a: 0, pts: 0, pm: 1, team: 'nyi' },
+    { season: '1986-1987', gp: 14, g: 1, a: 0, pts: 1, pm: -3, team: 'nyi' },
+    { season: '1987-1988', gp: 5, g: 0, a: 0, pts: 0, pm: -1, team: 'chi' },
+  ],
+  'dwightfoster': [
+    { season: '1983-1984', gp: 3, g: 0, a: 1, pts: 1, pm: 2, team: 'det' },
+    { season: '1986-1987', gp: 3, g: 0, a: 0, pts: 0, pm: -2, team: 'bos' },
+  ],
+  'dwightschofield': [
+    { season: '1983-1984', gp: 4, g: 0, a: 0, pts: 0, pm: -1, team: 'stl' },
+    { season: '1984-1985', gp: 2, g: 0, a: 0, pts: 0, pm: 0, team: 'stl' },
+  ],
+  'edbelfour': [
+    { season: '1989-1990', gp: 9, w: 5, l: 9, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'chi' },
+    { season: '1989-1990', gp: 9, w: 0, l: 16, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'chi' },
+  ],
+  'eddiejohnstone': [
+    { season: '1982-1983', gp: 9, g: 4, a: 1, pts: 5, pm: -2, team: 'nyr' },
+  ],
+  'eddiemio': [
+    { season: '1981-1982', gp: 8, w: 12, l: 10, sv_pct: 2.0, gaa: 0.0, so: 2, team: 'nyr' },
+    { season: '1981-1982', gp: 8, w: 8, l: 10, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'nyr' },
+    { season: '1982-1983', gp: 8, w: 11, l: 11, sv_pct: 1.0, gaa: 0.0, so: 1, team: 'nyr' },
+    { season: '1983-1984', gp: 1, w: 10, l: 13, sv_pct: 5.0, gaa: 0.0, so: 0, team: 'det' },
+  ],
+  'eddieolczyk': [
+    { season: '1986-1987', gp: 4, g: 1, a: 1, pts: 2, pm: 1, team: 'chi' },
+    { season: '1987-1988', gp: 6, g: 5, a: 4, pts: 9, pm: 1, team: 'tor' },
+  ],
+  'eddybeers': [
+    { season: '1982-1983', gp: 8, g: 1, a: 1, pts: 2, pm: -1, team: 'cgy' },
+    { season: '1984-1985', gp: 3, g: 1, a: 0, pts: 1, pm: -2, team: 'cgy' },
+  ],
+  'edhospodar': [
+    { season: '1986-1987', gp: 5, g: 0, a: 0, pts: 0, pm: 0, team: 'phi' },
+  ],
+  'edkea': [
+    { season: '1981-1982', gp: 10, g: 1, a: 1, pts: 2, pm: 9, team: 'stl' },
+  ],
+  'ericvail': [
+    { season: '1980-1981', gp: 6, g: 0, a: 0, pts: 0, pm: -3, team: 'cgy' },
+  ],
+  'ericweinrich': [
+    { season: '1989-1990', gp: 6, g: 1, a: 3, pts: 4, pm: 3, team: 'njd' },
+  ],
+  'esatikkanen': [
+    { season: '1984-1985', gp: 3, g: 0, a: 0, pts: 0, pm: -1, team: 'edm' },
+    { season: '1985-1986', gp: 8, g: 3, a: 2, pts: 5, pm: 1, team: 'edm' },
+    { season: '1986-1987', gp: 21, g: 7, a: 2, pts: 9, pm: 1, team: 'edm' },
+    { season: '1988-1989', gp: 7, g: 1, a: 3, pts: 4, pm: -1, team: 'edm' },
+    { season: '1989-1990', gp: 22, g: 13, a: 11, pts: 24, pm: 12, team: 'edm' },
+  ],
+  'everettsanipass': [
+    { season: '1987-1988', gp: 2, g: 2, a: 0, pts: 2, pm: 0, team: 'chi' },
+  ],
+  'frankbathe': [
+    { season: '1980-1981', gp: 12, g: 0, a: 3, pts: 3, pm: -2, team: 'phi' },
+    { season: '1981-1982', gp: 4, g: 0, a: 0, pts: 0, pm: 1, team: 'phi' },
+    { season: '1982-1983', gp: 3, g: 0, a: 0, pts: 0, pm: -3, team: 'phi' },
+    { season: '1983-1984', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'phi' },
+  ],
+  'franknigro': [
+    { season: '1982-1983', gp: 3, g: 0, a: 0, pts: 0, pm: 0, team: 'tor' },
+  ],
+  'franksimonetti': [
+    { season: '1986-1987', gp: 4, g: 0, a: 0, pts: 0, pm: -1, team: 'bos' },
+  ],
+  'garrygalley': [
+    { season: '1989-1990', gp: 21, g: 3, a: 3, pts: 6, pm: -8, team: 'bos' },
+  ],
+  'garryhowatt': [
+    { season: '1980-1981', gp: 8, g: 0, a: 2, pts: 2, pm: -1, team: 'nyi' },
+  ],
+  'garrylariviere': [
+    { season: '1980-1981', gp: 9, g: 0, a: 3, pts: 3, pm: 7, team: 'edm' },
+    { season: '1982-1983', gp: 1, g: 0, a: 1, pts: 1, pm: 2, team: 'edm' },
+  ],
+  'garryunger': [
+    { season: '1981-1982', gp: 4, g: 1, a: 0, pts: 1, pm: 2, team: 'edm' },
+    { season: '1982-1983', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'edm' },
+  ],
+  'garthbutcher': [
+    { season: '1981-1982', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'van' },
+    { season: '1982-1983', gp: 3, g: 1, a: 0, pts: 1, pm: 4, team: 'van' },
+    { season: '1988-1989', gp: 7, g: 1, a: 1, pts: 2, pm: 0, team: 'van' },
+  ],
+  'garyburns': [
+    { season: '1980-1981', gp: 1, g: 0, a: 0, pts: 0, pm: -2, team: 'nyr' },
+    { season: '1981-1982', gp: 4, g: 0, a: 0, pts: 0, pm: 0, team: 'nyr' },
+  ],
+  'garyedwards': [
+    { season: '1980-1981', gp: 1, w: 6, l: 23, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'edm' },
+    { season: '1980-1981', gp: 1, w: 0, l: 18, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'edm' },
+  ],
+  'garyleeman': [
+    { season: '1982-1983', gp: 2, g: 0, a: 0, pts: 0, pm: 0, team: 'tor' },
+    { season: '1985-1986', gp: 10, g: 2, a: 10, pts: 12, pm: 2, team: 'tor' },
+    { season: '1986-1987', gp: 5, g: 0, a: 1, pts: 1, pm: 1, team: 'tor' },
+    { season: '1987-1988', gp: 2, g: 2, a: 0, pts: 2, pm: 2, team: 'tor' },
+    { season: '1989-1990', gp: 5, g: 3, a: 3, pts: 6, pm: 3, team: 'tor' },
+  ],
+  'garylupul': [
+    { season: '1981-1982', gp: 10, g: 2, a: 3, pts: 5, pm: 1, team: 'van' },
+    { season: '1983-1984', gp: 4, g: 0, a: 1, pts: 1, pm: -1, team: 'van' },
+  ],
+  'garynylund': [
+    { season: '1985-1986', gp: 10, g: 0, a: 2, pts: 2, pm: -5, team: 'tor' },
+    { season: '1986-1987', gp: 4, g: 0, a: 2, pts: 2, pm: -1, team: 'chi' },
+    { season: '1987-1988', gp: 5, g: 0, a: 0, pts: 0, pm: -1, team: 'chi' },
+    { season: '1989-1990', gp: 5, g: 0, a: 2, pts: 2, pm: 1, team: 'nyi' },
+  ],
+  'garyroberts': [
+    { season: '1987-1988', gp: 9, g: 2, a: 3, pts: 5, pm: 4, team: 'cgy' },
+    { season: '1989-1990', gp: 6, g: 2, a: 5, pts: 7, pm: 5, team: 'cgy' },
+  ],
+  'garysuter': [
+    { season: '1986-1987', gp: 6, g: 0, a: 3, pts: 3, pm: 1, team: 'cgy' },
+    { season: '1987-1988', gp: 9, g: 1, a: 9, pts: 10, pm: 4, team: 'cgy' },
+    { season: '1988-1989', gp: 5, g: 0, a: 3, pts: 3, pm: 3, team: 'cgy' },
+    { season: '1989-1990', gp: 6, g: 0, a: 1, pts: 1, pm: 0, team: 'cgy' },
+  ],
+  'gastongingras': [
+    { season: '1980-1981', gp: 1, g: 1, a: 0, pts: 1, pm: -1, team: 'mtl' },
+    { season: '1981-1982', gp: 5, g: 0, a: 1, pts: 1, pm: 0, team: 'mtl' },
+    { season: '1985-1986', gp: 11, g: 2, a: 3, pts: 5, pm: 1, team: 'mtl' },
+    { season: '1986-1987', gp: 5, g: 0, a: 2, pts: 2, pm: -2, team: 'mtl' },
+    { season: '1987-1988', gp: 10, g: 1, a: 3, pts: 4, pm: -1, team: 'stl' },
+    { season: '1988-1989', gp: 7, g: 0, a: 1, pts: 1, pm: -2, team: 'stl' },
+  ],
+  'gatesorlando': [
+    { season: '1984-1985', gp: 5, g: 0, a: 4, pts: 4, pm: 0, team: 'buf' },
+  ],
+  'geoffcourtnall': [
+    { season: '1984-1985', gp: 5, g: 0, a: 2, pts: 2, pm: -3, team: 'bos' },
+    { season: '1985-1986', gp: 3, g: 0, a: 0, pts: 0, pm: -4, team: 'bos' },
+    { season: '1986-1987', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'bos' },
+    { season: '1987-1988', gp: 19, g: 0, a: 3, pts: 3, pm: 2, team: 'edm' },
+  ],
+  'geoffsmith': [
+    { season: '1989-1990', gp: 3, g: 0, a: 0, pts: 0, pm: 0, team: 'edm' },
+  ],
+  'georgeferguson': [
+    { season: '1980-1981', gp: 5, g: 2, a: 6, pts: 8, pm: 4, team: 'pit' },
+  ],
+  'georgemcphee': [
+    { season: '1982-1983', gp: 9, g: 3, a: 3, pts: 6, pm: -1, team: 'nyr' },
+    { season: '1984-1985', gp: 3, g: 1, a: 0, pts: 1, pm: 1, team: 'nyr' },
+    { season: '1985-1986', gp: 11, g: 0, a: 0, pts: 0, pm: -2, team: 'nyr' },
+    { season: '1986-1987', gp: 6, g: 1, a: 0, pts: 1, pm: -2, team: 'nyr' },
+  ],
+  'geralddiduck': [
+    { season: '1986-1987', gp: 14, g: 0, a: 1, pts: 1, pm: -7, team: 'nyi' },
+    { season: '1989-1990', gp: 5, g: 0, a: 0, pts: 0, pm: -5, team: 'nyi' },
+  ],
+  'gerardgallant': [
+    { season: '1986-1987', gp: 16, g: 8, a: 6, pts: 14, pm: -1, team: 'det' },
+    { season: '1987-1988', gp: 16, g: 6, a: 9, pts: 15, pm: -5, team: 'det' },
+    { season: '1988-1989', gp: 6, g: 1, a: 2, pts: 3, pm: -2, team: 'det' },
+  ],
+  'gerryhart': [
+    { season: '1980-1981', gp: 10, g: 0, a: 0, pts: 0, pm: -4, team: 'stl' },
+    { season: '1981-1982', gp: 10, g: 0, a: 3, pts: 3, pm: 6, team: 'stl' },
+  ],
+  'gilbertdelorme': [
+    { season: '1982-1983', gp: 3, g: 0, a: 0, pts: 0, pm: -1, team: 'mtl' },
+    { season: '1983-1984', gp: 11, g: 1, a: 3, pts: 4, pm: 2, team: 'stl' },
+    { season: '1984-1985', gp: 3, g: 0, a: 0, pts: 0, pm: -2, team: 'stl' },
+    { season: '1988-1989', gp: 6, g: 0, a: 1, pts: 1, pm: 3, team: 'det' },
+  ],
+  'gilbertperreault': [
+    { season: '1980-1981', gp: 8, g: 2, a: 10, pts: 12, pm: -7, team: 'buf' },
+    { season: '1981-1982', gp: 4, g: 0, a: 7, pts: 7, pm: -1, team: 'buf' },
+    { season: '1982-1983', gp: 10, g: 0, a: 7, pts: 7, pm: -7, team: 'buf' },
+    { season: '1984-1985', gp: 5, g: 3, a: 5, pts: 8, pm: 1, team: 'buf' },
+  ],
+  'gilleshamel': [
+    { season: '1980-1981', gp: 5, g: 0, a: 1, pts: 1, pm: 1, team: 'buf' },
+    { season: '1983-1984', gp: 3, g: 0, a: 2, pts: 2, pm: -3, team: 'buf' },
+    { season: '1984-1985', gp: 1, g: 0, a: 0, pts: 0, pm: -2, team: 'buf' },
+  ],
+  'ginocavallini': [
+    { season: '1986-1987', gp: 6, g: 3, a: 1, pts: 4, pm: 0, team: 'stl' },
+    { season: '1987-1988', gp: 10, g: 5, a: 5, pts: 10, pm: 3, team: 'stl' },
+    { season: '1989-1990', gp: 12, g: 1, a: 3, pts: 4, pm: -4, team: 'stl' },
+  ],
+  'glencochrane': [
+    { season: '1980-1981', gp: 6, g: 1, a: 1, pts: 2, pm: 6, team: 'phi' },
+    { season: '1981-1982', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'phi' },
+    { season: '1982-1983', gp: 3, g: 0, a: 0, pts: 0, pm: -4, team: 'phi' },
+    { season: '1985-1986', gp: 2, g: 0, a: 0, pts: 0, pm: -1, team: 'van' },
+    { season: '1987-1988', gp: 5, g: 0, a: 0, pts: 0, pm: 0, team: 'chi' },
+  ],
+  'glenfeatherstone': [
+    { season: '1988-1989', gp: 6, g: 0, a: 0, pts: 0, pm: -5, team: 'stl' },
+  ],
+  'glenhanlon': [
+    { season: '1981-1982', gp: 3, w: 10, l: 15, sv_pct: 4.0, gaa: 0.0, so: 2, team: 'stl' },
+    { season: '1981-1982', gp: 3, w: 9, l: 8, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'stl' },
+    { season: '1982-1983', gp: 1, w: 14, l: 11, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'nyr' },
+    { season: '1982-1983', gp: 1, w: 1, l: 13, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'nyr' },
+    { season: '1983-1984', gp: 5, w: 9, l: 13, sv_pct: 1.0, gaa: 0.0, so: 1, team: 'nyr' },
+    { season: '1984-1985', gp: 3, w: 0, l: 5, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'nyr' },
+    { season: '1984-1985', gp: 3, w: 3, l: 8, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'nyr' },
+    { season: '1985-1986', gp: 3, w: 15, l: 14, sv_pct: 3.0, gaa: 0.0, so: 0, team: 'nyr' },
+    { season: '1985-1986', gp: 3, w: 2, l: 18, sv_pct: 2.0, gaa: 0.0, so: 0, team: 'nyr' },
+    { season: '1987-1988', gp: 8, w: 5, l: 16, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'det' },
+    { season: '1988-1989', gp: 2, w: 12, l: 10, sv_pct: 4.0, gaa: 1.0, so: 0, team: 'det' },
+    { season: '1988-1989', gp: 2, w: 4, l: 11, sv_pct: 0.0, gaa: 0.0, so: 2, team: 'det' },
+  ],
+  'glennanderson': [
+    { season: '1981-1982', gp: 5, g: 2, a: 5, pts: 7, pm: -2, team: 'edm' },
+    { season: '1982-1983', gp: 16, g: 10, a: 10, pts: 20, pm: 5, team: 'edm' },
+    { season: '1983-1984', gp: 19, g: 6, a: 11, pts: 17, pm: 6, team: 'edm' },
+    { season: '1984-1985', gp: 18, g: 10, a: 16, pts: 26, pm: 11, team: 'edm' },
+    { season: '1985-1986', gp: 10, g: 8, a: 3, pts: 11, pm: 2, team: 'edm' },
+    { season: '1986-1987', gp: 21, g: 14, a: 13, pts: 27, pm: 13, team: 'edm' },
+    { season: '1987-1988', gp: 19, g: 9, a: 16, pts: 25, pm: 5, team: 'edm' },
+    { season: '1988-1989', gp: 7, g: 1, a: 2, pts: 3, pm: -1, team: 'edm' },
+  ],
+  'glennhealy': [
+    { season: '1987-1988', gp: 4, w: 11, l: 10, sv_pct: 3.0, gaa: 1.0, so: 1, team: 'lak' },
+    { season: '1988-1989', gp: 3, w: 5, l: 17, sv_pct: 2.0, gaa: 1.0, so: 2, team: 'lak' },
+    { season: '1989-1990', gp: 4, w: 1, l: 14, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'nyi' },
+  ],
+  'glennresch': [
+    { season: '1985-1986', gp: 1, w: 2, l: 7, sv_pct: 1.0, gaa: 0.0, so: 1, team: 'phi' },
+    { season: '1986-1987', gp: 2, w: 6, l: 12, sv_pct: 1.0, gaa: 0.0, so: 1, team: 'phi' },
+  ],
+  'glenwesley': [
+    { season: '1987-1988', gp: 23, g: 6, a: 8, pts: 14, pm: 4, team: 'bos' },
+    { season: '1988-1989', gp: 10, g: 0, a: 2, pts: 2, pm: 0, team: 'bos' },
+    { season: '1989-1990', gp: 21, g: 2, a: 6, pts: 8, pm: 6, team: 'bos' },
+  ],
+  'gorddineen': [
+    { season: '1983-1984', gp: 9, g: 1, a: 1, pts: 2, pm: -4, team: 'nyi' },
+    { season: '1984-1985', gp: 10, g: 0, a: 0, pts: 0, pm: -6, team: 'nyi' },
+    { season: '1986-1987', gp: 7, g: 0, a: 4, pts: 4, pm: 4, team: 'nyi' },
+    { season: '1988-1989', gp: 11, g: 0, a: 2, pts: 2, pm: 8, team: 'pit' },
+  ],
+  'gordieroberts': [
+    { season: '1989-1990', gp: 10, g: 0, a: 2, pts: 2, pm: 6, team: 'stl' },
+  ],
+  'gordkluzak': [
+    { season: '1982-1983', gp: 17, g: 1, a: 4, pts: 5, pm: -7, team: 'bos' },
+    { season: '1983-1984', gp: 3, g: 0, a: 0, pts: 0, pm: -2, team: 'bos' },
+    { season: '1985-1986', gp: 3, g: 1, a: 1, pts: 2, pm: 0, team: 'bos' },
+    { season: '1987-1988', gp: 23, g: 4, a: 8, pts: 12, pm: 6, team: 'bos' },
+  ],
+  'gordlane': [
+    { season: '1980-1981', gp: 12, g: 1, a: 5, pts: 6, pm: 10, team: 'nyi' },
+    { season: '1981-1982', gp: 19, g: 0, a: 4, pts: 4, pm: 14, team: 'nyi' },
+    { season: '1982-1983', gp: 18, g: 1, a: 2, pts: 3, pm: 3, team: 'nyi' },
+    { season: '1983-1984', gp: 4, g: 0, a: 0, pts: 0, pm: 1, team: 'nyi' },
+    { season: '1984-1985', gp: 1, g: 0, a: 0, pts: 0, pm: -2, team: 'nyi' },
+  ],
+  'gordmurphy': [
+    { season: '1988-1989', gp: 19, g: 2, a: 7, pts: 9, pm: 0, team: 'phi' },
+  ],
+  'grantfuhr': [
+    { season: '1981-1982', gp: 5, w: 7, l: 31, sv_pct: 2.0, gaa: 0.0, so: 0, team: 'edm' },
+    { season: '1982-1983', gp: 1, w: 14, l: 13, sv_pct: 3.0, gaa: 1.0, so: 0, team: 'edm' },
+    { season: '1982-1983', gp: 1, w: 7, l: 7, sv_pct: 2.0, gaa: 0.0, so: 0, team: 'edm' },
+    { season: '1983-1984', gp: 16, w: 22, l: 32, sv_pct: 3.0, gaa: 0.0, so: 1, team: 'edm' },
+    { season: '1985-1986', gp: 9, w: 20, l: 20, sv_pct: 8.0, gaa: 0.0, so: 3, team: 'edm' },
+    { season: '1986-1987', gp: 19, w: 4, l: 12, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'edm' },
+    { season: '1988-1989', gp: 7, w: 8, l: 16, sv_pct: 3.0, gaa: 0.0, so: 0, team: 'edm' },
+    { season: '1988-1989', gp: 7, w: 1, l: 15, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'edm' },
+  ],
+  'grantledyard': [
+    { season: '1986-1987', gp: 5, g: 0, a: 0, pts: 0, pm: -2, team: 'lak' },
+  ],
+  'gregadams': [
+    { season: '1988-1989', gp: 7, g: 2, a: 3, pts: 5, pm: -1, team: 'van' },
+  ],
+  'greggilbert': [
+    { season: '1981-1982', gp: 4, g: 1, a: 1, pts: 2, pm: 1, team: 'nyi' },
+    { season: '1982-1983', gp: 10, g: 1, a: 0, pts: 1, pm: 0, team: 'nyi' },
+    { season: '1983-1984', gp: 21, g: 5, a: 7, pts: 12, pm: 6, team: 'nyi' },
+    { season: '1985-1986', gp: 2, g: 0, a: 0, pts: 0, pm: -1, team: 'nyi' },
+    { season: '1986-1987', gp: 10, g: 2, a: 2, pts: 4, pm: 3, team: 'nyi' },
+    { season: '1987-1988', gp: 4, g: 0, a: 0, pts: 0, pm: -4, team: 'nyi' },
+    { season: '1988-1989', gp: 15, g: 1, a: 5, pts: 6, pm: 4, team: 'chi' },
+    { season: '1989-1990', gp: 19, g: 5, a: 8, pts: 13, pm: 10, team: 'chi' },
+  ],
+  'greggsheppard': [
+    { season: '1980-1981', gp: 5, g: 2, a: 4, pts: 6, pm: 5, team: 'pit' },
+  ],
+  'greghawgood': [
+    { season: '1987-1988', gp: 3, g: 1, a: 0, pts: 1, pm: -1, team: 'bos' },
+    { season: '1988-1989', gp: 10, g: 0, a: 2, pts: 2, pm: -3, team: 'bos' },
+    { season: '1989-1990', gp: 15, g: 1, a: 3, pts: 4, pm: -9, team: 'bos' },
+  ],
+  'greghotham': [
+    { season: '1981-1982', gp: 5, g: 0, a: 3, pts: 3, pm: 3, team: 'pit' },
+  ],
+  'gregjohnston': [
+    { season: '1986-1987', gp: 4, g: 0, a: 0, pts: 0, pm: -4, team: 'bos' },
+    { season: '1987-1988', gp: 3, g: 0, a: 1, pts: 1, pm: 2, team: 'bos' },
+    { season: '1988-1989', gp: 10, g: 1, a: 0, pts: 1, pm: -4, team: 'bos' },
+  ],
+  'gregmeredith': [
+    { season: '1982-1983', gp: 5, g: 3, a: 1, pts: 4, pm: -1, team: 'cgy' },
+  ],
+  'gregmillen': [
+    { season: '1980-1981', gp: 5, w: 4, l: 15, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'pit' },
+    { season: '1984-1985', gp: 1, w: 7, l: 9, sv_pct: 0.0, gaa: 0.0, so: 2, team: 'stl' },
+    { season: '1986-1987', gp: 4, w: 5, l: 1, sv_pct: 2.0, gaa: 0.0, so: 1, team: 'stl' },
+    { season: '1986-1987', gp: 4, w: 7, l: 8, sv_pct: 0.0, gaa: 2.0, so: 0, team: 'stl' },
+    { season: '1987-1988', gp: 10, w: 4, l: 13, sv_pct: 1.0, gaa: 1.0, so: 0, team: 'stl' },
+    { season: '1988-1989', gp: 10, w: 3, l: 17, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'stl' },
+    { season: '1988-1989', gp: 10, w: 3, l: 13, sv_pct: 0.0, gaa: 1.0, so: 1, team: 'stl' },
+    { season: '1989-1990', gp: 14, w: 6, l: 15, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'chi' },
+    { season: '1989-1990', gp: 14, w: 5, l: 11, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'chi' },
+  ],
+  'gregpaslawski': [
+    { season: '1983-1984', gp: 9, g: 1, a: 0, pts: 1, pm: -3, team: 'stl' },
+    { season: '1984-1985', gp: 3, g: 0, a: 0, pts: 0, pm: -5, team: 'stl' },
+    { season: '1987-1988', gp: 3, g: 1, a: 1, pts: 2, pm: -1, team: 'stl' },
+    { season: '1988-1989', gp: 9, g: 2, a: 1, pts: 3, pm: -3, team: 'stl' },
+  ],
+  'gregsmith': [
+    { season: '1984-1985', gp: 3, g: 0, a: 0, pts: 0, pm: 0, team: 'det' },
+  ],
+  'gregsmyth': [
+    { season: '1987-1988', gp: 5, g: 0, a: 0, pts: 0, pm: 1, team: 'phi' },
+  ],
+  'gregstefan': [
+    { season: '1983-1984', gp: 3, w: 6, l: 12, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'det' },
+    { season: '1984-1985', gp: 3, w: 5, l: 14, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'det' },
+    { season: '1984-1985', gp: 3, w: 8, l: 9, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'det' },
+    { season: '1987-1988', gp: 10, w: 8, l: 17, sv_pct: 1.0, gaa: 0.0, so: 3, team: 'det' },
+    { season: '1987-1988', gp: 10, w: 3, l: 2, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'det' },
+    { season: '1988-1989', gp: 5, w: 5, l: 13, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'det' },
+    { season: '1988-1989', gp: 5, w: 2, l: 14, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'det' },
+  ],
+  'gregterrion': [
+    { season: '1982-1983', gp: 4, g: 1, a: 2, pts: 3, pm: 0, team: 'tor' },
+    { season: '1986-1987', gp: 13, g: 0, a: 2, pts: 2, pm: 0, team: 'tor' },
+  ],
+  'guycarbonneau': [
+    { season: '1982-1983', gp: 3, g: 0, a: 0, pts: 0, pm: -3, team: 'mtl' },
+    { season: '1983-1984', gp: 15, g: 4, a: 3, pts: 7, pm: 3, team: 'mtl' },
+    { season: '1984-1985', gp: 12, g: 4, a: 3, pts: 7, pm: -4, team: 'mtl' },
+    { season: '1985-1986', gp: 20, g: 7, a: 5, pts: 12, pm: 9, team: 'mtl' },
+    { season: '1986-1987', gp: 17, g: 3, a: 8, pts: 11, pm: 1, team: 'mtl' },
+    { season: '1987-1988', gp: 11, g: 0, a: 4, pts: 4, pm: -3, team: 'mtl' },
+  ],
+  'guychouinard': [
+    { season: '1981-1982', gp: 3, g: 0, a: 1, pts: 1, pm: -2, team: 'cgy' },
+    { season: '1982-1983', gp: 9, g: 1, a: 6, pts: 7, pm: -9, team: 'cgy' },
+  ],
+  'guylafleur': [
+    { season: '1980-1981', gp: 3, g: 0, a: 1, pts: 1, pm: -3, team: 'mtl' },
+    { season: '1981-1982', gp: 5, g: 2, a: 1, pts: 3, pm: -1, team: 'mtl' },
+    { season: '1982-1983', gp: 3, g: 0, a: 2, pts: 2, pm: 0, team: 'mtl' },
+    { season: '1983-1984', gp: 12, g: 0, a: 3, pts: 3, pm: 1, team: 'mtl' },
+    { season: '1988-1989', gp: 4, g: 1, a: 0, pts: 1, pm: -3, team: 'nyr' },
+  ],
+  'guylapointe': [
+    { season: '1982-1983', gp: 4, g: 0, a: 1, pts: 1, pm: -2, team: 'stl' },
+  ],
+  'hannuvirta': [
+    { season: '1982-1983', gp: 10, g: 1, a: 2, pts: 3, pm: 3, team: 'buf' },
+    { season: '1983-1984', gp: 3, g: 0, a: 0, pts: 0, pm: -5, team: 'buf' },
+  ],
+  'haroldsnepsts': [
+    { season: '1980-1981', gp: 3, g: 0, a: 0, pts: 0, pm: -2, team: 'van' },
+    { season: '1981-1982', gp: 17, g: 0, a: 4, pts: 4, pm: 4, team: 'van' },
+    { season: '1986-1987', gp: 11, g: 0, a: 2, pts: 2, pm: 3, team: 'det' },
+    { season: '1988-1989', gp: 7, g: 0, a: 1, pts: 1, pm: -2, team: 'van' },
+    { season: '1989-1990', gp: 11, g: 0, a: 3, pts: 3, pm: -4, team: 'stl' },
+  ],
+  'hartlandmonahan': [
+    { season: '1980-1981', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'stl' },
+  ],
+  'hectormarini': [
+    { season: '1980-1981', gp: 9, g: 3, a: 6, pts: 9, pm: 4, team: 'nyi' },
+  ],
+  'herbraglan': [
+    { season: '1985-1986', gp: 10, g: 1, a: 1, pts: 2, pm: 2, team: 'stl' },
+    { season: '1986-1987', gp: 4, g: 0, a: 0, pts: 0, pm: -3, team: 'stl' },
+    { season: '1987-1988', gp: 10, g: 1, a: 3, pts: 4, pm: -1, team: 'stl' },
+    { season: '1988-1989', gp: 8, g: 1, a: 2, pts: 3, pm: 2, team: 'stl' },
+  ],
+  'hubiemcdonough': [
+    { season: '1989-1990', gp: 5, g: 1, a: 0, pts: 1, pm: -2, team: 'nyi' },
+  ],
+  'håkanloob': [
+    { season: '1983-1984', gp: 11, g: 2, a: 3, pts: 5, pm: -1, team: 'cgy' },
+    { season: '1984-1985', gp: 4, g: 3, a: 3, pts: 6, pm: 2, team: 'cgy' },
+    { season: '1985-1986', gp: 22, g: 4, a: 10, pts: 14, pm: -4, team: 'cgy' },
+    { season: '1987-1988', gp: 9, g: 8, a: 1, pts: 9, pm: 0, team: 'cgy' },
+    { season: '1988-1989', gp: 22, g: 8, a: 9, pts: 17, pm: 8, team: 'cgy' },
+  ],
+  'igorliba': [
+    { season: '1988-1989', gp: 2, g: 0, a: 0, pts: 0, pm: 0, team: 'lak' },
+  ],
+  'ilkkasinisalo': [
+    { season: '1981-1982', gp: 4, g: 0, a: 2, pts: 2, pm: 0, team: 'phi' },
+    { season: '1984-1985', gp: 19, g: 6, a: 1, pts: 7, pm: -1, team: 'phi' },
+    { season: '1985-1986', gp: 5, g: 2, a: 2, pts: 4, pm: 1, team: 'phi' },
+    { season: '1987-1988', gp: 7, g: 4, a: 2, pts: 6, pm: 4, team: 'phi' },
+    { season: '1988-1989', gp: 8, g: 1, a: 1, pts: 2, pm: -1, team: 'phi' },
+  ],
+  'ivanboldirev': [
+    { season: '1981-1982', gp: 17, g: 8, a: 3, pts: 11, pm: -2, team: 'van' },
+    { season: '1983-1984', gp: 4, g: 0, a: 5, pts: 5, pm: 1, team: 'det' },
+    { season: '1984-1985', gp: 2, g: 0, a: 1, pts: 1, pm: -4, team: 'det' },
+  ],
+  'ivanhlinka': [
+    { season: '1981-1982', gp: 12, g: 2, a: 6, pts: 8, pm: 2, team: 'van' },
+  ],
+  'jackbrownschidle': [
+    { season: '1981-1982', gp: 8, g: 0, a: 2, pts: 2, pm: 4, team: 'stl' },
+    { season: '1982-1983', gp: 4, g: 0, a: 0, pts: 0, pm: -1, team: 'stl' },
+  ],
+  'jackcarlson': [
+    { season: '1982-1983', gp: 4, g: 0, a: 0, pts: 0, pm: -3, team: 'stl' },
+  ],
+  'jackocallahan': [
+    { season: '1986-1987', gp: 2, g: 0, a: 0, pts: 0, pm: 0, team: 'chi' },
+    { season: '1987-1988', gp: 5, g: 1, a: 3, pts: 4, pm: -2, team: 'njd' },
+  ],
+  'jacquescloutier': [
+    { season: '1988-1989', gp: 4, w: 7, l: 18, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'buf' },
+    { season: '1988-1989', gp: 4, w: 5, l: 10, sv_pct: 1.0, gaa: 0.0, so: 1, team: 'buf' },
+    { season: '1989-1990', gp: 4, w: 4, l: 4, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'chi' },
+  ],
+  'jamespatrick': [
+    { season: '1984-1985', gp: 3, g: 0, a: 0, pts: 0, pm: 0, team: 'nyr' },
+    { season: '1985-1986', gp: 16, g: 1, a: 5, pts: 6, pm: 1, team: 'nyr' },
+  ],
+  'jamiehislop': [
+    { season: '1980-1981', gp: 16, g: 3, a: 0, pts: 3, pm: 0, team: 'cgy' },
+    { season: '1981-1982', gp: 3, g: 0, a: 0, pts: 0, pm: -3, team: 'cgy' },
+    { season: '1982-1983', gp: 9, g: 0, a: 2, pts: 2, pm: -5, team: 'cgy' },
+  ],
+  'jamiehuscroft': [
+    { season: '1989-1990', gp: 5, g: 0, a: 0, pts: 0, pm: 0, team: 'njd' },
+  ],
+  'jamiemacoun': [
+    { season: '1982-1983', gp: 9, g: 0, a: 2, pts: 2, pm: -6, team: 'cgy' },
+    { season: '1985-1986', gp: 22, g: 1, a: 6, pts: 7, pm: 8, team: 'cgy' },
+    { season: '1986-1987', gp: 3, g: 0, a: 1, pts: 1, pm: -2, team: 'cgy' },
+    { season: '1988-1989', gp: 22, g: 3, a: 6, pts: 9, pm: 11, team: 'cgy' },
+    { season: '1989-1990', gp: 6, g: 0, a: 3, pts: 3, pm: 2, team: 'cgy' },
+  ],
+  'janerixon': [
+    { season: '1985-1986', gp: 12, g: 0, a: 1, pts: 1, pm: -2, team: 'nyr' },
+    { season: '1986-1987', gp: 6, g: 1, a: 0, pts: 1, pm: -5, team: 'nyr' },
+    { season: '1988-1989', gp: 4, g: 0, a: 1, pts: 1, pm: -3, team: 'nyr' },
+    { season: '1989-1990', gp: 10, g: 1, a: 0, pts: 1, pm: 2, team: 'nyr' },
+  ],
+  'jarigrönstrand': [
+    { season: '1989-1990', gp: 3, g: 0, a: 0, pts: 0, pm: 0, team: 'nyi' },
+  ],
+  'jarikurri': [
+    { season: '1980-1981', gp: 9, g: 5, a: 7, pts: 12, pm: 12, team: 'edm' },
+    { season: '1982-1983', gp: 16, g: 8, a: 15, pts: 23, pm: 16, team: 'edm' },
+    { season: '1983-1984', gp: 19, g: 14, a: 14, pts: 28, pm: 9, team: 'edm' },
+    { season: '1985-1986', gp: 10, g: 2, a: 10, pts: 12, pm: 0, team: 'edm' },
+    { season: '1987-1988', gp: 19, g: 14, a: 17, pts: 31, pm: 16, team: 'edm' },
+    { season: '1988-1989', gp: 7, g: 3, a: 5, pts: 8, pm: -2, team: 'edm' },
+    { season: '1989-1990', gp: 22, g: 10, a: 15, pts: 25, pm: 13, team: 'edm' },
+  ],
+  'jaroslavpouzar': [
+    { season: '1982-1983', gp: 1, g: 2, a: 0, pts: 2, pm: 1, team: 'edm' },
+  ],
+  'jaycaufield': [
+    { season: '1986-1987', gp: 3, g: 0, a: 0, pts: 0, pm: 0, team: 'nyr' },
+    { season: '1988-1989', gp: 9, g: 0, a: 0, pts: 0, pm: -2, team: 'pit' },
+  ],
+  'jaymiller': [
+    { season: '1987-1988', gp: 12, g: 0, a: 0, pts: 0, pm: 2, team: 'bos' },
+    { season: '1988-1989', gp: 11, g: 0, a: 1, pts: 1, pm: -4, team: 'lak' },
+    { season: '1989-1990', gp: 10, g: 1, a: 1, pts: 2, pm: -6, team: 'lak' },
+  ],
+  'jaywells': [
+    { season: '1980-1981', gp: 4, g: 0, a: 0, pts: 0, pm: -6, team: 'lak' },
+    { season: '1981-1982', gp: 10, g: 1, a: 3, pts: 4, pm: 2, team: 'lak' },
+    { season: '1984-1985', gp: 3, g: 0, a: 1, pts: 1, pm: -1, team: 'lak' },
+    { season: '1986-1987', gp: 5, g: 1, a: 3, pts: 4, pm: -3, team: 'lak' },
+    { season: '1987-1988', gp: 5, g: 1, a: 2, pts: 3, pm: 0, team: 'lak' },
+    { season: '1988-1989', gp: 18, g: 0, a: 2, pts: 2, pm: -1, team: 'phi' },
+  ],
+  'jeanhamel': [
+    { season: '1983-1984', gp: 15, g: 0, a: 2, pts: 2, pm: 5, team: 'mtl' },
+  ],
+  'jeffbeukeboom': [
+    { season: '1987-1988', gp: 7, g: 0, a: 0, pts: 0, pm: -1, team: 'edm' },
+    { season: '1988-1989', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'edm' },
+  ],
+  'jeffbloemberg': [
+    { season: '1989-1990', gp: 7, g: 0, a: 3, pts: 3, pm: 0, team: 'nyr' },
+  ],
+  'jeffbrubaker': [
+    { season: '1981-1982', gp: 2, g: 0, a: 0, pts: 0, pm: 0, team: 'mtl' },
+  ],
+  'jeffchychrun': [
+    { season: '1988-1989', gp: 19, g: 0, a: 2, pts: 2, pm: -3, team: 'phi' },
+  ],
+  'jefffinley': [
+    { season: '1987-1988', gp: 1, g: 0, a: 0, pts: 0, pm: -1, team: 'nyi' },
+  ],
+  'jeffnorton': [
+    { season: '1987-1988', gp: 3, g: 0, a: 2, pts: 2, pm: -1, team: 'nyi' },
+    { season: '1989-1990', gp: 4, g: 1, a: 3, pts: 4, pm: 0, team: 'nyi' },
+  ],
+  'jeffreese': [
+    { season: '1989-1990', gp: 2, w: 3, l: 16, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'tor' },
+    { season: '1989-1990', gp: 2, w: 2, l: 5, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'tor' },
+  ],
+  'jeffsharples': [
+    { season: '1987-1988', gp: 4, g: 0, a: 3, pts: 3, pm: -1, team: 'det' },
+  ],
+  'jeregillis': [
+    { season: '1980-1981', gp: 14, g: 2, a: 5, pts: 7, pm: 2, team: 'nyr' },
+    { season: '1983-1984', gp: 4, g: 2, a: 1, pts: 3, pm: 3, team: 'van' },
+  ],
+  'jeremyroenick': [
+    { season: '1988-1989', gp: 10, g: 1, a: 3, pts: 4, pm: 0, team: 'chi' },
+    { season: '1989-1990', gp: 20, g: 11, a: 7, pts: 18, pm: -1, team: 'chi' },
+  ],
+  'jerrybutler': [
+    { season: '1980-1981', gp: 3, g: 1, a: 0, pts: 1, pm: -3, team: 'van' },
+  ],
+  'jerrykorab': [
+    { season: '1981-1982', gp: 10, g: 0, a: 2, pts: 2, pm: -4, team: 'lak' },
+    { season: '1983-1984', gp: 3, g: 0, a: 0, pts: 0, pm: -1, team: 'buf' },
+  ],
+  'jfsauvé': [
+    { season: '1980-1981', gp: 5, g: 2, a: 0, pts: 2, pm: 2, team: 'buf' },
+    { season: '1981-1982', gp: 2, g: 0, a: 2, pts: 2, pm: 1, team: 'buf' },
+  ],
+  'jimbenning': [
+    { season: '1982-1983', gp: 4, g: 1, a: 1, pts: 2, pm: -1, team: 'tor' },
+  ],
+  'jimfox': [
+    { season: '1984-1985', gp: 3, g: 0, a: 1, pts: 1, pm: -3, team: 'lak' },
+    { season: '1986-1987', gp: 5, g: 3, a: 2, pts: 5, pm: -2, team: 'lak' },
+    { season: '1987-1988', gp: 1, g: 0, a: 0, pts: 0, pm: -2, team: 'lak' },
+  ],
+  'jimjackson': [
+    { season: '1982-1983', gp: 8, g: 2, a: 1, pts: 3, pm: -7, team: 'cgy' },
+    { season: '1983-1984', gp: 6, g: 1, a: 1, pts: 2, pm: 3, team: 'cgy' },
+  ],
+  'jimjohnson': [
+    { season: '1988-1989', gp: 11, g: 0, a: 5, pts: 5, pm: 7, team: 'pit' },
+  ],
+  'jimkorn': [
+    { season: '1982-1983', gp: 3, g: 0, a: 0, pts: 0, pm: 1, team: 'tor' },
+    { season: '1987-1988', gp: 9, g: 0, a: 2, pts: 2, pm: 2, team: 'njd' },
+  ],
+  'jimmycarson': [
+    { season: '1986-1987', gp: 5, g: 1, a: 2, pts: 3, pm: -6, team: 'lak' },
+    { season: '1987-1988', gp: 5, g: 5, a: 3, pts: 8, pm: -2, team: 'lak' },
+    { season: '1988-1989', gp: 7, g: 2, a: 1, pts: 3, pm: 0, team: 'edm' },
+  ],
+  'jimnill': [
+    { season: '1982-1983', gp: 4, g: 0, a: 0, pts: 0, pm: -1, team: 'van' },
+    { season: '1983-1984', gp: 3, g: 0, a: 0, pts: 0, pm: -1, team: 'bos' },
+    { season: '1987-1988', gp: 16, g: 6, a: 1, pts: 7, pm: 7, team: 'det' },
+  ],
+  'jimpavese': [
+    { season: '1982-1983', gp: 4, g: 0, a: 0, pts: 0, pm: -4, team: 'stl' },
+    { season: '1983-1984', gp: 2, g: 0, a: 0, pts: 0, pm: -1, team: 'stl' },
+    { season: '1984-1985', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'stl' },
+    { season: '1986-1987', gp: 2, g: 0, a: 0, pts: 0, pm: -1, team: 'stl' },
+    { season: '1987-1988', gp: 4, g: 0, a: 1, pts: 1, pm: 5, team: 'det' },
+  ],
+  'jimpeplinski': [
+    { season: '1981-1982', gp: 3, g: 1, a: 0, pts: 1, pm: -3, team: 'cgy' },
+    { season: '1982-1983', gp: 8, g: 1, a: 1, pts: 2, pm: -1, team: 'cgy' },
+    { season: '1983-1984', gp: 11, g: 3, a: 4, pts: 7, pm: 6, team: 'cgy' },
+    { season: '1984-1985', gp: 4, g: 1, a: 3, pts: 4, pm: 4, team: 'cgy' },
+    { season: '1985-1986', gp: 22, g: 5, a: 9, pts: 14, pm: 1, team: 'cgy' },
+    { season: '1986-1987', gp: 6, g: 1, a: 0, pts: 1, pm: -2, team: 'cgy' },
+    { season: '1988-1989', gp: 20, g: 1, a: 6, pts: 7, pm: 3, team: 'cgy' },
+  ],
+  'jimsandlak': [
+    { season: '1985-1986', gp: 3, g: 0, a: 1, pts: 1, pm: -2, team: 'van' },
+    { season: '1988-1989', gp: 6, g: 1, a: 1, pts: 2, pm: -1, team: 'van' },
+  ],
+  'jimschoenfeld': [
+    { season: '1984-1985', gp: 5, g: 0, a: 0, pts: 0, pm: 1, team: 'buf' },
+  ],
+  'jimwiemer': [
+    { season: '1982-1983', gp: 1, g: 0, a: 0, pts: 0, pm: -4, team: 'buf' },
+    { season: '1985-1986', gp: 8, g: 1, a: 0, pts: 1, pm: -1, team: 'nyr' },
+    { season: '1987-1988', gp: 2, g: 0, a: 0, pts: 0, pm: -2, team: 'edm' },
+    { season: '1988-1989', gp: 10, g: 2, a: 1, pts: 3, pm: -4, team: 'lak' },
+    { season: '1989-1990', gp: 8, g: 0, a: 1, pts: 1, pm: -4, team: 'bos' },
+  ],
+  'jiříbubla': [
+    { season: '1983-1984', gp: 2, g: 0, a: 0, pts: 0, pm: -1, team: 'van' },
+    { season: '1985-1986', gp: 3, g: 0, a: 0, pts: 0, pm: -6, team: 'van' },
+  ],
+  'jiřícrha': [
+    { season: '1980-1981', gp: 3, w: 4, l: 12, sv_pct: 3.0, gaa: 0.0, so: 1, team: 'tor' },
+    { season: '1980-1981', gp: 3, w: 0, l: 0, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'tor' },
+  ],
+  'jiříhrdina': [
+    { season: '1989-1990', gp: 6, g: 0, a: 1, pts: 1, pm: 0, team: 'cgy' },
+  ],
+  'jocelynlemieux': [
+    { season: '1989-1990', gp: 18, g: 1, a: 8, pts: 9, pm: 1, team: 'chi' },
+  ],
+  'joecirella': [
+    { season: '1987-1988', gp: 19, g: 0, a: 7, pts: 7, pm: -3, team: 'njd' },
+  ],
+  'joekocur': [
+    { season: '1986-1987', gp: 16, g: 2, a: 3, pts: 5, pm: -1, team: 'det' },
+    { season: '1988-1989', gp: 3, g: 0, a: 1, pts: 1, pm: 0, team: 'det' },
+  ],
+  'joelotto': [
+    { season: '1984-1985', gp: 3, g: 2, a: 1, pts: 3, pm: 3, team: 'cgy' },
+    { season: '1986-1987', gp: 2, g: 0, a: 2, pts: 2, pm: 0, team: 'cgy' },
+    { season: '1987-1988', gp: 9, g: 3, a: 2, pts: 5, pm: 3, team: 'cgy' },
+    { season: '1988-1989', gp: 22, g: 6, a: 13, pts: 19, pm: 2, team: 'cgy' },
+    { season: '1989-1990', gp: 6, g: 2, a: 2, pts: 4, pm: 2, team: 'cgy' },
+  ],
+  'joemullen': [
+    { season: '1983-1984', gp: 6, g: 2, a: 0, pts: 2, pm: 0, team: 'stl' },
+    { season: '1984-1985', gp: 3, g: 0, a: 0, pts: 0, pm: 1, team: 'stl' },
+    { season: '1985-1986', gp: 21, g: 12, a: 7, pts: 19, pm: -3, team: 'cgy' },
+    { season: '1987-1988', gp: 7, g: 2, a: 4, pts: 6, pm: 0, team: 'cgy' },
+    { season: '1988-1989', gp: 21, g: 16, a: 8, pts: 24, pm: 8, team: 'cgy' },
+  ],
+  'joemurphy': [
+    { season: '1987-1988', gp: 8, g: 0, a: 1, pts: 1, pm: -2, team: 'det' },
+    { season: '1989-1990', gp: 22, g: 6, a: 8, pts: 14, pm: 1, team: 'edm' },
+  ],
+  'joenieuwendyk': [
+    { season: '1986-1987', gp: 6, g: 2, a: 2, pts: 4, pm: -2, team: 'cgy' },
+    { season: '1987-1988', gp: 8, g: 3, a: 4, pts: 7, pm: 0, team: 'cgy' },
+    { season: '1988-1989', gp: 22, g: 10, a: 4, pts: 14, pm: 0, team: 'cgy' },
+    { season: '1989-1990', gp: 6, g: 4, a: 6, pts: 10, pm: 6, team: 'cgy' },
+  ],
+  'joepaterson': [
+    { season: '1984-1985', gp: 17, g: 3, a: 4, pts: 7, pm: -2, team: 'phi' },
+    { season: '1986-1987', gp: 2, g: 0, a: 0, pts: 0, pm: -2, team: 'lak' },
+  ],
+  'joereekie': [
+    { season: '1987-1988', gp: 2, g: 0, a: 0, pts: 0, pm: -3, team: 'buf' },
+  ],
+  'johnanderson': [
+    { season: '1982-1983', gp: 4, g: 2, a: 4, pts: 6, pm: -1, team: 'tor' },
+  ],
+  'johnbarrett': [
+    { season: '1983-1984', gp: 4, g: 0, a: 0, pts: 0, pm: 2, team: 'det' },
+    { season: '1984-1985', gp: 3, g: 0, a: 1, pts: 1, pm: -2, team: 'det' },
+  ],
+  'johnblum': [
+    { season: '1983-1984', gp: 3, g: 0, a: 0, pts: 0, pm: -1, team: 'bos' },
+    { season: '1987-1988', gp: 3, g: 0, a: 1, pts: 1, pm: 2, team: 'bos' },
+  ],
+  'johnbyce': [
+    { season: '1989-1990', gp: 8, g: 2, a: 0, pts: 2, pm: 2, team: 'bos' },
+  ],
+  'johncarter': [
+    { season: '1988-1989', gp: 10, g: 1, a: 2, pts: 3, pm: 1, team: 'bos' },
+  ],
+  'johnchabot': [
+    { season: '1983-1984', gp: 11, g: 1, a: 4, pts: 5, pm: -1, team: 'mtl' },
+    { season: '1987-1988', gp: 16, g: 4, a: 15, pts: 19, pm: 13, team: 'det' },
+    { season: '1988-1989', gp: 6, g: 1, a: 1, pts: 2, pm: 0, team: 'det' },
+  ],
+  'johndavidson': [
+    { season: '1981-1982', gp: 1, w: 7, l: 20, sv_pct: 4.0, gaa: 0.0, so: 0, team: 'nyr' },
+  ],
+  'johnenglish': [
+    { season: '1987-1988', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'lak' },
+  ],
+  'johngarrett': [
+    { season: '1982-1983', gp: 1, w: 12, l: 15, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'van' },
+    { season: '1982-1983', gp: 1, w: 4, l: 10, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'van' },
+    { season: '1983-1984', gp: 2, w: 2, l: 27, sv_pct: 2.0, gaa: 0.0, so: 0, team: 'van' },
+  ],
+  'johnhughes': [
+    { season: '1980-1981', gp: 3, g: 0, a: 1, pts: 1, pm: 3, team: 'nyr' },
+  ],
+  'johnkordic': [
+    { season: '1985-1986', gp: 18, g: 0, a: 0, pts: 0, pm: -2, team: 'mtl' },
+    { season: '1986-1987', gp: 11, g: 2, a: 0, pts: 2, pm: 1, team: 'mtl' },
+    { season: '1987-1988', gp: 7, g: 2, a: 2, pts: 4, pm: 1, team: 'mtl' },
+    { season: '1989-1990', gp: 5, g: 0, a: 1, pts: 1, pm: -1, team: 'tor' },
+  ],
+  'johnleblanc': [
+    { season: '1988-1989', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'edm' },
+  ],
+  'johnmaclean': [
+    { season: '1987-1988', gp: 20, g: 7, a: 11, pts: 18, pm: 2, team: 'njd' },
+    { season: '1989-1990', gp: 6, g: 4, a: 1, pts: 5, pm: -1, team: 'njd' },
+  ],
+  'johnmcintyre': [
+    { season: '1989-1990', gp: 2, g: 0, a: 0, pts: 0, pm: 0, team: 'tor' },
+  ],
+  'johnnewberry': [
+    { season: '1982-1983', gp: 2, g: 0, a: 0, pts: 0, pm: -1, team: 'mtl' },
+  ],
+  'johnogrodnick': [
+    { season: '1983-1984', gp: 4, g: 0, a: 0, pts: 0, pm: -4, team: 'det' },
+    { season: '1984-1985', gp: 3, g: 1, a: 1, pts: 2, pm: -2, team: 'det' },
+    { season: '1989-1990', gp: 10, g: 6, a: 3, pts: 9, pm: -4, team: 'nyr' },
+  ],
+  'johnpaulkelly': [
+    { season: '1980-1981', gp: 4, g: 0, a: 1, pts: 1, pm: -2, team: 'lak' },
+    { season: '1981-1982', gp: 10, g: 1, a: 0, pts: 1, pm: -8, team: 'lak' },
+    { season: '1984-1985', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'lak' },
+  ],
+  'johntonelli': [
+    { season: '1980-1981', gp: 16, g: 5, a: 8, pts: 13, pm: 9, team: 'nyi' },
+    { season: '1981-1982', gp: 19, g: 6, a: 10, pts: 16, pm: 5, team: 'nyi' },
+    { season: '1982-1983', gp: 20, g: 7, a: 11, pts: 18, pm: 12, team: 'nyi' },
+    { season: '1983-1984', gp: 17, g: 1, a: 3, pts: 4, pm: 4, team: 'nyi' },
+    { season: '1984-1985', gp: 10, g: 1, a: 8, pts: 9, pm: 1, team: 'nyi' },
+    { season: '1985-1986', gp: 22, g: 7, a: 9, pts: 16, pm: 3, team: 'cgy' },
+    { season: '1986-1987', gp: 3, g: 0, a: 0, pts: 0, pm: 0, team: 'cgy' },
+    { season: '1987-1988', gp: 6, g: 2, a: 5, pts: 7, pm: -1, team: 'cgy' },
+    { season: '1988-1989', gp: 6, g: 0, a: 0, pts: 0, pm: -3, team: 'lak' },
+    { season: '1989-1990', gp: 10, g: 1, a: 2, pts: 3, pm: -6, team: 'lak' },
+  ],
+  'johntucker': [
+    { season: '1984-1985', gp: 5, g: 1, a: 5, pts: 6, pm: 4, team: 'buf' },
+    { season: '1987-1988', gp: 6, g: 7, a: 3, pts: 10, pm: -1, team: 'buf' },
+    { season: '1988-1989', gp: 3, g: 0, a: 3, pts: 3, pm: 0, team: 'buf' },
+  ],
+  'johnvanbiesbrouck': [
+    { season: '1983-1984', gp: 1, w: 6, l: 14, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'nyr' },
+    { season: '1984-1985', gp: 1, w: 10, l: 9, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'nyr' },
+    { season: '1984-1985', gp: 1, w: 3, l: 13, sv_pct: 0.0, gaa: 1.0, so: 0, team: 'nyr' },
+    { season: '1985-1986', gp: 16, w: 15, l: 28, sv_pct: 0.0, gaa: 3.0, so: 1, team: 'nyr' },
+    { season: '1985-1986', gp: 16, w: 8, l: 13, sv_pct: 3.0, gaa: 0.0, so: 0, team: 'nyr' },
+    { season: '1986-1987', gp: 4, w: 5, l: 12, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'nyr' },
+    { season: '1986-1987', gp: 4, w: 2, l: 6, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'nyr' },
+    { season: '1988-1989', gp: 2, w: 9, l: 6, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'nyr' },
+    { season: '1989-1990', gp: 6, w: 1, l: 14, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'nyr' },
+  ],
+  'johnvanboxmeer': [
+    { season: '1980-1981', gp: 8, g: 1, a: 8, pts: 9, pm: 1, team: 'buf' },
+    { season: '1981-1982', gp: 4, g: 0, a: 1, pts: 1, pm: -3, team: 'buf' },
+  ],
+  'josécharbonneau': [
+    { season: '1987-1988', gp: 8, g: 0, a: 0, pts: 0, pm: -5, team: 'mtl' },
+  ],
+  'jörgenpettersson': [
+    { season: '1980-1981', gp: 11, g: 4, a: 3, pts: 7, pm: -6, team: 'stl' },
+    { season: '1981-1982', gp: 7, g: 1, a: 2, pts: 3, pm: -2, team: 'stl' },
+    { season: '1982-1983', gp: 4, g: 1, a: 1, pts: 2, pm: -3, team: 'stl' },
+    { season: '1984-1985', gp: 3, g: 1, a: 1, pts: 2, pm: 0, team: 'stl' },
+  ],
+  'karieloranta': [
+    { season: '1982-1983', gp: 9, g: 1, a: 3, pts: 4, pm: 0, team: 'cgy' },
+    { season: '1983-1984', gp: 6, g: 0, a: 2, pts: 2, pm: -2, team: 'cgy' },
+    { season: '1986-1987', gp: 6, g: 0, a: 2, pts: 2, pm: -5, team: 'cgy' },
+  ],
+  'keithacton': [
+    { season: '1981-1982', gp: 5, g: 0, a: 4, pts: 4, pm: 0, team: 'mtl' },
+    { season: '1982-1983', gp: 3, g: 0, a: 0, pts: 0, pm: -1, team: 'mtl' },
+    { season: '1987-1988', gp: 7, g: 2, a: 0, pts: 2, pm: 5, team: 'edm' },
+    { season: '1988-1989', gp: 16, g: 2, a: 3, pts: 5, pm: 0, team: 'phi' },
+  ],
+  'keithbrown': [
+    { season: '1986-1987', gp: 4, g: 0, a: 1, pts: 1, pm: -1, team: 'chi' },
+    { season: '1987-1988', gp: 5, g: 0, a: 2, pts: 2, pm: -3, team: 'chi' },
+  ],
+  'keithcrowder': [
+    { season: '1980-1981', gp: 3, g: 2, a: 0, pts: 2, pm: -1, team: 'bos' },
+    { season: '1981-1982', gp: 11, g: 2, a: 2, pts: 4, pm: 3, team: 'bos' },
+    { season: '1982-1983', gp: 17, g: 1, a: 6, pts: 7, pm: 3, team: 'bos' },
+    { season: '1987-1988', gp: 23, g: 3, a: 9, pts: 12, pm: 1, team: 'bos' },
+  ],
+  'kellybuchberger': [
+    { season: '1986-1987', gp: 3, g: 0, a: 0, pts: 0, pm: 0, team: 'edm' },
+    { season: '1989-1990', gp: 19, g: 0, a: 5, pts: 5, pm: 2, team: 'edm' },
+  ],
+  'kellychase': [
+    { season: '1989-1990', gp: 9, g: 1, a: 0, pts: 1, pm: -1, team: 'stl' },
+  ],
+  'kellyhrudey': [
+    { season: '1984-1985', gp: 5, w: 4, l: 22, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'nyi' },
+    { season: '1985-1986', gp: 2, w: 12, l: 16, sv_pct: 1.0, gaa: 1.0, so: 0, team: 'nyi' },
+    { season: '1985-1986', gp: 2, w: 7, l: 12, sv_pct: 1.0, gaa: 0.0, so: 1, team: 'nyi' },
+    { season: '1987-1988', gp: 6, w: 5, l: 15, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'nyi' },
+    { season: '1988-1989', gp: 10, w: 6, l: 11, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'lak' },
+    { season: '1988-1989', gp: 10, w: 10, l: 6, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'lak' },
+    { season: '1989-1990', gp: 9, w: 4, l: 18, sv_pct: 1.0, gaa: 0.0, so: 1, team: 'lak' },
+    { season: '1989-1990', gp: 9, w: 1, l: 15, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'lak' },
+  ],
+  'kellykisio': [
+    { season: '1984-1985', gp: 3, g: 0, a: 2, pts: 2, pm: -1, team: 'det' },
+    { season: '1986-1987', gp: 4, g: 0, a: 1, pts: 1, pm: -2, team: 'nyr' },
+    { season: '1988-1989', gp: 4, g: 0, a: 0, pts: 0, pm: 1, team: 'nyr' },
+    { season: '1989-1990', gp: 10, g: 2, a: 8, pts: 10, pm: 1, team: 'nyr' },
+  ],
+  'kellymiller': [
+    { season: '1984-1985', gp: 3, g: 0, a: 0, pts: 0, pm: -1, team: 'nyr' },
+    { season: '1985-1986', gp: 16, g: 3, a: 4, pts: 7, pm: -1, team: 'nyr' },
+  ],
+  'kenbaumgartner': [
+    { season: '1987-1988', gp: 5, g: 0, a: 1, pts: 1, pm: -6, team: 'lak' },
+    { season: '1988-1989', gp: 5, g: 0, a: 0, pts: 0, pm: -2, team: 'lak' },
+    { season: '1989-1990', gp: 4, g: 0, a: 0, pts: 0, pm: 1, team: 'nyi' },
+  ],
+  'kendaneyko': [
+    { season: '1987-1988', gp: 20, g: 1, a: 6, pts: 7, pm: 5, team: 'njd' },
+  ],
+  'kenhammond': [
+    { season: '1987-1988', gp: 2, g: 0, a: 0, pts: 0, pm: -5, team: 'lak' },
+  ],
+  'kenhouston': [
+    { season: '1980-1981', gp: 16, g: 7, a: 8, pts: 15, pm: 2, team: 'cgy' },
+    { season: '1981-1982', gp: 3, g: 1, a: 0, pts: 1, pm: -1, team: 'cgy' },
+  ],
+  'kenleiter': [
+    { season: '1986-1987', gp: 11, g: 0, a: 5, pts: 5, pm: -2, team: 'nyi' },
+  ],
+  'kenlinseman': [
+    { season: '1980-1981', gp: 12, g: 4, a: 16, pts: 20, pm: 10, team: 'phi' },
+    { season: '1982-1983', gp: 16, g: 6, a: 8, pts: 14, pm: 10, team: 'edm' },
+    { season: '1984-1985', gp: 5, g: 4, a: 6, pts: 10, pm: 6, team: 'bos' },
+    { season: '1985-1986', gp: 3, g: 0, a: 1, pts: 1, pm: 0, team: 'bos' },
+    { season: '1986-1987', gp: 4, g: 1, a: 1, pts: 2, pm: -2, team: 'bos' },
+    { season: '1987-1988', gp: 23, g: 11, a: 14, pts: 25, pm: 4, team: 'bos' },
+  ],
+  'kenmorrow': [
+    { season: '1980-1981', gp: 18, g: 3, a: 4, pts: 7, pm: 20, team: 'nyi' },
+    { season: '1981-1982', gp: 19, g: 0, a: 4, pts: 4, pm: 11, team: 'nyi' },
+    { season: '1986-1987', gp: 13, g: 1, a: 3, pts: 4, pm: -6, team: 'nyi' },
+    { season: '1987-1988', gp: 6, g: 0, a: 0, pts: 0, pm: -2, team: 'nyi' },
+  ],
+  'kenpriestlay': [
+    { season: '1989-1990', gp: 5, g: 0, a: 0, pts: 0, pm: -4, team: 'buf' },
+  ],
+  'kensabourin': [
+    { season: '1988-1989', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'cgy' },
+  ],
+  'kent-erikandersson': [
+    { season: '1983-1984', gp: 5, g: 0, a: 1, pts: 1, pm: 0, team: 'nyr' },
+  ],
+  'kentcarlson': [
+    { season: '1985-1986', gp: 5, g: 0, a: 0, pts: 0, pm: 0, team: 'stl' },
+    { season: '1987-1988', gp: 3, g: 0, a: 0, pts: 0, pm: -2, team: 'stl' },
+  ],
+  'kentnilsson': [
+    { season: '1980-1981', gp: 14, g: 3, a: 9, pts: 12, pm: 4, team: 'cgy' },
+    { season: '1981-1982', gp: 3, g: 0, a: 3, pts: 3, pm: 0, team: 'cgy' },
+    { season: '1982-1983', gp: 9, g: 1, a: 11, pts: 12, pm: -10, team: 'cgy' },
+    { season: '1984-1985', gp: 3, g: 0, a: 1, pts: 1, pm: -2, team: 'cgy' },
+    { season: '1986-1987', gp: 21, g: 6, a: 13, pts: 19, pm: 11, team: 'edm' },
+  ],
+  'kenwregget': [
+    { season: '1986-1987', gp: 13, w: 6, l: 10, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'tor' },
+    { season: '1987-1988', gp: 2, w: 4, l: 7, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'tor' },
+    { season: '1987-1988', gp: 2, w: 3, l: 10, sv_pct: 2.0, gaa: 0.0, so: 0, team: 'tor' },
+    { season: '1988-1989', gp: 5, w: 4, l: 13, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'phi' },
+    { season: '1988-1989', gp: 5, w: 7, l: 9, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'phi' },
+  ],
+  'kerryhuffman': [
+    { season: '1987-1988', gp: 2, g: 0, a: 0, pts: 0, pm: 0, team: 'phi' },
+  ],
+  'kevanguy': [
+    { season: '1986-1987', gp: 4, g: 0, a: 1, pts: 1, pm: 0, team: 'cgy' },
+    { season: '1988-1989', gp: 1, g: 0, a: 0, pts: 0, pm: -1, team: 'van' },
+  ],
+  'kevinlavallee': [
+    { season: '1981-1982', gp: 3, g: 0, a: 0, pts: 0, pm: -1, team: 'cgy' },
+    { season: '1982-1983', gp: 8, g: 1, a: 3, pts: 4, pm: -1, team: 'cgy' },
+    { season: '1985-1986', gp: 13, g: 2, a: 2, pts: 4, pm: 2, team: 'stl' },
+  ],
+  'kevinlowe': [
+    { season: '1980-1981', gp: 9, g: 0, a: 2, pts: 2, pm: 2, team: 'edm' },
+    { season: '1982-1983', gp: 16, g: 1, a: 8, pts: 9, pm: 8, team: 'edm' },
+    { season: '1984-1985', gp: 16, g: 0, a: 5, pts: 5, pm: 5, team: 'edm' },
+    { season: '1985-1986', gp: 10, g: 1, a: 3, pts: 4, pm: 6, team: 'edm' },
+    { season: '1986-1987', gp: 21, g: 2, a: 4, pts: 6, pm: 8, team: 'edm' },
+    { season: '1987-1988', gp: 19, g: 0, a: 2, pts: 2, pm: 3, team: 'edm' },
+  ],
+  'kevinmaguire': [
+    { season: '1987-1988', gp: 5, g: 0, a: 0, pts: 0, pm: -1, team: 'buf' },
+  ],
+  'kevinmccarthy': [
+    { season: '1982-1983', gp: 4, g: 1, a: 1, pts: 2, pm: 1, team: 'van' },
+  ],
+  'kevinmcclelland': [
+    { season: '1983-1984', gp: 18, g: 4, a: 6, pts: 10, pm: 14, team: 'edm' },
+    { season: '1985-1986', gp: 10, g: 1, a: 0, pts: 1, pm: -1, team: 'edm' },
+    { season: '1986-1987', gp: 21, g: 2, a: 3, pts: 5, pm: -6, team: 'edm' },
+    { season: '1987-1988', gp: 19, g: 2, a: 3, pts: 5, pm: 0, team: 'edm' },
+    { season: '1988-1989', gp: 7, g: 0, a: 2, pts: 2, pm: 3, team: 'edm' },
+  ],
+  'kevinmiller': [
+    { season: '1989-1990', gp: 1, g: 0, a: 0, pts: 0, pm: -1, team: 'nyr' },
+  ],
+  'kirkmclean': [
+    { season: '1988-1989', gp: 5, w: 3, l: 17, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'van' },
+    { season: '1988-1989', gp: 5, w: 3, l: 13, sv_pct: 2.0, gaa: 0.0, so: 0, team: 'van' },
+  ],
+  'kjelldahlin': [
+    { season: '1986-1987', gp: 8, g: 2, a: 4, pts: 6, pm: 5, team: 'mtl' },
+  ],
+  'kjellsamuelsson': [
+    { season: '1986-1987', gp: 26, g: 0, a: 4, pts: 4, pm: 4, team: 'phi' },
+    { season: '1987-1988', gp: 7, g: 2, a: 5, pts: 7, pm: 8, team: 'phi' },
+  ],
+  'kraignienhuis': [
+    { season: '1985-1986', gp: 2, g: 0, a: 0, pts: 0, pm: -4, team: 'bos' },
+  ],
+  'lanelambert': [
+    { season: '1983-1984', gp: 4, g: 0, a: 0, pts: 0, pm: -2, team: 'det' },
+  ],
+  'lannymcdonald': [
+    { season: '1981-1982', gp: 3, g: 0, a: 1, pts: 1, pm: -3, team: 'cgy' },
+    { season: '1983-1984', gp: 11, g: 6, a: 7, pts: 13, pm: 2, team: 'cgy' },
+    { season: '1984-1985', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'cgy' },
+    { season: '1986-1987', gp: 5, g: 0, a: 0, pts: 0, pm: -3, team: 'cgy' },
+    { season: '1987-1988', gp: 9, g: 3, a: 1, pts: 4, pm: 3, team: 'cgy' },
+    { season: '1988-1989', gp: 14, g: 1, a: 3, pts: 4, pm: 2, team: 'cgy' },
+  ],
+  'larrymelnyk': [
+    { season: '1981-1982', gp: 11, g: 0, a: 3, pts: 3, pm: 2, team: 'bos' },
+    { season: '1982-1983', gp: 11, g: 0, a: 0, pts: 0, pm: 3, team: 'bos' },
+    { season: '1983-1984', gp: 6, g: 0, a: 1, pts: 1, pm: 1, team: 'edm' },
+    { season: '1984-1985', gp: 12, g: 1, a: 4, pts: 5, pm: 9, team: 'edm' },
+  ],
+  'larrymurphy': [
+    { season: '1980-1981', gp: 4, g: 3, a: 0, pts: 3, pm: -2, team: 'lak' },
+    { season: '1981-1982', gp: 10, g: 2, a: 8, pts: 10, pm: 3, team: 'lak' },
+  ],
+  'larrypatey': [
+    { season: '1980-1981', gp: 11, g: 2, a: 4, pts: 6, pm: -2, team: 'stl' },
+    { season: '1982-1983', gp: 4, g: 1, a: 0, pts: 1, pm: -1, team: 'stl' },
+    { season: '1984-1985', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'nyr' },
+  ],
+  'larryplayfair': [
+    { season: '1980-1981', gp: 8, g: 0, a: 0, pts: 0, pm: -1, team: 'buf' },
+    { season: '1981-1982', gp: 4, g: 0, a: 0, pts: 0, pm: -3, team: 'buf' },
+    { season: '1983-1984', gp: 3, g: 0, a: 0, pts: 0, pm: -1, team: 'buf' },
+    { season: '1987-1988', gp: 3, g: 0, a: 0, pts: 0, pm: 1, team: 'lak' },
+  ],
+  'larryrobinson': [
+    { season: '1980-1981', gp: 3, g: 0, a: 1, pts: 1, pm: -9, team: 'mtl' },
+    { season: '1981-1982', gp: 5, g: 0, a: 1, pts: 1, pm: 3, team: 'mtl' },
+    { season: '1985-1986', gp: 20, g: 0, a: 13, pts: 13, pm: 4, team: 'mtl' },
+    { season: '1986-1987', gp: 17, g: 3, a: 17, pts: 20, pm: 4, team: 'mtl' },
+    { season: '1988-1989', gp: 21, g: 2, a: 8, pts: 10, pm: 9, team: 'mtl' },
+  ],
+  'larrytrader': [
+    { season: '1984-1985', gp: 3, g: 0, a: 0, pts: 0, pm: -6, team: 'det' },
+  ],
+  'larsmolin': [
+    { season: '1981-1982', gp: 17, g: 2, a: 9, pts: 11, pm: -2, team: 'van' },
+    { season: '1983-1984', gp: 2, g: 0, a: 0, pts: 0, pm: 0, team: 'van' },
+  ],
+  'laurieboschman': [
+    { season: '1981-1982', gp: 3, g: 0, a: 1, pts: 1, pm: -1, team: 'edm' },
+  ],
+  'leefogolin': [
+    { season: '1981-1982', gp: 5, g: 1, a: 1, pts: 2, pm: 1, team: 'edm' },
+    { season: '1983-1984', gp: 19, g: 1, a: 4, pts: 5, pm: 10, team: 'edm' },
+    { season: '1984-1985', gp: 18, g: 3, a: 1, pts: 4, pm: 6, team: 'edm' },
+    { season: '1985-1986', gp: 8, g: 0, a: 2, pts: 2, pm: 3, team: 'edm' },
+  ],
+  'leenorwood': [
+    { season: '1985-1986', gp: 19, g: 2, a: 7, pts: 9, pm: 12, team: 'stl' },
+    { season: '1988-1989', gp: 6, g: 1, a: 2, pts: 3, pm: 2, team: 'det' },
+  ],
+  'lenhachborn': [
+    { season: '1983-1984', gp: 3, g: 0, a: 0, pts: 0, pm: -2, team: 'phi' },
+  ],
+  'lindsaycarson': [
+    { season: '1982-1983', gp: 1, g: 0, a: 0, pts: 0, pm: -1, team: 'phi' },
+    { season: '1984-1985', gp: 17, g: 0, a: 3, pts: 3, pm: 0, team: 'phi' },
+    { season: '1985-1986', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'phi' },
+    { season: '1986-1987', gp: 24, g: 3, a: 5, pts: 8, pm: 1, team: 'phi' },
+  ],
+  'lindyruff': [
+    { season: '1980-1981', gp: 6, g: 3, a: 1, pts: 4, pm: 2, team: 'buf' },
+    { season: '1982-1983', gp: 10, g: 4, a: 2, pts: 6, pm: -1, team: 'buf' },
+    { season: '1983-1984', gp: 3, g: 1, a: 0, pts: 1, pm: -2, team: 'buf' },
+  ],
+  'loucrawford': [
+    { season: '1989-1990', gp: 1, g: 0, a: 0, pts: 0, pm: -1, team: 'bos' },
+  ],
+  'louissleigher': [
+    { season: '1984-1985', gp: 5, g: 0, a: 0, pts: 0, pm: -1, team: 'bos' },
+  ],
+  'lucrobitaille': [
+    { season: '1986-1987', gp: 5, g: 1, a: 4, pts: 5, pm: -7, team: 'lak' },
+    { season: '1987-1988', gp: 5, g: 2, a: 5, pts: 7, pm: -8, team: 'lak' },
+    { season: '1988-1989', gp: 11, g: 2, a: 6, pts: 8, pm: 0, team: 'lak' },
+    { season: '1989-1990', gp: 10, g: 5, a: 5, pts: 10, pm: -5, team: 'lak' },
+  ],
+  'lyndonbyers': [
+    { season: '1986-1987', gp: 1, g: 0, a: 0, pts: 0, pm: -1, team: 'bos' },
+    { season: '1987-1988', gp: 11, g: 1, a: 2, pts: 3, pm: 1, team: 'bos' },
+    { season: '1988-1989', gp: 2, g: 0, a: 0, pts: 0, pm: -1, team: 'bos' },
+  ],
+  'maldavis': [
+    { season: '1982-1983', gp: 6, g: 1, a: 0, pts: 1, pm: -1, team: 'buf' },
+    { season: '1983-1984', gp: 1, g: 0, a: 0, pts: 0, pm: -1, team: 'buf' },
+  ],
+  'marcbergevin': [
+    { season: '1986-1987', gp: 3, g: 1, a: 0, pts: 1, pm: -1, team: 'chi' },
+    { season: '1989-1990', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'nyi' },
+  ],
+  'marcchorney': [
+    { season: '1980-1981', gp: 2, g: 0, a: 1, pts: 1, pm: 1, team: 'pit' },
+  ],
+  'marccrawford': [
+    { season: '1981-1982', gp: 14, g: 1, a: 0, pts: 1, pm: 1, team: 'van' },
+    { season: '1982-1983', gp: 3, g: 0, a: 1, pts: 1, pm: 0, team: 'van' },
+  ],
+  'marceldionne': [
+    { season: '1981-1982', gp: 10, g: 7, a: 4, pts: 11, pm: 2, team: 'lak' },
+    { season: '1984-1985', gp: 3, g: 1, a: 2, pts: 3, pm: -1, team: 'lak' },
+  ],
+  'marcobaron': [
+    { season: '1980-1981', gp: 1, w: 18, l: 13, sv_pct: 6.0, gaa: 1.0, so: 3, team: 'bos' },
+    { season: '1980-1981', gp: 1, w: 6, l: 12, sv_pct: 0.0, gaa: 1.0, so: 0, team: 'bos' },
+  ],
+  'mariofaubert': [
+    { season: '1980-1981', gp: 5, g: 1, a: 1, pts: 2, pm: -2, team: 'pit' },
+  ],
+  'mariogosselin': [
+    { season: '1989-1990', gp: 3, w: 1, l: 1, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'lak' },
+    { season: '1989-1990', gp: 3, w: 4, l: 11, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'lak' },
+  ],
+  'mariolemieux': [
+    { season: '1988-1989', gp: 11, g: 12, a: 7, pts: 19, pm: -1, team: 'pit' },
+  ],
+  'mariolessard': [
+    { season: '1980-1981', gp: 4, w: 14, l: 12, sv_pct: 2.0, gaa: 0.0, so: 1, team: 'lak' },
+    { season: '1981-1982', gp: 10, w: 6, l: 12, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'lak' },
+  ],
+  'mariotremblay': [
+    { season: '1981-1982', gp: 5, g: 4, a: 1, pts: 5, pm: 3, team: 'mtl' },
+    { season: '1982-1983', gp: 3, g: 0, a: 1, pts: 1, pm: -2, team: 'mtl' },
+    { season: '1983-1984', gp: 15, g: 6, a: 3, pts: 9, pm: 3, team: 'mtl' },
+    { season: '1984-1985', gp: 12, g: 2, a: 6, pts: 8, pm: 3, team: 'mtl' },
+  ],
+  'markhamway': [
+    { season: '1985-1986', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'nyi' },
+  ],
+  'markhardy': [
+    { season: '1981-1982', gp: 10, g: 1, a: 2, pts: 3, pm: -6, team: 'lak' },
+    { season: '1986-1987', gp: 5, g: 1, a: 2, pts: 3, pm: 3, team: 'lak' },
+    { season: '1988-1989', gp: 4, g: 0, a: 1, pts: 1, pm: -3, team: 'nyr' },
+    { season: '1989-1990', gp: 3, g: 0, a: 1, pts: 1, pm: -1, team: 'nyr' },
+  ],
+  'markhowe': [
+    { season: '1982-1983', gp: 3, g: 0, a: 2, pts: 2, pm: -3, team: 'phi' },
+    { season: '1984-1985', gp: 19, g: 3, a: 8, pts: 11, pm: 7, team: 'phi' },
+    { season: '1986-1987', gp: 26, g: 2, a: 10, pts: 12, pm: 15, team: 'phi' },
+    { season: '1987-1988', gp: 7, g: 3, a: 6, pts: 9, pm: 7, team: 'phi' },
+  ],
+  'markhunter': [
+    { season: '1983-1984', gp: 14, g: 2, a: 1, pts: 3, pm: -5, team: 'mtl' },
+    { season: '1985-1986', gp: 19, g: 7, a: 7, pts: 14, pm: -7, team: 'stl' },
+    { season: '1986-1987', gp: 5, g: 0, a: 3, pts: 3, pm: -1, team: 'stl' },
+    { season: '1987-1988', gp: 5, g: 2, a: 3, pts: 5, pm: -4, team: 'stl' },
+    { season: '1988-1989', gp: 10, g: 2, a: 2, pts: 4, pm: -1, team: 'cgy' },
+  ],
+  'markjanssens': [
+    { season: '1989-1990', gp: 9, g: 2, a: 1, pts: 3, pm: 0, team: 'nyr' },
+  ],
+  'markjohnson': [
+    { season: '1980-1981', gp: 5, g: 2, a: 1, pts: 3, pm: -2, team: 'pit' },
+    { season: '1984-1985', gp: 3, g: 0, a: 1, pts: 1, pm: 1, team: 'stl' },
+    { season: '1987-1988', gp: 18, g: 10, a: 8, pts: 18, pm: 4, team: 'njd' },
+    { season: '1989-1990', gp: 2, g: 0, a: 0, pts: 0, pm: -1, team: 'njd' },
+  ],
+  'markkirton': [
+    { season: '1982-1983', gp: 4, g: 1, a: 2, pts: 3, pm: 2, team: 'van' },
+  ],
+  'markkumpel': [
+    { season: '1986-1987', gp: 8, g: 0, a: 0, pts: 0, pm: 0, team: 'det' },
+  ],
+  'marklaforest': [
+    { season: '1987-1988', gp: 2, w: 6, l: 13, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'phi' },
+  ],
+  'marklamb': [
+    { season: '1986-1987', gp: 11, g: 0, a: 0, pts: 0, pm: -1, team: 'det' },
+  ],
+  'marklavarre': [
+    { season: '1987-1988', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'chi' },
+  ],
+  'markmessier': [
+    { season: '1984-1985', gp: 18, g: 12, a: 13, pts: 25, pm: 14, team: 'edm' },
+    { season: '1985-1986', gp: 10, g: 4, a: 6, pts: 10, pm: 0, team: 'edm' },
+    { season: '1986-1987', gp: 21, g: 12, a: 16, pts: 28, pm: 13, team: 'edm' },
+    { season: '1987-1988', gp: 19, g: 11, a: 23, pts: 34, pm: 8, team: 'edm' },
+    { season: '1988-1989', gp: 7, g: 1, a: 11, pts: 12, pm: -1, team: 'edm' },
+    { season: '1989-1990', gp: 22, g: 9, a: 22, pts: 31, pm: 5, team: 'edm' },
+  ],
+  'marknapier': [
+    { season: '1980-1981', gp: 3, g: 0, a: 0, pts: 0, pm: -3, team: 'mtl' },
+    { season: '1981-1982', gp: 5, g: 3, a: 2, pts: 5, pm: 1, team: 'mtl' },
+    { season: '1985-1986', gp: 10, g: 1, a: 4, pts: 5, pm: 5, team: 'edm' },
+    { season: '1987-1988', gp: 6, g: 0, a: 3, pts: 3, pm: -3, team: 'buf' },
+  ],
+  'markosborne': [
+    { season: '1983-1984', gp: 5, g: 0, a: 1, pts: 1, pm: -1, team: 'nyr' },
+    { season: '1984-1985', gp: 3, g: 0, a: 0, pts: 0, pm: -3, team: 'nyr' },
+    { season: '1985-1986', gp: 15, g: 2, a: 3, pts: 5, pm: -1, team: 'nyr' },
+    { season: '1986-1987', gp: 9, g: 1, a: 3, pts: 4, pm: 1, team: 'tor' },
+    { season: '1987-1988', gp: 6, g: 1, a: 3, pts: 4, pm: 3, team: 'tor' },
+    { season: '1989-1990', gp: 5, g: 2, a: 3, pts: 5, pm: 1, team: 'tor' },
+  ],
+  'markpavelich': [
+    { season: '1982-1983', gp: 9, g: 4, a: 5, pts: 9, pm: 3, team: 'nyr' },
+  ],
+  'markreeds': [
+    { season: '1981-1982', gp: 10, g: 0, a: 1, pts: 1, pm: -1, team: 'stl' },
+    { season: '1982-1983', gp: 4, g: 1, a: 0, pts: 1, pm: -4, team: 'stl' },
+    { season: '1983-1984', gp: 11, g: 3, a: 3, pts: 6, pm: 3, team: 'stl' },
+    { season: '1984-1985', gp: 3, g: 0, a: 0, pts: 0, pm: 0, team: 'stl' },
+    { season: '1986-1987', gp: 6, g: 0, a: 1, pts: 1, pm: 0, team: 'stl' },
+  ],
+  'marktaylor': [
+    { season: '1982-1983', gp: 3, g: 0, a: 0, pts: 0, pm: -3, team: 'phi' },
+  ],
+  'martingélinas': [
+    { season: '1989-1990', gp: 20, g: 2, a: 3, pts: 5, pm: 0, team: 'edm' },
+  ],
+  'martymcsorley': [
+    { season: '1985-1986', gp: 8, g: 0, a: 2, pts: 2, pm: 3, team: 'edm' },
+    { season: '1989-1990', gp: 10, g: 1, a: 3, pts: 4, pm: -8, team: 'lak' },
+  ],
+  'mathieuschneider': [
+    { season: '1989-1990', gp: 9, g: 1, a: 3, pts: 4, pm: -3, team: 'mtl' },
+  ],
+  'matshallin': [
+    { season: '1982-1983', gp: 7, g: 1, a: 0, pts: 1, pm: 0, team: 'nyi' },
+    { season: '1984-1985', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'nyi' },
+  ],
+  'matsnäslund': [
+    { season: '1982-1983', gp: 3, g: 1, a: 0, pts: 1, pm: -2, team: 'mtl' },
+    { season: '1983-1984', gp: 15, g: 6, a: 8, pts: 14, pm: 7, team: 'mtl' },
+    { season: '1984-1985', gp: 12, g: 7, a: 4, pts: 11, pm: 5, team: 'mtl' },
+    { season: '1987-1988', gp: 6, g: 0, a: 7, pts: 7, pm: 0, team: 'mtl' },
+    { season: '1989-1990', gp: 3, g: 1, a: 1, pts: 2, pm: 0, team: 'mtl' },
+  ],
+  'matsthelin': [
+    { season: '1984-1985', gp: 5, g: 0, a: 0, pts: 0, pm: -3, team: 'bos' },
+  ],
+  'mattihagman': [
+    { season: '1980-1981', gp: 9, g: 4, a: 1, pts: 5, pm: 0, team: 'edm' },
+  ],
+  'melbridgman': [
+    { season: '1980-1981', gp: 12, g: 2, a: 4, pts: 6, pm: -1, team: 'phi' },
+    { season: '1981-1982', gp: 3, g: 2, a: 0, pts: 2, pm: 2, team: 'cgy' },
+    { season: '1982-1983', gp: 9, g: 3, a: 4, pts: 7, pm: -4, team: 'cgy' },
+    { season: '1986-1987', gp: 16, g: 5, a: 2, pts: 7, pm: 7, team: 'det' },
+    { season: '1987-1988', gp: 16, g: 4, a: 1, pts: 5, pm: 2, team: 'det' },
+    { season: '1988-1989', gp: 7, g: 1, a: 2, pts: 3, pm: -1, team: 'van' },
+  ],
+  'michaelthelvén': [
+    { season: '1985-1986', gp: 3, g: 0, a: 0, pts: 0, pm: -2, team: 'bos' },
+    { season: '1987-1988', gp: 21, g: 3, a: 3, pts: 6, pm: 4, team: 'bos' },
+    { season: '1988-1989', gp: 10, g: 1, a: 7, pts: 8, pm: 4, team: 'bos' },
+  ],
+  'micheldion': [
+    { season: '1981-1982', gp: 5, w: 8, l: 19, sv_pct: 1.0, gaa: 0.0, so: 1, team: 'pit' },
+  ],
+  'michelgoulet': [
+    { season: '1989-1990', gp: 14, g: 2, a: 4, pts: 6, pm: 2, team: 'chi' },
+  ],
+  'michelpetit': [
+    { season: '1983-1984', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'van' },
+  ],
+  'mickvukota': [
+    { season: '1989-1990', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'nyi' },
+  ],
+  'mikaelandersson': [
+    { season: '1987-1988', gp: 1, g: 1, a: 0, pts: 1, pm: 0, team: 'buf' },
+  ],
+  'mikeallison': [
+    { season: '1980-1981', gp: 14, g: 3, a: 1, pts: 4, pm: -2, team: 'nyr' },
+    { season: '1981-1982', gp: 10, g: 1, a: 3, pts: 4, pm: -6, team: 'nyr' },
+    { season: '1982-1983', gp: 8, g: 0, a: 5, pts: 5, pm: -1, team: 'nyr' },
+    { season: '1985-1986', gp: 16, g: 0, a: 2, pts: 2, pm: -9, team: 'nyr' },
+    { season: '1987-1988', gp: 5, g: 0, a: 0, pts: 0, pm: -3, team: 'lak' },
+    { season: '1988-1989', gp: 7, g: 1, a: 0, pts: 1, pm: -2, team: 'lak' },
+  ],
+  'mikebossy': [
+    { season: '1980-1981', gp: 18, g: 17, a: 18, pts: 35, pm: 14, team: 'nyi' },
+    { season: '1981-1982', gp: 19, g: 17, a: 10, pts: 27, pm: 7, team: 'nyi' },
+    { season: '1982-1983', gp: 19, g: 17, a: 9, pts: 26, pm: 7, team: 'nyi' },
+    { season: '1983-1984', gp: 21, g: 8, a: 10, pts: 18, pm: 5, team: 'nyi' },
+    { season: '1984-1985', gp: 10, g: 5, a: 6, pts: 11, pm: 1, team: 'nyi' },
+    { season: '1985-1986', gp: 3, g: 1, a: 2, pts: 3, pm: -2, team: 'nyi' },
+    { season: '1986-1987', gp: 6, g: 2, a: 3, pts: 5, pm: -2, team: 'nyi' },
+  ],
+  'mikebullard': [
+    { season: '1980-1981', gp: 4, g: 3, a: 3, pts: 6, pm: 5, team: 'pit' },
+    { season: '1986-1987', gp: 6, g: 4, a: 3, pts: 7, pm: 1, team: 'cgy' },
+    { season: '1988-1989', gp: 19, g: 3, a: 9, pts: 12, pm: 0, team: 'phi' },
+  ],
+  'mikebusniuk': [
+    { season: '1980-1981', gp: 6, g: 0, a: 1, pts: 1, pm: 5, team: 'phi' },
+  ],
+  'mikecrombeen': [
+    { season: '1982-1983', gp: 4, g: 0, a: 1, pts: 1, pm: 0, team: 'stl' },
+  ],
+  'mikedwyer': [
+    { season: '1980-1981', gp: 1, g: 1, a: 0, pts: 1, pm: 1, team: 'cgy' },
+  ],
+  'mikefoligno': [
+    { season: '1982-1983', gp: 10, g: 2, a: 3, pts: 5, pm: 1, team: 'buf' },
+    { season: '1983-1984', gp: 3, g: 2, a: 1, pts: 3, pm: 0, team: 'buf' },
+    { season: '1984-1985', gp: 5, g: 1, a: 3, pts: 4, pm: 5, team: 'buf' },
+    { season: '1987-1988', gp: 6, g: 3, a: 2, pts: 5, pm: -1, team: 'buf' },
+    { season: '1989-1990', gp: 6, g: 0, a: 1, pts: 1, pm: 0, team: 'buf' },
+  ],
+  'mikegartner': [
+    { season: '1989-1990', gp: 10, g: 5, a: 3, pts: 8, pm: 0, team: 'nyr' },
+  ],
+  'mikegillis': [
+    { season: '1980-1981', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'bos' },
+    { season: '1981-1982', gp: 11, g: 1, a: 2, pts: 3, pm: 2, team: 'bos' },
+    { season: '1982-1983', gp: 12, g: 1, a: 3, pts: 4, pm: -2, team: 'bos' },
+  ],
+  'mikehartman': [
+    { season: '1987-1988', gp: 6, g: 0, a: 0, pts: 0, pm: -1, team: 'buf' },
+    { season: '1988-1989', gp: 5, g: 0, a: 0, pts: 0, pm: -1, team: 'buf' },
+    { season: '1989-1990', gp: 6, g: 0, a: 0, pts: 0, pm: 2, team: 'buf' },
+  ],
+  'mikehudson': [
+    { season: '1988-1989', gp: 10, g: 1, a: 2, pts: 3, pm: -5, team: 'chi' },
+    { season: '1989-1990', gp: 4, g: 0, a: 0, pts: 0, pm: -2, team: 'chi' },
+  ],
+  'mikekeane': [
+    { season: '1988-1989', gp: 21, g: 4, a: 3, pts: 7, pm: 4, team: 'mtl' },
+    { season: '1989-1990', gp: 11, g: 0, a: 1, pts: 1, pm: -3, team: 'mtl' },
+  ],
+  'mikekrushelnyski': [
+    { season: '1982-1983', gp: 17, g: 8, a: 6, pts: 14, pm: 6, team: 'bos' },
+    { season: '1983-1984', gp: 2, g: 0, a: 0, pts: 0, pm: -1, team: 'bos' },
+    { season: '1984-1985', gp: 18, g: 5, a: 8, pts: 13, pm: 9, team: 'edm' },
+    { season: '1985-1986', gp: 10, g: 4, a: 5, pts: 9, pm: 3, team: 'edm' },
+    { season: '1986-1987', gp: 21, g: 3, a: 4, pts: 7, pm: 4, team: 'edm' },
+    { season: '1987-1988', gp: 19, g: 4, a: 6, pts: 10, pm: 5, team: 'edm' },
+    { season: '1988-1989', gp: 11, g: 1, a: 4, pts: 5, pm: -7, team: 'lak' },
+  ],
+  'mikelalor': [
+    { season: '1986-1987', gp: 13, g: 2, a: 1, pts: 3, pm: 1, team: 'mtl' },
+  ],
+  'mikeliut': [
+    { season: '1980-1981', gp: 11, w: 0, l: 1, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'stl' },
+    { season: '1981-1982', gp: 10, w: 3, l: 1, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'stl' },
+    { season: '1981-1982', gp: 10, w: 6, l: 12, sv_pct: 0.0, gaa: 1.0, so: 0, team: 'stl' },
+    { season: '1982-1983', gp: 4, w: 8, l: 7, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'stl' },
+  ],
+  'mikemcewen': [
+    { season: '1982-1983', gp: 12, g: 0, a: 2, pts: 2, pm: -2, team: 'nyi' },
+  ],
+  'mikemcphee': [
+    { season: '1983-1984', gp: 15, g: 1, a: 0, pts: 1, pm: 0, team: 'mtl' },
+    { season: '1984-1985', gp: 12, g: 4, a: 1, pts: 5, pm: -4, team: 'mtl' },
+    { season: '1985-1986', gp: 20, g: 3, a: 4, pts: 7, pm: 6, team: 'mtl' },
+    { season: '1987-1988', gp: 11, g: 4, a: 3, pts: 7, pm: 4, team: 'mtl' },
+  ],
+  'mikemilbury': [
+    { season: '1981-1982', gp: 11, g: 0, a: 4, pts: 4, pm: 1, team: 'bos' },
+    { season: '1983-1984', gp: 3, g: 0, a: 0, pts: 0, pm: -4, team: 'bos' },
+    { season: '1984-1985', gp: 5, g: 0, a: 0, pts: 0, pm: 4, team: 'bos' },
+    { season: '1985-1986', gp: 1, g: 0, a: 0, pts: 0, pm: -2, team: 'bos' },
+    { season: '1986-1987', gp: 4, g: 0, a: 0, pts: 0, pm: -2, team: 'bos' },
+  ],
+  'mikemoffat': [
+    { season: '1981-1982', gp: 11, w: 2, l: 4, sv_pct: 0.0, gaa: 1.0, so: 0, team: 'bos' },
+  ],
+  'mikemoller': [
+    { season: '1980-1981', gp: 3, g: 0, a: 1, pts: 1, pm: -2, team: 'buf' },
+  ],
+  'mikemurphy': [
+    { season: '1980-1981', gp: 1, g: 0, a: 1, pts: 1, pm: 0, team: 'lak' },
+    { season: '1981-1982', gp: 10, g: 2, a: 1, pts: 3, pm: 4, team: 'lak' },
+  ],
+  'mikeoconnell': [
+    { season: '1980-1981', gp: 3, g: 1, a: 3, pts: 4, pm: -5, team: 'bos' },
+    { season: '1981-1982', gp: 11, g: 2, a: 2, pts: 4, pm: 6, team: 'bos' },
+    { season: '1982-1983', gp: 17, g: 3, a: 5, pts: 8, pm: -3, team: 'bos' },
+    { season: '1986-1987', gp: 16, g: 1, a: 4, pts: 5, pm: 2, team: 'det' },
+    { season: '1987-1988', gp: 10, g: 0, a: 4, pts: 4, pm: 2, team: 'det' },
+    { season: '1988-1989', gp: 6, g: 0, a: 0, pts: 0, pm: 0, team: 'det' },
+  ],
+  'mikepalmateer': [
+    { season: '1982-1983', gp: 4, w: 8, l: 12, sv_pct: 3.0, gaa: 0.0, so: 3, team: 'tor' },
+  ],
+  'mikeramsey': [
+    { season: '1980-1981', gp: 8, g: 0, a: 3, pts: 3, pm: 1, team: 'buf' },
+    { season: '1981-1982', gp: 4, g: 1, a: 1, pts: 2, pm: 2, team: 'buf' },
+    { season: '1983-1984', gp: 3, g: 0, a: 1, pts: 1, pm: -2, team: 'buf' },
+    { season: '1987-1988', gp: 6, g: 0, a: 3, pts: 3, pm: -4, team: 'buf' },
+  ],
+  'mikerichter': [
+    { season: '1988-1989', gp: 1, w: 6, l: 9, sv_pct: 0.0, gaa: 0.0, so: 2, team: 'nyr' },
+    { season: '1989-1990', gp: 6, w: 9, l: 9, sv_pct: 0.0, gaa: 1.0, so: 1, team: 'nyr' },
+  ],
+  'mikeridley': [
+    { season: '1985-1986', gp: 16, g: 6, a: 8, pts: 14, pm: -5, team: 'nyr' },
+  ],
+  'mikerogers': [
+    { season: '1981-1982', gp: 9, g: 1, a: 6, pts: 7, pm: -2, team: 'nyr' },
+    { season: '1983-1984', gp: 1, g: 0, a: 0, pts: 0, pm: -1, team: 'nyr' },
+    { season: '1984-1985', gp: 3, g: 0, a: 4, pts: 4, pm: -4, team: 'nyr' },
+  ],
+  'mikerucinski': [
+    { season: '1987-1988', gp: 2, g: 0, a: 0, pts: 0, pm: -1, team: 'chi' },
+  ],
+  'mikestapleton': [
+    { season: '1986-1987', gp: 4, g: 0, a: 0, pts: 0, pm: 0, team: 'chi' },
+  ],
+  'mikestothers': [
+    { season: '1985-1986', gp: 3, g: 0, a: 0, pts: 0, pm: 0, team: 'phi' },
+  ],
+  'mikevernon': [
+    { season: '1985-1986', gp: 21, w: 10, l: 11, sv_pct: 4.0, gaa: 0.0, so: 1, team: 'cgy' },
+    { season: '1986-1987', gp: 5, w: 8, l: 9, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'cgy' },
+    { season: '1986-1987', gp: 5, w: 3, l: 12, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'cgy' },
+    { season: '1987-1988', gp: 9, w: 6, l: 25, sv_pct: 1.0, gaa: 1.0, so: 3, team: 'cgy' },
+    { season: '1987-1988', gp: 9, w: 5, l: 5, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'cgy' },
+    { season: '1988-1989', gp: 22, w: 4, l: 8, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'cgy' },
+    { season: '1989-1990', gp: 6, w: 4, l: 14, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'cgy' },
+    { season: '1989-1990', gp: 6, w: 6, l: 9, sv_pct: 0.0, gaa: 1.0, so: 0, team: 'cgy' },
+  ],
+  'mikezuke': [
+    { season: '1980-1981', gp: 11, g: 4, a: 5, pts: 9, pm: -3, team: 'stl' },
+    { season: '1981-1982', gp: 8, g: 1, a: 1, pts: 2, pm: 2, team: 'stl' },
+    { season: '1982-1983', gp: 4, g: 1, a: 0, pts: 1, pm: -3, team: 'stl' },
+  ],
+  'mikkoleinonen': [
+    { season: '1981-1982', gp: 7, g: 1, a: 6, pts: 7, pm: -1, team: 'nyr' },
+    { season: '1982-1983', gp: 7, g: 1, a: 3, pts: 4, pm: -3, team: 'nyr' },
+    { season: '1983-1984', gp: 5, g: 0, a: 2, pts: 2, pm: -3, team: 'nyr' },
+  ],
+  'mikkomäkelä': [
+    { season: '1986-1987', gp: 11, g: 2, a: 4, pts: 6, pm: -4, team: 'nyi' },
+    { season: '1987-1988', gp: 6, g: 1, a: 4, pts: 5, pm: -6, team: 'nyi' },
+    { season: '1989-1990', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'lak' },
+  ],
+  'miroslavdvořák': [
+    { season: '1984-1985', gp: 13, g: 0, a: 1, pts: 1, pm: -2, team: 'phi' },
+  ],
+  'miroslavfryčer': [
+    { season: '1982-1983', gp: 4, g: 2, a: 5, pts: 7, pm: 2, team: 'tor' },
+    { season: '1985-1986', gp: 10, g: 1, a: 3, pts: 4, pm: -3, team: 'tor' },
+  ],
+  'miroslavihnačák': [
+    { season: '1986-1987', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'tor' },
+  ],
+  'moelemay': [
+    { season: '1983-1984', gp: 4, g: 0, a: 0, pts: 0, pm: -1, team: 'van' },
+    { season: '1986-1987', gp: 9, g: 2, a: 1, pts: 3, pm: 1, team: 'edm' },
+    { season: '1987-1988', gp: 15, g: 4, a: 2, pts: 6, pm: 2, team: 'bos' },
+  ],
+  'morrislukowich': [
+    { season: '1984-1985', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'bos' },
+  ],
+  'murraycraven': [
+    { season: '1984-1985', gp: 19, g: 4, a: 6, pts: 10, pm: 7, team: 'phi' },
+    { season: '1985-1986', gp: 5, g: 0, a: 3, pts: 3, pm: 0, team: 'phi' },
+    { season: '1986-1987', gp: 12, g: 3, a: 1, pts: 4, pm: -4, team: 'phi' },
+    { season: '1987-1988', gp: 7, g: 2, a: 5, pts: 7, pm: 1, team: 'phi' },
+  ],
+  'neilbelland': [
+    { season: '1981-1982', gp: 17, g: 1, a: 7, pts: 8, pm: 2, team: 'van' },
+    { season: '1983-1984', gp: 4, g: 1, a: 2, pts: 3, pm: 1, team: 'van' },
+  ],
+  'neilsheehy': [
+    { season: '1985-1986', gp: 22, g: 0, a: 2, pts: 2, pm: -2, team: 'cgy' },
+    { season: '1986-1987', gp: 6, g: 0, a: 0, pts: 0, pm: 1, team: 'cgy' },
+  ],
+  'nevinmarkwart': [
+    { season: '1984-1985', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'bos' },
+    { season: '1986-1987', gp: 4, g: 0, a: 0, pts: 0, pm: -3, team: 'bos' },
+    { season: '1987-1988', gp: 2, g: 0, a: 0, pts: 0, pm: 1, team: 'bos' },
+  ],
+  'normandlacombe': [
+    { season: '1987-1988', gp: 19, g: 3, a: 0, pts: 3, pm: 0, team: 'edm' },
+  ],
+  'normaubin': [
+    { season: '1982-1983', gp: 1, g: 0, a: 0, pts: 0, pm: 1, team: 'tor' },
+  ],
+  'patboutette': [
+    { season: '1981-1982', gp: 5, g: 3, a: 1, pts: 4, pm: -3, team: 'pit' },
+  ],
+  'patconacher': [
+    { season: '1982-1983', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'nyr' },
+    { season: '1983-1984', gp: 3, g: 1, a: 0, pts: 1, pm: 1, team: 'edm' },
+    { season: '1987-1988', gp: 17, g: 2, a: 2, pts: 4, pm: 1, team: 'njd' },
+    { season: '1989-1990', gp: 5, g: 1, a: 0, pts: 1, pm: 0, team: 'njd' },
+  ],
+  'patgraham': [
+    { season: '1981-1982', gp: 4, g: 0, a: 0, pts: 0, pm: -1, team: 'pit' },
+  ],
+  'pathickey': [
+    { season: '1983-1984', gp: 11, g: 1, a: 1, pts: 2, pm: -2, team: 'stl' },
+  ],
+  'pathughes': [
+    { season: '1980-1981', gp: 5, g: 0, a: 0, pts: 0, pm: -1, team: 'edm' },
+    { season: '1981-1982', gp: 5, g: 2, a: 1, pts: 3, pm: 0, team: 'edm' },
+    { season: '1982-1983', gp: 16, g: 2, a: 5, pts: 7, pm: 10, team: 'edm' },
+    { season: '1984-1985', gp: 10, g: 1, a: 0, pts: 1, pm: 1, team: 'edm' },
+  ],
+  'patlafontaine': [
+    { season: '1984-1985', gp: 9, g: 1, a: 2, pts: 3, pm: -3, team: 'nyi' },
+    { season: '1985-1986', gp: 3, g: 1, a: 0, pts: 1, pm: -2, team: 'nyi' },
+    { season: '1987-1988', gp: 6, g: 4, a: 5, pts: 9, pm: 2, team: 'nyi' },
+  ],
+  'patprice': [
+    { season: '1986-1987', gp: 6, g: 0, a: 1, pts: 1, pm: -2, team: 'nyr' },
+  ],
+  'patrickflatley': [
+    { season: '1983-1984', gp: 21, g: 9, a: 6, pts: 15, pm: 7, team: 'nyi' },
+    { season: '1985-1986', gp: 3, g: 0, a: 0, pts: 0, pm: -2, team: 'nyi' },
+    { season: '1986-1987', gp: 11, g: 3, a: 2, pts: 5, pm: -2, team: 'nyi' },
+    { season: '1989-1990', gp: 5, g: 3, a: 0, pts: 3, pm: 1, team: 'nyi' },
+  ],
+  'patrickroy': [
+    { season: '1985-1986', gp: 20, w: 4, l: 20, sv_pct: 1.0, gaa: 0.0, so: 2, team: 'mtl' },
+    { season: '1986-1987', gp: 6, w: 5, l: 9, sv_pct: 1.0, gaa: 1.0, so: 0, team: 'mtl' },
+    { season: '1986-1987', gp: 6, w: 6, l: 9, sv_pct: 0.0, gaa: 1.0, so: 1, team: 'mtl' },
+    { season: '1988-1989', gp: 19, w: 3, l: 10, sv_pct: 0.0, gaa: 1.0, so: 0, team: 'mtl' },
+    { season: '1989-1990', gp: 11, w: 3, l: 13, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'mtl' },
+  ],
+  'patriggin': [
+    { season: '1981-1982', gp: 3, w: 3, l: 14, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'cgy' },
+    { season: '1985-1986', gp: 1, w: 6, l: 5, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'bos' },
+    { season: '1985-1986', gp: 1, w: 3, l: 15, sv_pct: 1.0, gaa: 0.0, so: 1, team: 'bos' },
+  ],
+  'patriksundström': [
+    { season: '1982-1983', gp: 4, g: 0, a: 0, pts: 0, pm: -4, team: 'van' },
+    { season: '1983-1984', gp: 4, g: 0, a: 1, pts: 1, pm: -6, team: 'van' },
+    { season: '1985-1986', gp: 3, g: 1, a: 0, pts: 1, pm: -3, team: 'van' },
+    { season: '1987-1988', gp: 18, g: 7, a: 13, pts: 20, pm: 7, team: 'njd' },
+    { season: '1989-1990', gp: 6, g: 1, a: 3, pts: 4, pm: 1, team: 'njd' },
+  ],
+  'patverbeek': [
+    { season: '1987-1988', gp: 20, g: 4, a: 8, pts: 12, pm: -11, team: 'njd' },
+  ],
+  'paulbaxter': [
+    { season: '1981-1982', gp: 5, g: 0, a: 0, pts: 0, pm: -7, team: 'pit' },
+    { season: '1983-1984', gp: 11, g: 0, a: 2, pts: 2, pm: -2, team: 'cgy' },
+    { season: '1984-1985', gp: 4, g: 0, a: 1, pts: 1, pm: 0, team: 'cgy' },
+    { season: '1985-1986', gp: 13, g: 0, a: 1, pts: 1, pm: -4, team: 'cgy' },
+    { season: '1986-1987', gp: 2, g: 0, a: 0, pts: 0, pm: -1, team: 'cgy' },
+  ],
+  'paulboutilier': [
+    { season: '1983-1984', gp: 21, g: 1, a: 7, pts: 8, pm: 7, team: 'nyi' },
+    { season: '1985-1986', gp: 3, g: 0, a: 0, pts: 0, pm: -2, team: 'nyi' },
+  ],
+  'paulbroten': [
+    { season: '1989-1990', gp: 6, g: 1, a: 1, pts: 2, pm: -2, team: 'nyr' },
+  ],
+  'paulcavallini': [
+    { season: '1988-1989', gp: 10, g: 2, a: 2, pts: 4, pm: 0, team: 'stl' },
+    { season: '1989-1990', gp: 12, g: 2, a: 3, pts: 5, pm: 4, team: 'stl' },
+  ],
+  'paulcoffey': [
+    { season: '1980-1981', gp: 9, g: 4, a: 3, pts: 7, pm: 5, team: 'edm' },
+    { season: '1981-1982', gp: 5, g: 1, a: 1, pts: 2, pm: -3, team: 'edm' },
+    { season: '1984-1985', gp: 18, g: 12, a: 25, pts: 37, pm: 23, team: 'edm' },
+    { season: '1988-1989', gp: 11, g: 2, a: 13, pts: 15, pm: -7, team: 'pit' },
+  ],
+  'paulcyr': [
+    { season: '1982-1983', gp: 10, g: 1, a: 3, pts: 4, pm: -3, team: 'buf' },
+    { season: '1983-1984', gp: 3, g: 0, a: 1, pts: 1, pm: 1, team: 'buf' },
+    { season: '1984-1985', gp: 5, g: 2, a: 2, pts: 4, pm: 2, team: 'buf' },
+  ],
+  'paulfenton': [
+    { season: '1987-1988', gp: 5, g: 2, a: 1, pts: 3, pm: -3, team: 'lak' },
+  ],
+  'paulgardner': [
+    { season: '1980-1981', gp: 5, g: 1, a: 0, pts: 1, pm: -1, team: 'pit' },
+  ],
+  'paulguay': [
+    { season: '1986-1987', gp: 2, g: 0, a: 0, pts: 0, pm: 1, team: 'lak' },
+    { season: '1987-1988', gp: 4, g: 0, a: 1, pts: 1, pm: -1, team: 'lak' },
+  ],
+  'paulharrison': [
+    { season: '1980-1981', gp: 1, w: 6, l: 19, sv_pct: 2.0, gaa: 0.0, so: 0, team: 'tor' },
+    { season: '1980-1981', gp: 1, w: 1, l: 17, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'tor' },
+    { season: '1981-1982', gp: 1, w: 3, l: 14, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'buf' },
+  ],
+  'paulhiggins': [
+    { season: '1982-1983', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'tor' },
+  ],
+  'paulholmgren': [
+    { season: '1980-1981', gp: 12, g: 5, a: 9, pts: 14, pm: 6, team: 'phi' },
+    { season: '1982-1983', gp: 3, g: 0, a: 0, pts: 0, pm: -2, team: 'phi' },
+  ],
+  'paulmaclean': [
+    { season: '1980-1981', gp: 1, g: 0, a: 0, pts: 0, pm: -1, team: 'stl' },
+    { season: '1988-1989', gp: 5, g: 1, a: 1, pts: 2, pm: -2, team: 'det' },
+    { season: '1989-1990', gp: 12, g: 4, a: 3, pts: 7, pm: -5, team: 'stl' },
+  ],
+  'paulreinhart': [
+    { season: '1983-1984', gp: 11, g: 6, a: 11, pts: 17, pm: 9, team: 'cgy' },
+    { season: '1985-1986', gp: 21, g: 5, a: 13, pts: 18, pm: -2, team: 'cgy' },
+    { season: '1986-1987', gp: 4, g: 0, a: 1, pts: 1, pm: -1, team: 'cgy' },
+    { season: '1987-1988', gp: 8, g: 2, a: 7, pts: 9, pm: -1, team: 'cgy' },
+    { season: '1988-1989', gp: 7, g: 2, a: 3, pts: 5, pm: -3, team: 'van' },
+  ],
+  'pekkarautakallio': [
+    { season: '1980-1981', gp: 16, g: 2, a: 4, pts: 6, pm: -3, team: 'cgy' },
+    { season: '1981-1982', gp: 3, g: 0, a: 0, pts: 0, pm: -5, team: 'cgy' },
+  ],
+  'pelleeklund': [
+    { season: '1985-1986', gp: 5, g: 0, a: 2, pts: 2, pm: 1, team: 'phi' },
+    { season: '1986-1987', gp: 26, g: 7, a: 20, pts: 27, pm: 11, team: 'phi' },
+    { season: '1987-1988', gp: 7, g: 0, a: 3, pts: 3, pm: 4, team: 'phi' },
+    { season: '1988-1989', gp: 19, g: 3, a: 8, pts: 11, pm: -4, team: 'phi' },
+  ],
+  'pellelindbergh': [
+    { season: '1984-1985', gp: 18, w: 14, l: 20, sv_pct: 0.0, gaa: 2.0, so: 2, team: 'phi' },
+    { season: '1984-1985', gp: 18, w: 10, l: 8, sv_pct: 0.0, gaa: 2.0, so: 2, team: 'phi' },
+  ],
+  'per-olovbrasar': [
+    { season: '1981-1982', gp: 6, g: 0, a: 0, pts: 0, pm: 0, team: 'van' },
+  ],
+  'perryanderson': [
+    { season: '1981-1982', gp: 10, g: 2, a: 0, pts: 2, pm: -1, team: 'stl' },
+    { season: '1983-1984', gp: 9, g: 0, a: 0, pts: 0, pm: -2, team: 'stl' },
+    { season: '1984-1985', gp: 3, g: 0, a: 0, pts: 0, pm: -1, team: 'stl' },
+  ],
+  'perryberezan': [
+    { season: '1984-1985', gp: 2, g: 1, a: 0, pts: 1, pm: -1, team: 'cgy' },
+    { season: '1985-1986', gp: 8, g: 1, a: 1, pts: 2, pm: -9, team: 'cgy' },
+    { season: '1986-1987', gp: 2, g: 0, a: 2, pts: 2, pm: 2, team: 'cgy' },
+  ],
+  'perryganchar': [
+    { season: '1983-1984', gp: 7, g: 3, a: 1, pts: 4, pm: 2, team: 'stl' },
+  ],
+  'perryturnbull': [
+    { season: '1981-1982', gp: 5, g: 3, a: 2, pts: 5, pm: 1, team: 'stl' },
+    { season: '1982-1983', gp: 4, g: 1, a: 0, pts: 1, pm: -3, team: 'stl' },
+    { season: '1983-1984', gp: 9, g: 1, a: 2, pts: 3, pm: 1, team: 'mtl' },
+    { season: '1987-1988', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'stl' },
+  ],
+  'petepeeters': [
+    { season: '1980-1981', gp: 3, w: 0, l: 4, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'phi' },
+    { season: '1980-1981', gp: 3, w: 3, l: 16, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'phi' },
+    { season: '1983-1984', gp: 3, w: 9, l: 13, sv_pct: 1.0, gaa: 1.0, so: 0, team: 'bos' },
+    { season: '1984-1985', gp: 1, w: 6, l: 10, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'bos' },
+  ],
+  'peterdouris': [
+    { season: '1989-1990', gp: 8, g: 0, a: 1, pts: 1, pm: 0, team: 'bos' },
+  ],
+  'peterihnačák': [
+    { season: '1985-1986', gp: 10, g: 2, a: 3, pts: 5, pm: -1, team: 'tor' },
+    { season: '1987-1988', gp: 5, g: 0, a: 3, pts: 3, pm: 2, team: 'tor' },
+  ],
+  'peterlee': [
+    { season: '1980-1981', gp: 5, g: 0, a: 4, pts: 4, pm: -2, team: 'pit' },
+  ],
+  'petermcnab': [
+    { season: '1980-1981', gp: 3, g: 3, a: 0, pts: 3, pm: 2, team: 'bos' },
+    { season: '1981-1982', gp: 11, g: 6, a: 8, pts: 14, pm: 4, team: 'bos' },
+    { season: '1982-1983', gp: 15, g: 3, a: 5, pts: 8, pm: 2, team: 'bos' },
+  ],
+  'petersundström': [
+    { season: '1983-1984', gp: 5, g: 1, a: 3, pts: 4, pm: -1, team: 'nyr' },
+    { season: '1984-1985', gp: 3, g: 0, a: 0, pts: 0, pm: 2, team: 'nyr' },
+  ],
+  'peterzezel': [
+    { season: '1984-1985', gp: 19, g: 1, a: 8, pts: 9, pm: -5, team: 'phi' },
+    { season: '1985-1986', gp: 5, g: 3, a: 1, pts: 4, pm: -1, team: 'phi' },
+    { season: '1988-1989', gp: 10, g: 6, a: 6, pts: 12, pm: -2, team: 'stl' },
+    { season: '1989-1990', gp: 12, g: 1, a: 7, pts: 8, pm: 3, team: 'stl' },
+  ],
+  'peteršťastný': [
+    { season: '1989-1990', gp: 6, g: 3, a: 2, pts: 5, pm: -1, team: 'njd' },
+  ],
+  'petriskriko': [
+    { season: '1988-1989', gp: 7, g: 1, a: 5, pts: 6, pm: 0, team: 'van' },
+  ],
+  'petrprajsler': [
+    { season: '1988-1989', gp: 1, g: 0, a: 0, pts: 0, pm: -1, team: 'lak' },
+    { season: '1989-1990', gp: 3, g: 0, a: 0, pts: 0, pm: -1, team: 'lak' },
+  ],
+  'petrsvoboda': [
+    { season: '1984-1985', gp: 7, g: 1, a: 1, pts: 2, pm: 0, team: 'mtl' },
+    { season: '1985-1986', gp: 8, g: 0, a: 0, pts: 0, pm: 2, team: 'mtl' },
+    { season: '1986-1987', gp: 14, g: 0, a: 5, pts: 5, pm: -1, team: 'mtl' },
+    { season: '1988-1989', gp: 21, g: 1, a: 11, pts: 12, pm: -3, team: 'mtl' },
+    { season: '1989-1990', gp: 10, g: 0, a: 5, pts: 5, pm: 7, team: 'mtl' },
+  ],
+  'philbourque': [
+    { season: '1988-1989', gp: 11, g: 4, a: 1, pts: 5, pm: 2, team: 'pit' },
+  ],
+  'philhousley': [
+    { season: '1982-1983', gp: 10, g: 3, a: 4, pts: 7, pm: -4, team: 'buf' },
+    { season: '1983-1984', gp: 3, g: 0, a: 0, pts: 0, pm: -1, team: 'buf' },
+    { season: '1984-1985', gp: 5, g: 3, a: 2, pts: 5, pm: 0, team: 'buf' },
+    { season: '1987-1988', gp: 6, g: 2, a: 4, pts: 6, pm: -5, team: 'buf' },
+    { season: '1988-1989', gp: 5, g: 1, a: 3, pts: 4, pm: 0, team: 'buf' },
+    { season: '1989-1990', gp: 6, g: 1, a: 4, pts: 5, pm: 0, team: 'buf' },
+  ],
+  'philmyre': [
+    { season: '1982-1983', gp: 1, w: 8, l: 13, sv_pct: 1.0, gaa: 0.0, so: 1, team: 'buf' },
+    { season: '1982-1983', gp: 1, w: 5, l: 9, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'buf' },
+  ],
+  'philrussell': [
+    { season: '1980-1981', gp: 16, g: 2, a: 7, pts: 9, pm: 1, team: 'cgy' },
+    { season: '1981-1982', gp: 3, g: 0, a: 1, pts: 1, pm: -3, team: 'cgy' },
+  ],
+  'philsykes': [
+    { season: '1984-1985', gp: 3, g: 0, a: 1, pts: 1, pm: -2, team: 'lak' },
+    { season: '1988-1989', gp: 3, g: 0, a: 0, pts: 0, pm: 0, team: 'lak' },
+  ],
+  'pierrelarouche': [
+    { season: '1980-1981', gp: 2, g: 0, a: 2, pts: 2, pm: -1, team: 'mtl' },
+    { season: '1983-1984', gp: 5, g: 3, a: 1, pts: 4, pm: -2, team: 'nyr' },
+  ],
+  'pierremondou': [
+    { season: '1981-1982', gp: 5, g: 2, a: 5, pts: 7, pm: 2, team: 'mtl' },
+    { season: '1982-1983', gp: 3, g: 0, a: 1, pts: 1, pm: 0, team: 'mtl' },
+    { season: '1983-1984', gp: 14, g: 6, a: 3, pts: 9, pm: 8, team: 'mtl' },
+  ],
+  'pierreturgeon': [
+    { season: '1989-1990', gp: 6, g: 2, a: 4, pts: 6, pm: 2, team: 'buf' },
+  ],
+  'pokeyreddick': [
+    { season: '1989-1990', gp: 1, w: 8, l: 6, sv_pct: 3.0, gaa: 0.0, so: 1, team: 'edm' },
+  ],
+  'raimohelminen': [
+    { season: '1985-1986', gp: 2, g: 0, a: 0, pts: 0, pm: -2, team: 'nyr' },
+  ],
+  'raimosummanen': [
+    { season: '1983-1984', gp: 5, g: 1, a: 4, pts: 5, pm: 3, team: 'edm' },
+    { season: '1985-1986', gp: 5, g: 1, a: 1, pts: 2, pm: 2, team: 'edm' },
+  ],
+  'ralphklassen': [
+    { season: '1980-1981', gp: 11, g: 2, a: 0, pts: 2, pm: 2, team: 'stl' },
+    { season: '1981-1982', gp: 10, g: 2, a: 2, pts: 4, pm: 3, team: 'stl' },
+  ],
+  'randyboyd': [
+    { season: '1981-1982', gp: 3, g: 0, a: 0, pts: 0, pm: -1, team: 'pit' },
+    { season: '1985-1986', gp: 3, g: 0, a: 0, pts: 0, pm: -1, team: 'nyi' },
+    { season: '1986-1987', gp: 4, g: 0, a: 1, pts: 1, pm: -2, team: 'nyi' },
+  ],
+  'randybucyk': [
+    { season: '1985-1986', gp: 2, g: 0, a: 0, pts: 0, pm: -1, team: 'mtl' },
+  ],
+  'randyburridge': [
+    { season: '1985-1986', gp: 3, g: 0, a: 4, pts: 4, pm: 2, team: 'bos' },
+    { season: '1986-1987', gp: 2, g: 1, a: 0, pts: 1, pm: -2, team: 'bos' },
+    { season: '1987-1988', gp: 23, g: 2, a: 10, pts: 12, pm: 9, team: 'bos' },
+    { season: '1989-1990', gp: 21, g: 4, a: 11, pts: 15, pm: 2, team: 'bos' },
+  ],
+  'randycarlyle': [
+    { season: '1980-1981', gp: 5, g: 4, a: 5, pts: 9, pm: 6, team: 'pit' },
+    { season: '1981-1982', gp: 5, g: 1, a: 3, pts: 4, pm: -4, team: 'pit' },
+  ],
+  'randycunneyworth': [
+    { season: '1988-1989', gp: 11, g: 3, a: 5, pts: 8, pm: -1, team: 'pit' },
+  ],
+  'randygregg': [
+    { season: '1982-1983', gp: 16, g: 2, a: 4, pts: 6, pm: 14, team: 'edm' },
+    { season: '1984-1985', gp: 17, g: 0, a: 6, pts: 6, pm: 18, team: 'edm' },
+    { season: '1985-1986', gp: 10, g: 1, a: 0, pts: 1, pm: 3, team: 'edm' },
+    { season: '1988-1989', gp: 7, g: 1, a: 0, pts: 1, pm: 4, team: 'edm' },
+  ],
+  'randyhillier': [
+    { season: '1988-1989', gp: 9, g: 0, a: 1, pts: 1, pm: -1, team: 'pit' },
+  ],
+  'randyladouceur': [
+    { season: '1984-1985', gp: 3, g: 1, a: 0, pts: 1, pm: -2, team: 'det' },
+  ],
+  'randymckay': [
+    { season: '1988-1989', gp: 2, g: 0, a: 0, pts: 0, pm: -2, team: 'det' },
+  ],
+  'randymoller': [
+    { season: '1989-1990', gp: 10, g: 1, a: 6, pts: 7, pm: 1, team: 'nyr' },
+  ],
+  'randyvelischek': [
+    { season: '1987-1988', gp: 19, g: 0, a: 2, pts: 2, pm: -7, team: 'njd' },
+    { season: '1989-1990', gp: 6, g: 0, a: 0, pts: 0, pm: -5, team: 'njd' },
+  ],
+  'randywood': [
+    { season: '1986-1987', gp: 13, g: 1, a: 3, pts: 4, pm: 0, team: 'nyi' },
+    { season: '1989-1990', gp: 5, g: 1, a: 1, pts: 2, pm: -2, team: 'nyi' },
+  ],
+  'rayallison': [
+    { season: '1983-1984', gp: 3, g: 0, a: 1, pts: 1, pm: -2, team: 'phi' },
+    { season: '1984-1985', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'phi' },
+  ],
+  'raybourque': [
+    { season: '1981-1982', gp: 9, g: 1, a: 5, pts: 6, pm: 5, team: 'bos' },
+    { season: '1982-1983', gp: 17, g: 8, a: 15, pts: 23, pm: 15, team: 'bos' },
+    { season: '1984-1985', gp: 5, g: 0, a: 3, pts: 3, pm: 1, team: 'bos' },
+    { season: '1985-1986', gp: 3, g: 0, a: 0, pts: 0, pm: 0, team: 'bos' },
+    { season: '1986-1987', gp: 4, g: 1, a: 2, pts: 3, pm: -1, team: 'bos' },
+    { season: '1989-1990', gp: 17, g: 5, a: 12, pts: 17, pm: 11, team: 'bos' },
+  ],
+  'raycote': [
+    { season: '1982-1983', gp: 14, g: 3, a: 2, pts: 5, pm: 6, team: 'edm' },
+  ],
+  'rayneufeld': [
+    { season: '1988-1989', gp: 10, g: 2, a: 3, pts: 5, pm: 3, team: 'bos' },
+  ],
+  'raysheppard': [
+    { season: '1987-1988', gp: 6, g: 1, a: 1, pts: 2, pm: -7, team: 'buf' },
+    { season: '1988-1989', gp: 1, g: 0, a: 1, pts: 1, pm: 1, team: 'buf' },
+  ],
+  'reedlarson': [
+    { season: '1983-1984', gp: 4, g: 2, a: 0, pts: 2, pm: -4, team: 'det' },
+    { season: '1984-1985', gp: 3, g: 1, a: 2, pts: 3, pm: -2, team: 'det' },
+    { season: '1985-1986', gp: 3, g: 1, a: 0, pts: 1, pm: -2, team: 'bos' },
+    { season: '1986-1987', gp: 4, g: 0, a: 2, pts: 2, pm: -6, team: 'bos' },
+    { season: '1987-1988', gp: 8, g: 0, a: 1, pts: 1, pm: -2, team: 'bos' },
+  ],
+  'reggieleach': [
+    { season: '1980-1981', gp: 9, g: 0, a: 0, pts: 0, pm: 1, team: 'phi' },
+  ],
+  'reidbailey': [
+    { season: '1982-1983', gp: 2, g: 0, a: 0, pts: 0, pm: -2, team: 'tor' },
+  ],
+  'reijoruotsalainen': [
+    { season: '1981-1982', gp: 10, g: 4, a: 5, pts: 9, pm: -3, team: 'nyr' },
+    { season: '1982-1983', gp: 9, g: 4, a: 2, pts: 6, pm: 0, team: 'nyr' },
+    { season: '1986-1987', gp: 21, g: 2, a: 5, pts: 7, pm: 8, team: 'edm' },
+    { season: '1989-1990', gp: 22, g: 2, a: 11, pts: 13, pm: 13, team: 'edm' },
+  ],
+  'renérobert': [
+    { season: '1980-1981', gp: 3, g: 0, a: 2, pts: 2, pm: -1, team: 'tor' },
+  ],
+  'richardbrodeur': [
+    { season: '1980-1981', gp: 3, w: 13, l: 17, sv_pct: 0.0, gaa: 4.0, so: 1, team: 'van' },
+    { season: '1980-1981', gp: 3, w: 10, l: 9, sv_pct: 0.0, gaa: 0.0, so: 2, team: 'van' },
+    { season: '1981-1982', gp: 17, w: 18, l: 11, sv_pct: 0.0, gaa: 0.0, so: 5, team: 'van' },
+    { season: '1981-1982', gp: 17, w: 5, l: 9, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'van' },
+    { season: '1982-1983', gp: 3, w: 3, l: 12, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'van' },
+    { season: '1983-1984', gp: 4, w: 8, l: 6, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'van' },
+    { season: '1985-1986', gp: 2, w: 8, l: 25, sv_pct: 4.0, gaa: 0.0, so: 2, team: 'van' },
+    { season: '1985-1986', gp: 2, w: 1, l: 19, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'van' },
+  ],
+  'richardkromm': [
+    { season: '1984-1985', gp: 3, g: 0, a: 1, pts: 1, pm: 0, team: 'cgy' },
+    { season: '1986-1987', gp: 14, g: 1, a: 3, pts: 4, pm: 0, team: 'nyi' },
+    { season: '1987-1988', gp: 5, g: 0, a: 0, pts: 0, pm: 0, team: 'nyi' },
+  ],
+  'richardsévigny': [
+    { season: '1980-1981', gp: 3, w: 10, l: 13, sv_pct: 2.0, gaa: 0.0, so: 0, team: 'mtl' },
+    { season: '1982-1983', gp: 1, w: 5, l: 14, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'mtl' },
+    { season: '1982-1983', gp: 1, w: 3, l: 11, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'mtl' },
+  ],
+  'richiedunn': [
+    { season: '1980-1981', gp: 8, g: 0, a: 5, pts: 5, pm: -7, team: 'buf' },
+    { season: '1981-1982', gp: 4, g: 0, a: 1, pts: 1, pm: -8, team: 'buf' },
+  ],
+  'richsutter': [
+    { season: '1983-1984', gp: 3, g: 0, a: 0, pts: 0, pm: 0, team: 'phi' },
+    { season: '1984-1985', gp: 11, g: 3, a: 0, pts: 3, pm: -2, team: 'phi' },
+    { season: '1988-1989', gp: 7, g: 2, a: 1, pts: 3, pm: 1, team: 'van' },
+    { season: '1989-1990', gp: 12, g: 2, a: 1, pts: 3, pm: -3, team: 'stl' },
+  ],
+  'rickchartraw': [
+    { season: '1980-1981', gp: 4, g: 0, a: 1, pts: 1, pm: -7, team: 'lak' },
+    { season: '1981-1982', gp: 10, g: 0, a: 2, pts: 2, pm: -6, team: 'lak' },
+    { season: '1982-1983', gp: 9, g: 0, a: 2, pts: 2, pm: 1, team: 'nyr' },
+    { season: '1983-1984', gp: 1, g: 0, a: 0, pts: 0, pm: -1, team: 'edm' },
+  ],
+  'rickgreen': [
+    { season: '1982-1983', gp: 3, g: 0, a: 0, pts: 0, pm: -1, team: 'mtl' },
+    { season: '1983-1984', gp: 15, g: 1, a: 2, pts: 3, pm: -3, team: 'mtl' },
+    { season: '1986-1987', gp: 17, g: 0, a: 4, pts: 4, pm: 13, team: 'mtl' },
+    { season: '1988-1989', gp: 21, g: 1, a: 1, pts: 2, pm: 0, team: 'mtl' },
+  ],
+  'rickheinz': [
+    { season: '1983-1984', gp: 1, w: 5, l: 12, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'stl' },
+  ],
+  'rickkehoe': [
+    { season: '1981-1982', gp: 5, g: 2, a: 3, pts: 5, pm: -3, team: 'pit' },
+  ],
+  'ricklanz': [
+    { season: '1980-1981', gp: 3, g: 0, a: 0, pts: 0, pm: 0, team: 'van' },
+    { season: '1982-1983', gp: 4, g: 2, a: 1, pts: 3, pm: -7, team: 'van' },
+    { season: '1985-1986', gp: 3, g: 0, a: 0, pts: 0, pm: -6, team: 'van' },
+  ],
+  'ricklapointe': [
+    { season: '1980-1981', gp: 8, g: 2, a: 2, pts: 4, pm: 5, team: 'stl' },
+  ],
+  'rickmacleish': [
+    { season: '1983-1984', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'det' },
+  ],
+  'rickmartin': [
+    { season: '1980-1981', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'lak' },
+  ],
+  'rickmeagher': [
+    { season: '1986-1987', gp: 6, g: 0, a: 0, pts: 0, pm: -4, team: 'stl' },
+    { season: '1988-1989', gp: 10, g: 3, a: 2, pts: 5, pm: 4, team: 'stl' },
+    { season: '1989-1990', gp: 8, g: 1, a: 0, pts: 1, pm: -2, team: 'stl' },
+  ],
+  'rickmiddleton': [
+    { season: '1980-1981', gp: 3, g: 0, a: 1, pts: 1, pm: -8, team: 'bos' },
+    { season: '1983-1984', gp: 3, g: 0, a: 0, pts: 0, pm: -4, team: 'bos' },
+    { season: '1984-1985', gp: 5, g: 3, a: 0, pts: 3, pm: 1, team: 'bos' },
+    { season: '1986-1987', gp: 4, g: 2, a: 2, pts: 4, pm: -1, team: 'bos' },
+    { season: '1987-1988', gp: 19, g: 5, a: 5, pts: 10, pm: 2, team: 'bos' },
+  ],
+  'rickstcroix': [
+    { season: '1980-1981', gp: 9, w: 3, l: 0, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'phi' },
+    { season: '1981-1982', gp: 1, w: 3, l: 18, sv_pct: 1.0, gaa: 0.0, so: 1, team: 'phi' },
+    { season: '1982-1983', gp: 1, w: 7, l: 11, sv_pct: 3.0, gaa: 0.0, so: 1, team: 'tor' },
+    { season: '1982-1983', gp: 1, w: 7, l: 7, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'tor' },
+  ],
+  'ricktocchet': [
+    { season: '1985-1986', gp: 5, g: 1, a: 2, pts: 3, pm: 1, team: 'phi' },
+    { season: '1987-1988', gp: 5, g: 1, a: 4, pts: 5, pm: -1, team: 'phi' },
+    { season: '1988-1989', gp: 16, g: 6, a: 6, pts: 12, pm: 0, team: 'phi' },
+  ],
+  'rickvaive': [
+    { season: '1980-1981', gp: 3, g: 1, a: 0, pts: 1, pm: -3, team: 'tor' },
+    { season: '1985-1986', gp: 9, g: 6, a: 2, pts: 8, pm: -2, team: 'tor' },
+    { season: '1987-1988', gp: 5, g: 6, a: 2, pts: 8, pm: 1, team: 'chi' },
+    { season: '1988-1989', gp: 5, g: 2, a: 1, pts: 3, pm: -5, team: 'buf' },
+  ],
+  'rickwamsley': [
+    { season: '1981-1982', gp: 5, w: 3, l: 17, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'mtl' },
+    { season: '1981-1982', gp: 5, w: 6, l: 11, sv_pct: 2.0, gaa: 0.0, so: 0, team: 'mtl' },
+    { season: '1982-1983', gp: 3, w: 7, l: 10, sv_pct: 2.0, gaa: 0.0, so: 0, team: 'mtl' },
+    { season: '1983-1984', gp: 1, w: 3, l: 17, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'mtl' },
+    { season: '1984-1985', gp: 2, w: 11, l: 5, sv_pct: 3.0, gaa: 0.0, so: 3, team: 'stl' },
+    { season: '1985-1986', gp: 10, w: 3, l: 13, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'stl' },
+    { season: '1986-1987', gp: 2, w: 2, l: 15, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'stl' },
+    { season: '1986-1987', gp: 2, w: 1, l: 13, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'stl' },
+    { season: '1987-1988', gp: 1, w: 10, l: 6, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'cgy' },
+    { season: '1987-1988', gp: 1, w: 2, l: 11, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'cgy' },
+    { season: '1988-1989', gp: 1, w: 12, l: 3, sv_pct: 4.0, gaa: 0.0, so: 3, team: 'cgy' },
+    { season: '1989-1990', gp: 1, w: 4, l: 13, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'cgy' },
+  ],
+  'rickzombo': [
+    { season: '1986-1987', gp: 7, g: 0, a: 1, pts: 1, pm: -1, team: 'det' },
+    { season: '1988-1989', gp: 6, g: 0, a: 1, pts: 1, pm: -3, team: 'det' },
+  ],
+  'ricnattress': [
+    { season: '1982-1983', gp: 3, g: 0, a: 0, pts: 0, pm: -2, team: 'mtl' },
+    { season: '1984-1985', gp: 2, g: 0, a: 0, pts: 0, pm: 0, team: 'mtl' },
+    { season: '1986-1987', gp: 6, g: 0, a: 0, pts: 0, pm: -3, team: 'stl' },
+    { season: '1987-1988', gp: 6, g: 1, a: 3, pts: 4, pm: 0, team: 'cgy' },
+    { season: '1988-1989', gp: 19, g: 0, a: 3, pts: 3, pm: 3, team: 'cgy' },
+    { season: '1989-1990', gp: 6, g: 2, a: 0, pts: 2, pm: 2, team: 'cgy' },
+  ],
+  'ricseiling': [
+    { season: '1980-1981', gp: 8, g: 2, a: 2, pts: 4, pm: -2, team: 'buf' },
+    { season: '1981-1982', gp: 4, g: 1, a: 1, pts: 2, pm: -1, team: 'buf' },
+    { season: '1982-1983', gp: 10, g: 2, a: 3, pts: 5, pm: 3, team: 'buf' },
+    { season: '1984-1985', gp: 5, g: 4, a: 1, pts: 5, pm: 3, team: 'buf' },
+    { season: '1986-1987', gp: 7, g: 0, a: 0, pts: 0, pm: 1, team: 'det' },
+  ],
+  'rikwilson': [
+    { season: '1983-1984', gp: 11, g: 0, a: 0, pts: 0, pm: -4, team: 'stl' },
+  ],
+  'robbieftorek': [
+    { season: '1982-1983', gp: 4, g: 1, a: 0, pts: 1, pm: -3, team: 'nyr' },
+  ],
+  'robdimaio': [
+    { season: '1989-1990', gp: 1, g: 1, a: 0, pts: 1, pm: 2, team: 'nyi' },
+  ],
+  'robertdirk': [
+    { season: '1987-1988', gp: 6, g: 0, a: 1, pts: 1, pm: 1, team: 'stl' },
+    { season: '1989-1990', gp: 3, g: 0, a: 0, pts: 0, pm: -1, team: 'stl' },
+  ],
+  'robertpicard': [
+    { season: '1980-1981', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'mtl' },
+    { season: '1981-1982', gp: 5, g: 1, a: 1, pts: 2, pm: 2, team: 'mtl' },
+    { season: '1982-1983', gp: 3, g: 0, a: 0, pts: 0, pm: -4, team: 'mtl' },
+  ],
+  'robinbartel': [
+    { season: '1985-1986', gp: 6, g: 0, a: 0, pts: 0, pm: 0, team: 'cgy' },
+  ],
+  'robmcclanahan': [
+    { season: '1981-1982', gp: 10, g: 2, a: 5, pts: 7, pm: 1, team: 'nyr' },
+  ],
+  'robramage': [
+    { season: '1982-1983', gp: 4, g: 0, a: 3, pts: 3, pm: -4, team: 'stl' },
+    { season: '1983-1984', gp: 11, g: 1, a: 8, pts: 9, pm: 0, team: 'stl' },
+    { season: '1984-1985', gp: 3, g: 1, a: 3, pts: 4, pm: -3, team: 'stl' },
+    { season: '1988-1989', gp: 20, g: 1, a: 11, pts: 12, pm: 5, team: 'cgy' },
+    { season: '1989-1990', gp: 5, g: 1, a: 2, pts: 3, pm: 1, team: 'tor' },
+  ],
+  'robwhistle': [
+    { season: '1985-1986', gp: 3, g: 0, a: 0, pts: 0, pm: 1, team: 'nyr' },
+  ],
+  'rodbrindamour': [
+    { season: '1988-1989', gp: 5, g: 2, a: 0, pts: 2, pm: -2, team: 'stl' },
+    { season: '1989-1990', gp: 12, g: 5, a: 8, pts: 13, pm: 0, team: 'stl' },
+  ],
+  'rodbuskas': [
+    { season: '1988-1989', gp: 10, g: 0, a: 0, pts: 0, pm: -1, team: 'pit' },
+  ],
+  'rodlangway': [
+    { season: '1980-1981', gp: 3, g: 0, a: 0, pts: 0, pm: 0, team: 'mtl' },
+    { season: '1981-1982', gp: 5, g: 0, a: 3, pts: 3, pm: 2, team: 'mtl' },
+  ],
+  'rogerkortko': [
+    { season: '1984-1985', gp: 10, g: 0, a: 3, pts: 3, pm: 0, team: 'nyi' },
+  ],
+  'rogievachon': [
+    { season: '1981-1982', gp: 1, w: 1, l: 2, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'bos' },
+  ],
+  'rolandmelanson': [
+    { season: '1980-1981', gp: 3, w: 10, l: 15, sv_pct: 0.0, gaa: 0.0, so: 2, team: 'nyi' },
+    { season: '1980-1981', gp: 3, w: 11, l: 8, sv_pct: 4.0, gaa: 0.0, so: 2, team: 'nyi' },
+    { season: '1981-1982', gp: 3, w: 12, l: 11, sv_pct: 2.0, gaa: 0.0, so: 1, team: 'nyi' },
+    { season: '1981-1982', gp: 3, w: 4, l: 13, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'nyi' },
+    { season: '1982-1983', gp: 5, w: 7, l: 15, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'nyi' },
+    { season: '1982-1983', gp: 5, w: 4, l: 11, sv_pct: 0.0, gaa: 1.0, so: 1, team: 'nyi' },
+    { season: '1983-1984', gp: 6, w: 0, l: 2, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'nyi' },
+    { season: '1983-1984', gp: 6, w: 1, l: 2, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'nyi' },
+    { season: '1986-1987', gp: 5, w: 8, l: 13, sv_pct: 3.0, gaa: 0.0, so: 1, team: 'lak' },
+    { season: '1986-1987', gp: 5, w: 8, l: 7, sv_pct: 1.0, gaa: 0.0, so: 1, team: 'lak' },
+    { season: '1987-1988', gp: 1, w: 1, l: 1, sv_pct: 0.0, gaa: 1.0, so: 1, team: 'lak' },
+    { season: '1987-1988', gp: 1, w: 0, l: 0, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'lak' },
+  ],
+  'rondelorme': [
+    { season: '1982-1983', gp: 4, g: 0, a: 0, pts: 0, pm: -4, team: 'van' },
+  ],
+  'ronduguay': [
+    { season: '1980-1981', gp: 14, g: 8, a: 9, pts: 17, pm: 6, team: 'nyr' },
+    { season: '1982-1983', gp: 9, g: 2, a: 2, pts: 4, pm: -1, team: 'nyr' },
+    { season: '1983-1984', gp: 4, g: 2, a: 3, pts: 5, pm: 1, team: 'det' },
+  ],
+  'ronflockhart': [
+    { season: '1980-1981', gp: 3, g: 1, a: 0, pts: 1, pm: 0, team: 'phi' },
+    { season: '1981-1982', gp: 4, g: 0, a: 1, pts: 1, pm: -2, team: 'phi' },
+    { season: '1982-1983', gp: 2, g: 1, a: 1, pts: 2, pm: -1, team: 'phi' },
+    { season: '1984-1985', gp: 2, g: 1, a: 1, pts: 2, pm: 1, team: 'mtl' },
+    { season: '1985-1986', gp: 8, g: 1, a: 3, pts: 4, pm: -6, team: 'stl' },
+  ],
+  'rongreschner': [
+    { season: '1980-1981', gp: 14, g: 4, a: 8, pts: 12, pm: 2, team: 'nyr' },
+    { season: '1982-1983', gp: 8, g: 2, a: 2, pts: 4, pm: -6, team: 'nyr' },
+    { season: '1983-1984', gp: 2, g: 1, a: 0, pts: 1, pm: -1, team: 'nyr' },
+    { season: '1984-1985', gp: 2, g: 0, a: 3, pts: 3, pm: 3, team: 'nyr' },
+    { season: '1988-1989', gp: 4, g: 0, a: 1, pts: 1, pm: -1, team: 'nyr' },
+    { season: '1989-1990', gp: 10, g: 0, a: 0, pts: 0, pm: 0, team: 'nyr' },
+  ],
+  'ronhextall': [
+    { season: '1986-1987', gp: 26, w: 13, l: 13, sv_pct: 4.0, gaa: 0.0, so: 5, team: 'phi' },
+    { season: '1986-1987', gp: 26, w: 7, l: 9, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'phi' },
+    { season: '1987-1988', gp: 7, w: 11, l: 18, sv_pct: 0.0, gaa: 2.0, so: 1, team: 'phi' },
+    { season: '1987-1988', gp: 7, w: 0, l: 5, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'phi' },
+    { season: '1988-1989', gp: 15, w: 5, l: 11, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'phi' },
+  ],
+  'ronscott': [
+    { season: '1989-1990', gp: 1, w: 4, l: 10, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'lak' },
+  ],
+  'ronsutter': [
+    { season: '1983-1984', gp: 3, g: 0, a: 0, pts: 0, pm: 0, team: 'phi' },
+    { season: '1985-1986', gp: 5, g: 0, a: 2, pts: 2, pm: 2, team: 'phi' },
+    { season: '1987-1988', gp: 7, g: 0, a: 1, pts: 1, pm: -7, team: 'phi' },
+  ],
+  'ronwilson': [
+    { season: '1989-1990', gp: 12, g: 3, a: 5, pts: 8, pm: 1, team: 'stl' },
+  ],
+  'ronzanussi': [
+    { season: '1980-1981', gp: 3, g: 0, a: 0, pts: 0, pm: -1, team: 'tor' },
+  ],
+  'russcourtnall': [
+    { season: '1985-1986', gp: 10, g: 3, a: 6, pts: 9, pm: 2, team: 'tor' },
+    { season: '1986-1987', gp: 13, g: 3, a: 4, pts: 7, pm: 1, team: 'tor' },
+    { season: '1987-1988', gp: 6, g: 2, a: 1, pts: 3, pm: -5, team: 'tor' },
+    { season: '1988-1989', gp: 21, g: 8, a: 5, pts: 13, pm: 12, team: 'mtl' },
+    { season: '1989-1990', gp: 11, g: 5, a: 1, pts: 6, pm: 1, team: 'mtl' },
+  ],
+  'ryanwalter': [
+    { season: '1982-1983', gp: 3, g: 0, a: 0, pts: 0, pm: -1, team: 'mtl' },
+    { season: '1985-1986', gp: 5, g: 0, a: 1, pts: 1, pm: -2, team: 'mtl' },
+    { season: '1987-1988', gp: 11, g: 2, a: 4, pts: 6, pm: -3, team: 'mtl' },
+    { season: '1988-1989', gp: 21, g: 3, a: 5, pts: 8, pm: 2, team: 'mtl' },
+    { season: '1989-1990', gp: 11, g: 0, a: 2, pts: 2, pm: 2, team: 'mtl' },
+  ],
+  'réalcloutier': [
+    { season: '1983-1984', gp: 2, g: 0, a: 0, pts: 0, pm: -2, team: 'buf' },
+  ],
+  'réjeanhoule': [
+    { season: '1980-1981', gp: 3, g: 1, a: 0, pts: 1, pm: -1, team: 'mtl' },
+  ],
+  'réjeanlemelin': [
+    { season: '1980-1981', gp: 6, w: 8, l: 18, sv_pct: 1.0, gaa: 0.0, so: 2, team: 'cgy' },
+    { season: '1980-1981', gp: 6, w: 10, l: 9, sv_pct: 2.0, gaa: 0.0, so: 0, team: 'cgy' },
+    { season: '1982-1983', gp: 7, w: 6, l: 10, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'cgy' },
+    { season: '1983-1984', gp: 8, w: 9, l: 17, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'cgy' },
+    { season: '1985-1986', gp: 3, w: 7, l: 13, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'cgy' },
+    { season: '1986-1987', gp: 2, w: 14, l: 17, sv_pct: 1.0, gaa: 0.0, so: 1, team: 'cgy' },
+    { season: '1986-1987', gp: 2, w: 4, l: 10, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'cgy' },
+    { season: '1987-1988', gp: 17, w: 5, l: 21, sv_pct: 3.0, gaa: 0.0, so: 1, team: 'bos' },
+    { season: '1988-1989', gp: 4, w: 3, l: 18, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'bos' },
+    { season: '1988-1989', gp: 4, w: 1, l: 0, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'bos' },
+    { season: '1989-1990', gp: 3, w: 8, l: 14, sv_pct: 1.0, gaa: 0.0, so: 1, team: 'bos' },
+  ],
+  'samstlaurent': [
+    { season: '1987-1988', gp: 1, w: 7, l: 10, sv_pct: 1.0, gaa: 0.0, so: 1, team: 'det' },
+  ],
+  'scotkleinendorst': [
+    { season: '1982-1983', gp: 6, g: 0, a: 2, pts: 2, pm: -1, team: 'nyr' },
+  ],
+  'scottarniel': [
+    { season: '1987-1988', gp: 6, g: 0, a: 1, pts: 1, pm: -6, team: 'buf' },
+    { season: '1988-1989', gp: 5, g: 1, a: 0, pts: 1, pm: -2, team: 'buf' },
+    { season: '1989-1990', gp: 5, g: 1, a: 0, pts: 1, pm: -7, team: 'buf' },
+  ],
+  'scottbjugstad': [
+    { season: '1989-1990', gp: 2, g: 0, a: 0, pts: 0, pm: -1, team: 'lak' },
+  ],
+  'scottmellanby': [
+    { season: '1986-1987', gp: 24, g: 5, a: 5, pts: 10, pm: 8, team: 'phi' },
+    { season: '1987-1988', gp: 7, g: 0, a: 1, pts: 1, pm: -6, team: 'phi' },
+    { season: '1988-1989', gp: 19, g: 4, a: 5, pts: 9, pm: 2, team: 'phi' },
+  ],
+  'scottpearson': [
+    { season: '1989-1990', gp: 2, g: 2, a: 0, pts: 2, pm: 1, team: 'tor' },
+  ],
+  'seanburke': [
+    { season: '1987-1988', gp: 17, w: 16, l: 8, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'njd' },
+  ],
+  'seanmckenna': [
+    { season: '1983-1984', gp: 3, g: 1, a: 0, pts: 1, pm: -1, team: 'buf' },
+    { season: '1986-1987', gp: 5, g: 0, a: 1, pts: 1, pm: -4, team: 'lak' },
+    { season: '1987-1988', gp: 2, g: 0, a: 0, pts: 0, pm: -4, team: 'tor' },
+  ],
+  'sergeboisvert': [
+    { season: '1985-1986', gp: 8, g: 0, a: 1, pts: 1, pm: 1, team: 'mtl' },
+    { season: '1987-1988', gp: 3, g: 0, a: 1, pts: 1, pm: 0, team: 'mtl' },
+  ],
+  'sergeipriakin': [
+    { season: '1988-1989', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'cgy' },
+  ],
+  'sergesavard': [
+    { season: '1980-1981', gp: 3, g: 0, a: 0, pts: 0, pm: -7, team: 'mtl' },
+  ],
+  'sergiomomesso': [
+    { season: '1987-1988', gp: 6, g: 0, a: 2, pts: 2, pm: 0, team: 'mtl' },
+    { season: '1988-1989', gp: 10, g: 2, a: 5, pts: 7, pm: 0, team: 'stl' },
+    { season: '1989-1990', gp: 12, g: 3, a: 2, pts: 5, pm: 3, team: 'stl' },
+  ],
+  'shanechurla': [
+    { season: '1987-1988', gp: 7, g: 0, a: 1, pts: 1, pm: 2, team: 'cgy' },
+  ],
+  'shawnburr': [
+    { season: '1986-1987', gp: 16, g: 7, a: 2, pts: 9, pm: 1, team: 'det' },
+    { season: '1987-1988', gp: 9, g: 3, a: 1, pts: 4, pm: -3, team: 'det' },
+    { season: '1988-1989', gp: 6, g: 1, a: 2, pts: 3, pm: 2, team: 'det' },
+  ],
+  'shaynecorson': [
+    { season: '1986-1987', gp: 17, g: 6, a: 5, pts: 11, pm: 4, team: 'mtl' },
+    { season: '1987-1988', gp: 3, g: 1, a: 0, pts: 1, pm: -3, team: 'mtl' },
+    { season: '1988-1989', gp: 21, g: 4, a: 5, pts: 9, pm: 3, team: 'mtl' },
+    { season: '1989-1990', gp: 11, g: 2, a: 8, pts: 10, pm: 8, team: 'mtl' },
+  ],
+  'stanjonathan': [
+    { season: '1981-1982', gp: 10, g: 0, a: 0, pts: 0, pm: -1, team: 'bos' },
+  ],
+  'stansmyl': [
+    { season: '1983-1984', gp: 4, g: 2, a: 1, pts: 3, pm: 0, team: 'van' },
+    { season: '1988-1989', gp: 7, g: 0, a: 0, pts: 0, pm: -1, team: 'van' },
+  ],
+  'stanweir': [
+    { season: '1980-1981', gp: 5, g: 0, a: 0, pts: 0, pm: -1, team: 'edm' },
+  ],
+  'stefanpersson': [
+    { season: '1980-1981', gp: 7, g: 0, a: 5, pts: 5, pm: 3, team: 'nyi' },
+    { season: '1981-1982', gp: 13, g: 1, a: 14, pts: 15, pm: 7, team: 'nyi' },
+    { season: '1982-1983', gp: 18, g: 1, a: 5, pts: 6, pm: 9, team: 'nyi' },
+    { season: '1984-1985', gp: 10, g: 0, a: 4, pts: 4, pm: 4, team: 'nyi' },
+  ],
+  'stevebaker': [
+    { season: '1980-1981', gp: 14, w: 0, l: 0, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'nyr' },
+  ],
+  'stevebozek': [
+    { season: '1981-1982', gp: 10, g: 4, a: 1, pts: 5, pm: -8, team: 'lak' },
+    { season: '1983-1984', gp: 10, g: 3, a: 1, pts: 4, pm: -2, team: 'cgy' },
+    { season: '1986-1987', gp: 4, g: 1, a: 0, pts: 1, pm: -1, team: 'cgy' },
+    { season: '1987-1988', gp: 7, g: 1, a: 1, pts: 2, pm: -3, team: 'stl' },
+    { season: '1988-1989', gp: 7, g: 0, a: 2, pts: 2, pm: -1, team: 'van' },
+  ],
+  'stevechiasson': [
+    { season: '1986-1987', gp: 2, g: 0, a: 0, pts: 0, pm: 0, team: 'det' },
+    { season: '1987-1988', gp: 9, g: 2, a: 2, pts: 4, pm: 0, team: 'det' },
+    { season: '1988-1989', gp: 5, g: 2, a: 1, pts: 3, pm: -3, team: 'det' },
+  ],
+  'steveduchesne': [
+    { season: '1988-1989', gp: 11, g: 4, a: 4, pts: 8, pm: -4, team: 'lak' },
+  ],
+  'stevedykstra': [
+    { season: '1988-1989', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'pit' },
+  ],
+  'stevekasper': [
+    { season: '1980-1981', gp: 3, g: 0, a: 1, pts: 1, pm: -2, team: 'bos' },
+    { season: '1982-1983', gp: 12, g: 2, a: 1, pts: 3, pm: -1, team: 'bos' },
+    { season: '1983-1984', gp: 3, g: 0, a: 0, pts: 0, pm: -2, team: 'bos' },
+    { season: '1984-1985', gp: 5, g: 1, a: 0, pts: 1, pm: -4, team: 'bos' },
+    { season: '1986-1987', gp: 3, g: 0, a: 2, pts: 2, pm: -4, team: 'bos' },
+    { season: '1989-1990', gp: 10, g: 1, a: 1, pts: 2, pm: -4, team: 'lak' },
+  ],
+  'stevekonroyd': [
+    { season: '1982-1983', gp: 9, g: 2, a: 1, pts: 3, pm: -8, team: 'cgy' },
+    { season: '1985-1986', gp: 3, g: 0, a: 0, pts: 0, pm: -1, team: 'nyi' },
+    { season: '1989-1990', gp: 20, g: 1, a: 3, pts: 4, pm: 6, team: 'chi' },
+  ],
+  'stevelarmer': [
+    { season: '1986-1987', gp: 4, g: 0, a: 0, pts: 0, pm: -2, team: 'chi' },
+    { season: '1987-1988', gp: 5, g: 1, a: 6, pts: 7, pm: 1, team: 'chi' },
+    { season: '1988-1989', gp: 16, g: 8, a: 9, pts: 17, pm: 4, team: 'chi' },
+    { season: '1989-1990', gp: 20, g: 7, a: 15, pts: 22, pm: 2, team: 'chi' },
+  ],
+  'steveludzik': [
+    { season: '1987-1988', gp: 5, g: 0, a: 1, pts: 1, pm: 0, team: 'chi' },
+  ],
+  'stevepatrick': [
+    { season: '1980-1981', gp: 5, g: 0, a: 1, pts: 1, pm: -1, team: 'buf' },
+    { season: '1983-1984', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'buf' },
+    { season: '1984-1985', gp: 1, g: 0, a: 0, pts: 0, pm: -1, team: 'nyr' },
+  ],
+  'stevepenney': [
+    { season: '1983-1984', gp: 15, w: 22, l: 22, sv_pct: 0.0, gaa: 2.0, so: 4, team: 'mtl' },
+    { season: '1984-1985', gp: 12, w: 10, l: 8, sv_pct: 0.0, gaa: 1.0, so: 1, team: 'mtl' },
+  ],
+  'steverichmond': [
+    { season: '1983-1984', gp: 4, g: 0, a: 0, pts: 0, pm: 0, team: 'nyr' },
+  ],
+  'steverooney': [
+    { season: '1984-1985', gp: 11, g: 2, a: 2, pts: 4, pm: 3, team: 'mtl' },
+    { season: '1985-1986', gp: 1, g: 0, a: 0, pts: 0, pm: -1, team: 'mtl' },
+  ],
+  'steveshutt': [
+    { season: '1980-1981', gp: 3, g: 2, a: 1, pts: 3, pm: 1, team: 'mtl' },
+    { season: '1982-1983', gp: 3, g: 1, a: 0, pts: 1, pm: -1, team: 'mtl' },
+    { season: '1983-1984', gp: 11, g: 7, a: 2, pts: 9, pm: 5, team: 'mtl' },
+    { season: '1984-1985', gp: 3, g: 0, a: 0, pts: 0, pm: -4, team: 'lak' },
+  ],
+  'stevesmith': [
+    { season: '1986-1987', gp: 15, g: 1, a: 3, pts: 4, pm: 9, team: 'edm' },
+    { season: '1987-1988', gp: 19, g: 1, a: 11, pts: 12, pm: 16, team: 'edm' },
+    { season: '1988-1989', gp: 7, g: 2, a: 2, pts: 4, pm: 3, team: 'edm' },
+    { season: '1989-1990', gp: 22, g: 5, a: 10, pts: 15, pm: 15, team: 'edm' },
+  ],
+  'stevethomas': [
+    { season: '1987-1988', gp: 3, g: 1, a: 2, pts: 3, pm: 1, team: 'chi' },
+    { season: '1988-1989', gp: 12, g: 3, a: 5, pts: 8, pm: -2, team: 'chi' },
+    { season: '1989-1990', gp: 20, g: 7, a: 6, pts: 13, pm: 2, team: 'chi' },
+  ],
+  'steveweeks': [
+    { season: '1980-1981', gp: 1, w: 7, l: 11, sv_pct: 1.0, gaa: 0.0, so: 1, team: 'nyr' },
+    { season: '1981-1982', gp: 4, w: 7, l: 13, sv_pct: 0.0, gaa: 0.0, so: 2, team: 'nyr' },
+    { season: '1988-1989', gp: 3, w: 2, l: 13, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'van' },
+  ],
+  'steveyzerman': [
+    { season: '1983-1984', gp: 4, g: 3, a: 3, pts: 6, pm: 1, team: 'det' },
+    { season: '1984-1985', gp: 3, g: 2, a: 1, pts: 3, pm: -5, team: 'det' },
+    { season: '1986-1987', gp: 16, g: 5, a: 13, pts: 18, pm: -2, team: 'det' },
+  ],
+  'stewgavin': [
+    { season: '1982-1983', gp: 4, g: 0, a: 0, pts: 0, pm: 1, team: 'tor' },
+  ],
+  'stukulak': [
+    { season: '1986-1987', gp: 3, g: 0, a: 0, pts: 0, pm: -1, team: 'nyr' },
+  ],
+  'stéphanericher': [
+    { season: '1985-1986', gp: 16, g: 4, a: 1, pts: 5, pm: -3, team: 'mtl' },
+    { season: '1986-1987', gp: 5, g: 3, a: 2, pts: 5, pm: 3, team: 'mtl' },
+    { season: '1988-1989', gp: 21, g: 6, a: 5, pts: 11, pm: -5, team: 'mtl' },
+    { season: '1989-1990', gp: 9, g: 7, a: 3, pts: 10, pm: 8, team: 'mtl' },
+  ],
+  'stéphanlebeau': [
+    { season: '1989-1990', gp: 2, g: 3, a: 0, pts: 3, pm: 1, team: 'mtl' },
+  ],
+  'sylvainturgeon': [
+    { season: '1989-1990', gp: 1, g: 0, a: 0, pts: 0, pm: -1, team: 'njd' },
+  ],
+  'terryjohnson': [
+    { season: '1983-1984', gp: 11, g: 0, a: 1, pts: 1, pm: 1, team: 'stl' },
+    { season: '1985-1986', gp: 17, g: 0, a: 3, pts: 3, pm: -2, team: 'cgy' },
+    { season: '1986-1987', gp: 2, g: 0, a: 0, pts: 0, pm: -2, team: 'tor' },
+  ],
+  'terrymartin': [
+    { season: '1980-1981', gp: 3, g: 0, a: 0, pts: 0, pm: -4, team: 'tor' },
+  ],
+  'terryoreilly': [
+    { season: '1981-1982', gp: 11, g: 5, a: 4, pts: 9, pm: 5, team: 'bos' },
+    { season: '1983-1984', gp: 3, g: 0, a: 0, pts: 0, pm: -2, team: 'bos' },
+    { season: '1984-1985', gp: 5, g: 1, a: 2, pts: 3, pm: -2, team: 'bos' },
+  ],
+  'terryruskowski': [
+    { season: '1984-1985', gp: 3, g: 0, a: 2, pts: 2, pm: -1, team: 'lak' },
+  ],
+  'theofleury': [
+    { season: '1988-1989', gp: 22, g: 5, a: 6, pts: 11, pm: -4, team: 'cgy' },
+  ],
+  'thomaseriksson': [
+    { season: '1980-1981', gp: 7, g: 0, a: 2, pts: 2, pm: 1, team: 'phi' },
+    { season: '1984-1985', gp: 9, g: 0, a: 0, pts: 0, pm: -1, team: 'phi' },
+  ],
+  'thomasgradin': [
+    { season: '1980-1981', gp: 3, g: 1, a: 3, pts: 4, pm: 3, team: 'van' },
+    { season: '1982-1983', gp: 4, g: 1, a: 3, pts: 4, pm: -2, team: 'van' },
+    { season: '1983-1984', gp: 4, g: 0, a: 1, pts: 1, pm: 2, team: 'van' },
+  ],
+  'tigerwilliams': [
+    { season: '1980-1981', gp: 3, g: 0, a: 0, pts: 0, pm: -3, team: 'van' },
+    { season: '1982-1983', gp: 4, g: 0, a: 3, pts: 3, pm: 2, team: 'van' },
+  ],
+  'timbothwell': [
+    { season: '1984-1985', gp: 3, g: 0, a: 0, pts: 0, pm: -3, team: 'stl' },
+    { season: '1986-1987', gp: 6, g: 0, a: 0, pts: 0, pm: -5, team: 'stl' },
+    { season: '1987-1988', gp: 10, g: 0, a: 1, pts: 1, pm: -9, team: 'stl' },
+  ],
+  'timhiggins': [
+    { season: '1986-1987', gp: 12, g: 0, a: 1, pts: 1, pm: -5, team: 'det' },
+    { season: '1988-1989', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'det' },
+  ],
+  'timhunter': [
+    { season: '1982-1983', gp: 9, g: 1, a: 0, pts: 1, pm: -2, team: 'cgy' },
+    { season: '1984-1985', gp: 4, g: 0, a: 0, pts: 0, pm: -1, team: 'cgy' },
+    { season: '1985-1986', gp: 19, g: 0, a: 3, pts: 3, pm: 1, team: 'cgy' },
+    { season: '1986-1987', gp: 6, g: 0, a: 0, pts: 0, pm: -2, team: 'cgy' },
+    { season: '1987-1988', gp: 9, g: 4, a: 0, pts: 4, pm: 7, team: 'cgy' },
+    { season: '1988-1989', gp: 19, g: 0, a: 4, pts: 4, pm: 1, team: 'cgy' },
+    { season: '1989-1990', gp: 6, g: 0, a: 0, pts: 0, pm: 2, team: 'cgy' },
+  ],
+  'timkerr': [
+    { season: '1980-1981', gp: 10, g: 1, a: 3, pts: 4, pm: 2, team: 'phi' },
+    { season: '1981-1982', gp: 4, g: 0, a: 2, pts: 2, pm: 0, team: 'phi' },
+    { season: '1983-1984', gp: 3, g: 0, a: 0, pts: 0, pm: -4, team: 'phi' },
+    { season: '1986-1987', gp: 12, g: 8, a: 5, pts: 13, pm: 3, team: 'phi' },
+    { season: '1987-1988', gp: 6, g: 1, a: 3, pts: 4, pm: -2, team: 'phi' },
+    { season: '1988-1989', gp: 19, g: 14, a: 11, pts: 25, pm: 1, team: 'phi' },
+  ],
+  'timtookey': [
+    { season: '1986-1987', gp: 10, g: 1, a: 3, pts: 4, pm: 1, team: 'phi' },
+  ],
+  'timwatters': [
+    { season: '1988-1989', gp: 11, g: 0, a: 1, pts: 1, pm: 1, team: 'lak' },
+  ],
+  'toddbergen': [
+    { season: '1984-1985', gp: 17, g: 4, a: 9, pts: 13, pm: 7, team: 'phi' },
+  ],
+  'toddelik': [
+    { season: '1989-1990', gp: 10, g: 3, a: 9, pts: 12, pm: 1, team: 'lak' },
+  ],
+  'toddewen': [
+    { season: '1986-1987', gp: 4, g: 0, a: 0, pts: 0, pm: 0, team: 'stl' },
+    { season: '1987-1988', gp: 6, g: 0, a: 0, pts: 0, pm: -1, team: 'stl' },
+    { season: '1988-1989', gp: 2, g: 0, a: 0, pts: 0, pm: 1, team: 'stl' },
+    { season: '1989-1990', gp: 10, g: 0, a: 0, pts: 0, pm: 0, team: 'mtl' },
+  ],
+  'toddgill': [
+    { season: '1985-1986', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'tor' },
+    { season: '1986-1987', gp: 13, g: 2, a: 2, pts: 4, pm: 2, team: 'tor' },
+    { season: '1989-1990', gp: 5, g: 0, a: 3, pts: 3, pm: 0, team: 'tor' },
+  ],
+  'tomasjonsson': [
+    { season: '1982-1983', gp: 20, g: 2, a: 10, pts: 12, pm: 10, team: 'nyi' },
+    { season: '1983-1984', gp: 21, g: 3, a: 5, pts: 8, pm: 7, team: 'nyi' },
+    { season: '1984-1985', gp: 7, g: 1, a: 2, pts: 3, pm: 2, team: 'nyi' },
+    { season: '1985-1986', gp: 3, g: 0, a: 1, pts: 1, pm: -2, team: 'nyi' },
+    { season: '1986-1987', gp: 10, g: 1, a: 4, pts: 5, pm: 2, team: 'nyi' },
+    { season: '1987-1988', gp: 5, g: 2, a: 2, pts: 4, pm: 3, team: 'nyi' },
+    { season: '1988-1989', gp: 4, g: 2, a: 0, pts: 2, pm: 1, team: 'edm' },
+  ],
+  'tomassandström': [
+    { season: '1984-1985', gp: 3, g: 0, a: 2, pts: 2, pm: -3, team: 'nyr' },
+    { season: '1986-1987', gp: 6, g: 1, a: 2, pts: 3, pm: -8, team: 'nyr' },
+    { season: '1988-1989', gp: 4, g: 3, a: 2, pts: 5, pm: -3, team: 'nyr' },
+    { season: '1989-1990', gp: 10, g: 5, a: 4, pts: 9, pm: -5, team: 'lak' },
+  ],
+  'tombarrasso': [
+    { season: '1983-1984', gp: 3, w: 18, l: 10, sv_pct: 4.0, gaa: 1.0, so: 3, team: 'buf' },
+    { season: '1983-1984', gp: 3, w: 3, l: 15, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'buf' },
+    { season: '1984-1985', gp: 5, w: 11, l: 20, sv_pct: 1.0, gaa: 1.0, so: 1, team: 'buf' },
+    { season: '1984-1985', gp: 5, w: 5, l: 13, sv_pct: 0.0, gaa: 0.0, so: 2, team: 'buf' },
+    { season: '1987-1988', gp: 4, w: 2, l: 23, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'buf' },
+    { season: '1987-1988', gp: 4, w: 6, l: 8, sv_pct: 1.0, gaa: 2.0, so: 1, team: 'buf' },
+    { season: '1988-1989', gp: 11, w: 14, l: 22, sv_pct: 6.0, gaa: 0.0, so: 2, team: 'pit' },
+    { season: '1988-1989', gp: 11, w: 2, l: 14, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'pit' },
+  ],
+  'tomfergus': [
+    { season: '1981-1982', gp: 6, g: 3, a: 0, pts: 3, pm: -1, team: 'bos' },
+    { season: '1983-1984', gp: 3, g: 2, a: 0, pts: 2, pm: -1, team: 'bos' },
+    { season: '1985-1986', gp: 10, g: 5, a: 7, pts: 12, pm: 3, team: 'tor' },
+    { season: '1986-1987', gp: 2, g: 0, a: 1, pts: 1, pm: 1, team: 'tor' },
+    { season: '1987-1988', gp: 6, g: 2, a: 3, pts: 5, pm: 0, team: 'tor' },
+    { season: '1989-1990', gp: 5, g: 2, a: 1, pts: 3, pm: 1, team: 'tor' },
+  ],
+  'tomfitzgerald': [
+    { season: '1989-1990', gp: 4, g: 1, a: 0, pts: 1, pm: 0, team: 'nyi' },
+  ],
+  'tomgorence': [
+    { season: '1980-1981', gp: 12, g: 3, a: 2, pts: 5, pm: 2, team: 'phi' },
+  ],
+  'tomkurvers': [
+    { season: '1987-1988', gp: 19, g: 6, a: 9, pts: 15, pm: -5, team: 'njd' },
+  ],
+  'tomlaidlaw': [
+    { season: '1980-1981', gp: 14, g: 1, a: 4, pts: 5, pm: 5, team: 'nyr' },
+    { season: '1981-1982', gp: 10, g: 0, a: 3, pts: 3, pm: -1, team: 'nyr' },
+    { season: '1985-1986', gp: 7, g: 0, a: 2, pts: 2, pm: -2, team: 'nyr' },
+    { season: '1988-1989', gp: 11, g: 2, a: 3, pts: 5, pm: -3, team: 'lak' },
+  ],
+  'tomroulston': [
+    { season: '1981-1982', gp: 5, g: 1, a: 0, pts: 1, pm: -3, team: 'edm' },
+    { season: '1982-1983', gp: 16, g: 1, a: 2, pts: 3, pm: -1, team: 'edm' },
+  ],
+  'tomyounghans': [
+    { season: '1981-1982', gp: 2, g: 0, a: 0, pts: 0, pm: 0, team: 'nyr' },
+  ],
+  'tonycurrie': [
+    { season: '1981-1982', gp: 3, g: 0, a: 0, pts: 0, pm: 1, team: 'van' },
+  ],
+  'tonygranato': [
+    { season: '1988-1989', gp: 4, g: 1, a: 1, pts: 2, pm: -1, team: 'nyr' },
+  ],
+  'tonyhrkac': [
+    { season: '1986-1987', gp: 3, g: 0, a: 0, pts: 0, pm: 0, team: 'stl' },
+  ],
+  'tonymckegney': [
+    { season: '1980-1981', gp: 8, g: 5, a: 3, pts: 8, pm: -5, team: 'buf' },
+    { season: '1981-1982', gp: 4, g: 0, a: 0, pts: 0, pm: -5, team: 'buf' },
+    { season: '1982-1983', gp: 10, g: 3, a: 1, pts: 4, pm: -3, team: 'buf' },
+    { season: '1986-1987', gp: 6, g: 0, a: 0, pts: 0, pm: -3, team: 'nyr' },
+    { season: '1988-1989', gp: 3, g: 0, a: 1, pts: 1, pm: 1, team: 'stl' },
+  ],
+  'tonytanti': [
+    { season: '1982-1983', gp: 4, g: 0, a: 1, pts: 1, pm: -2, team: 'van' },
+    { season: '1983-1984', gp: 4, g: 1, a: 2, pts: 3, pm: -4, team: 'van' },
+    { season: '1985-1986', gp: 3, g: 0, a: 1, pts: 1, pm: -4, team: 'van' },
+    { season: '1988-1989', gp: 7, g: 0, a: 5, pts: 5, pm: -2, team: 'van' },
+  ],
+  'torrierobertson': [
+    { season: '1988-1989', gp: 6, g: 1, a: 0, pts: 1, pm: -1, team: 'det' },
+  ],
+  'trentyawney': [
+    { season: '1989-1990', gp: 20, g: 3, a: 5, pts: 8, pm: -1, team: 'chi' },
+  ],
+  'trevorlinden': [
+    { season: '1988-1989', gp: 7, g: 3, a: 4, pts: 7, pm: -1, team: 'van' },
+  ],
+  'troycrowder': [
+    { season: '1987-1988', gp: 1, g: 0, a: 0, pts: 0, pm: -2, team: 'njd' },
+    { season: '1989-1990', gp: 2, g: 0, a: 0, pts: 0, pm: 0, team: 'njd' },
+  ],
+  'troyloney': [
+    { season: '1988-1989', gp: 11, g: 1, a: 3, pts: 4, pm: 3, team: 'pit' },
+  ],
+  'troymallette': [
+    { season: '1989-1990', gp: 10, g: 2, a: 2, pts: 4, pm: -4, team: 'nyr' },
+  ],
+  'troymurray': [
+    { season: '1986-1987', gp: 4, g: 0, a: 0, pts: 0, pm: -3, team: 'chi' },
+    { season: '1987-1988', gp: 5, g: 1, a: 0, pts: 1, pm: -4, team: 'chi' },
+  ],
+  'ulfdahlén': [
+    { season: '1988-1989', gp: 4, g: 0, a: 0, pts: 0, pm: -3, team: 'nyr' },
+  ],
+  'ulfnilsson': [
+    { season: '1980-1981', gp: 14, g: 8, a: 8, pts: 16, pm: 3, team: 'nyr' },
+  ],
+  'uwekrupp': [
+    { season: '1987-1988', gp: 6, g: 0, a: 0, pts: 0, pm: -5, team: 'buf' },
+    { season: '1989-1990', gp: 6, g: 0, a: 0, pts: 0, pm: -4, team: 'buf' },
+  ],
+  'viacheslavfetisov': [
+    { season: '1989-1990', gp: 6, g: 0, a: 2, pts: 2, pm: -5, team: 'njd' },
+  ],
+  'vincentdamphousse': [
+    { season: '1986-1987', gp: 12, g: 1, a: 5, pts: 6, pm: -3, team: 'tor' },
+    { season: '1987-1988', gp: 6, g: 0, a: 1, pts: 1, pm: -3, team: 'tor' },
+    { season: '1989-1990', gp: 5, g: 0, a: 2, pts: 2, pm: 1, team: 'tor' },
+  ],
+  'vincentriendeau': [
+    { season: '1989-1990', gp: 8, w: 2, l: 0, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'stl' },
+    { season: '1989-1990', gp: 8, w: 6, l: 9, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'stl' },
+  ],
+  'wadecampbell': [
+    { season: '1986-1987', gp: 4, g: 0, a: 0, pts: 0, pm: -2, team: 'bos' },
+  ],
+  'waltpoddubny': [
+    { season: '1985-1986', gp: 9, g: 4, a: 1, pts: 5, pm: 0, team: 'tor' },
+    { season: '1986-1987', gp: 6, g: 0, a: 0, pts: 0, pm: -7, team: 'nyr' },
+  ],
+  'waynebabych': [
+    { season: '1983-1984', gp: 10, g: 1, a: 4, pts: 5, pm: -1, team: 'stl' },
+  ],
+  'waynecashman': [
+    { season: '1981-1982', gp: 9, g: 0, a: 2, pts: 2, pm: -3, team: 'bos' },
+  ],
+  'waynegretzky': [
+    { season: '1981-1982', gp: 5, g: 5, a: 7, pts: 12, pm: -1, team: 'edm' },
+    { season: '1982-1983', gp: 16, g: 12, a: 26, pts: 38, pm: 20, team: 'edm' },
+    { season: '1983-1984', gp: 19, g: 13, a: 22, pts: 35, pm: 18, team: 'edm' },
+    { season: '1984-1985', gp: 18, g: 17, a: 30, pts: 47, pm: 27, team: 'edm' },
+    { season: '1985-1986', gp: 10, g: 8, a: 11, pts: 19, pm: -1, team: 'edm' },
+    { season: '1986-1987', gp: 21, g: 5, a: 29, pts: 34, pm: 10, team: 'edm' },
+    { season: '1987-1988', gp: 19, g: 12, a: 31, pts: 43, pm: 10, team: 'edm' },
+    { season: '1988-1989', gp: 11, g: 5, a: 17, pts: 22, pm: -4, team: 'lak' },
+  ],
+  'waynemcbean': [
+    { season: '1989-1990', gp: 2, g: 1, a: 1, pts: 2, pm: 0, team: 'nyi' },
+  ],
+  'waynemerrick': [
+    { season: '1980-1981', gp: 18, g: 6, a: 12, pts: 18, pm: 12, team: 'nyi' },
+    { season: '1982-1983', gp: 19, g: 1, a: 3, pts: 4, pm: -1, team: 'nyi' },
+    { season: '1983-1984', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'nyi' },
+  ],
+  'waynepresley': [
+    { season: '1988-1989', gp: 14, g: 7, a: 5, pts: 12, pm: 4, team: 'chi' },
+  ],
+  'waynevandorp': [
+    { season: '1986-1987', gp: 3, g: 0, a: 0, pts: 0, pm: 0, team: 'edm' },
+    { season: '1989-1990', gp: 8, g: 0, a: 0, pts: 0, pm: -1, team: 'chi' },
+  ],
+  'wendelclark': [
+    { season: '1985-1986', gp: 10, g: 5, a: 1, pts: 6, pm: 1, team: 'tor' },
+    { season: '1986-1987', gp: 13, g: 6, a: 5, pts: 11, pm: 5, team: 'tor' },
+    { season: '1989-1990', gp: 5, g: 1, a: 1, pts: 2, pm: -2, team: 'tor' },
+  ],
+  'wendellyoung': [
+    { season: '1985-1986', gp: 1, w: 6, l: 12, sv_pct: 1.0, gaa: 1.0, so: 0, team: 'van' },
+  ],
+  'williehuber': [
+    { season: '1984-1985', gp: 2, g: 1, a: 0, pts: 1, pm: -1, team: 'nyr' },
+    { season: '1985-1986', gp: 16, g: 3, a: 2, pts: 5, pm: -4, team: 'nyr' },
+    { season: '1987-1988', gp: 5, g: 0, a: 0, pts: 0, pm: -3, team: 'phi' },
+  ],
+  'williplett': [
+    { season: '1980-1981', gp: 15, g: 8, a: 4, pts: 12, pm: -4, team: 'cgy' },
+    { season: '1981-1982', gp: 3, g: 1, a: 2, pts: 3, pm: 1, team: 'cgy' },
+    { season: '1987-1988', gp: 17, g: 2, a: 4, pts: 6, pm: 5, team: 'bos' },
+  ],
+  'willylindström': [
+    { season: '1982-1983', gp: 16, g: 2, a: 11, pts: 13, pm: 12, team: 'edm' },
+    { season: '1983-1984', gp: 19, g: 5, a: 5, pts: 10, pm: 7, team: 'edm' },
+    { season: '1984-1985', gp: 18, g: 5, a: 1, pts: 6, pm: 4, team: 'edm' },
+  ],
+  'yvescourteau': [
+    { season: '1985-1986', gp: 1, g: 0, a: 0, pts: 0, pm: -1, team: 'cgy' },
+  ],
+  'yvonlambert': [
+    { season: '1980-1981', gp: 3, g: 0, a: 0, pts: 0, pm: -5, team: 'mtl' },
+    { season: '1981-1982', gp: 4, g: 3, a: 0, pts: 3, pm: 2, team: 'buf' },
+  ],
+  'éricdesjardins': [
+    { season: '1988-1989', gp: 14, g: 1, a: 1, pts: 2, pm: 0, team: 'mtl' },
+    { season: '1989-1990', gp: 6, g: 0, a: 0, pts: 0, pm: 0, team: 'mtl' },
+  ],
+};

@@ -1,0 +1,2200 @@
+export const PLAYER_PLAYOFF_SEASONS = {
+  'abdemarco': [
+    { season: '1971-1972', gp: 4, g: 0, a: 1, pts: 1, pm: 2, team: 'nyr' },
+    { season: '1972-1973', gp: 4, g: 1, a: 1, pts: 2, pm: -4, team: 'stl' },
+    { season: '1975-1976', gp: 9, g: 0, a: 0, pts: 0, pm: -3, team: 'lak' },
+    { season: '1976-1977', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'lak' },
+  ],
+  'alarbour': [
+    { season: '1970-1971', gp: 6, g: 0, a: 0, pts: 0, pm: 0, team: 'stl' },
+  ],
+  'alextidey': [
+    { season: '1976-1977', gp: 2, g: 0, a: 0, pts: 0, pm: 0, team: 'buf' },
+  ],
+  'alhamilton': [
+    { season: '1979-1980', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'edm' },
+  ],
+  'alhill': [
+    { season: '1979-1980', gp: 19, g: 3, a: 5, pts: 8, pm: 3, team: 'phi' },
+  ],
+  'almacadam': [
+    { season: '1973-1974', gp: 1, g: 0, a: 0, pts: 0, pm: -1, team: 'phi' },
+  ],
+  'almcdonough': [
+    { season: '1971-1972', gp: 4, g: 0, a: 1, pts: 1, pm: -5, team: 'pit' },
+  ],
+  'alsecord': [
+    { season: '1979-1980', gp: 10, g: 0, a: 3, pts: 3, pm: 5, team: 'bos' },
+  ],
+  'alsims': [
+    { season: '1976-1977', gp: 2, g: 0, a: 0, pts: 0, pm: -3, team: 'bos' },
+    { season: '1978-1979', gp: 11, g: 0, a: 2, pts: 2, pm: 3, team: 'bos' },
+  ],
+  'alsmith': [
+    { season: '1975-1976', gp: 1, w: 1, l: 7, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'buf' },
+    { season: '1975-1976', gp: 1, w: 10, l: 13, sv_pct: 2.0, gaa: 0.0, so: 2, team: 'buf' },
+  ],
+  'andershedberg': [
+    { season: '1979-1980', gp: 9, g: 3, a: 2, pts: 5, pm: 0, team: 'nyr' },
+  ],
+  'andréboudrias': [
+    { season: '1974-1975', gp: 5, g: 1, a: 0, pts: 1, pm: -3, team: 'van' },
+  ],
+  'andrédupont': [
+    { season: '1972-1973', gp: 11, g: 1, a: 2, pts: 3, pm: -4, team: 'phi' },
+    { season: '1974-1975', gp: 17, g: 3, a: 2, pts: 5, pm: 3, team: 'phi' },
+    { season: '1976-1977', gp: 10, g: 1, a: 1, pts: 2, pm: -4, team: 'phi' },
+    { season: '1977-1978', gp: 12, g: 2, a: 1, pts: 3, pm: 4, team: 'phi' },
+  ],
+  'andrélacroix': [
+    { season: '1970-1971', gp: 4, g: 0, a: 2, pts: 2, pm: -1, team: 'phi' },
+  ],
+  'andrésavard': [
+    { season: '1973-1974', gp: 16, g: 3, a: 2, pts: 5, pm: 3, team: 'bos' },
+    { season: '1974-1975', gp: 3, g: 1, a: 1, pts: 2, pm: 4, team: 'bos' },
+    { season: '1976-1977', gp: 6, g: 0, a: 1, pts: 1, pm: -1, team: 'buf' },
+    { season: '1978-1979', gp: 3, g: 0, a: 2, pts: 2, pm: 2, team: 'buf' },
+  ],
+  'andréstlaurent': [
+    { season: '1975-1976', gp: 13, g: 1, a: 5, pts: 6, pm: -2, team: 'nyi' },
+    { season: '1976-1977', gp: 12, g: 1, a: 2, pts: 3, pm: -2, team: 'nyi' },
+    { season: '1977-1978', gp: 7, g: 1, a: 1, pts: 2, pm: -5, team: 'det' },
+    { season: '1979-1980', gp: 4, g: 1, a: 0, pts: 1, pm: -4, team: 'lak' },
+  ],
+  'barclayplager': [
+    { season: '1975-1976', gp: 1, g: 0, a: 0, pts: 0, pm: -1, team: 'stl' },
+  ],
+  'barryashbee': [
+    { season: '1972-1973', gp: 11, g: 0, a: 4, pts: 4, pm: 3, team: 'phi' },
+    { season: '1973-1974', gp: 6, g: 0, a: 0, pts: 0, pm: 5, team: 'phi' },
+  ],
+  'barrylong': [
+    { season: '1973-1974', gp: 5, g: 0, a: 1, pts: 1, pm: -3, team: 'lak' },
+  ],
+  'barrywilkins': [
+    { season: '1974-1975', gp: 3, g: 0, a: 0, pts: 0, pm: 0, team: 'pit' },
+  ],
+  'behnwilson': [
+    { season: '1979-1980', gp: 19, g: 4, a: 9, pts: 13, pm: 6, team: 'phi' },
+  ],
+  'berniefederko': [
+    { season: '1979-1980', gp: 3, g: 1, a: 0, pts: 1, pm: -5, team: 'stl' },
+  ],
+  'bernieparent': [
+    { season: '1970-1971', gp: 4, w: 11, l: 16, sv_pct: 1.0, gaa: 0.0, so: 1, team: 'tor' },
+    { season: '1971-1972', gp: 4, w: 8, l: 9, sv_pct: 1.0, gaa: 0.0, so: 1, team: 'tor' },
+    { season: '1971-1972', gp: 4, w: 12, l: 13, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'tor' },
+    { season: '1973-1974', gp: 17, w: 11, l: 22, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'phi' },
+    { season: '1973-1974', gp: 17, w: 17, l: 14, sv_pct: 0.0, gaa: 0.0, so: 4, team: 'phi' },
+    { season: '1974-1975', gp: 15, w: 0, l: 3, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'phi' },
+    { season: '1975-1976', gp: 8, w: 13, l: 19, sv_pct: 0.0, gaa: 0.0, so: 3, team: 'phi' },
+    { season: '1977-1978', gp: 12, w: 14, l: 16, sv_pct: 2.0, gaa: 1.0, so: 1, team: 'phi' },
+  ],
+  'bertmarshall': [
+    { season: '1974-1975', gp: 17, g: 2, a: 5, pts: 7, pm: 1, team: 'nyi' },
+    { season: '1975-1976', gp: 13, g: 1, a: 3, pts: 4, pm: -5, team: 'nyi' },
+    { season: '1976-1977', gp: 6, g: 0, a: 0, pts: 0, pm: -7, team: 'nyi' },
+    { season: '1977-1978', gp: 7, g: 0, a: 2, pts: 2, pm: -1, team: 'nyi' },
+  ],
+  'bertwilson': [
+    { season: '1976-1977', gp: 8, g: 0, a: 2, pts: 2, pm: -2, team: 'lak' },
+    { season: '1977-1978', gp: 2, g: 0, a: 0, pts: 0, pm: 0, team: 'lak' },
+    { season: '1979-1980', gp: 2, g: 0, a: 0, pts: 0, pm: 1, team: 'lak' },
+  ],
+  'billbarber': [
+    { season: '1972-1973', gp: 11, g: 3, a: 2, pts: 5, pm: -2, team: 'phi' },
+    { season: '1973-1974', gp: 17, g: 3, a: 6, pts: 9, pm: 2, team: 'phi' },
+    { season: '1974-1975', gp: 17, g: 6, a: 9, pts: 15, pm: 6, team: 'phi' },
+    { season: '1975-1976', gp: 16, g: 6, a: 7, pts: 13, pm: 9, team: 'phi' },
+    { season: '1976-1977', gp: 10, g: 1, a: 4, pts: 5, pm: -1, team: 'phi' },
+    { season: '1977-1978', gp: 12, g: 6, a: 3, pts: 9, pm: -2, team: 'phi' },
+    { season: '1979-1980', gp: 19, g: 12, a: 9, pts: 21, pm: 10, team: 'phi' },
+  ],
+  'billclement': [
+    { season: '1972-1973', gp: 2, g: 0, a: 0, pts: 0, pm: 0, team: 'phi' },
+  ],
+  'billcollins': [
+    { season: '1974-1975', gp: 2, g: 1, a: 0, pts: 1, pm: -2, team: 'stl' },
+  ],
+  'billderlago': [
+    { season: '1979-1980', gp: 3, g: 0, a: 0, pts: 0, pm: -4, team: 'tor' },
+  ],
+  'billfairbairn': [
+    { season: '1970-1971', gp: 3, g: 0, a: 0, pts: 0, pm: 0, team: 'nyr' },
+    { season: '1971-1972', gp: 16, g: 5, a: 7, pts: 12, pm: 6, team: 'nyr' },
+    { season: '1972-1973', gp: 10, g: 1, a: 8, pts: 9, pm: 4, team: 'nyr' },
+  ],
+  'billflett': [
+    { season: '1972-1973', gp: 11, g: 3, a: 4, pts: 7, pm: -2, team: 'phi' },
+    { season: '1973-1974', gp: 17, g: 0, a: 6, pts: 6, pm: 3, team: 'phi' },
+    { season: '1974-1975', gp: 5, g: 0, a: 0, pts: 0, pm: 0, team: 'tor' },
+  ],
+  'billhajt': [
+    { season: '1974-1975', gp: 17, g: 1, a: 4, pts: 5, pm: -4, team: 'buf' },
+    { season: '1977-1978', gp: 8, g: 0, a: 0, pts: 0, pm: 0, team: 'buf' },
+  ],
+  'billlesuk': [
+    { season: '1970-1971', gp: 4, g: 1, a: 0, pts: 1, pm: -3, team: 'phi' },
+  ],
+  'billlochead': [
+    { season: '1977-1978', gp: 7, g: 3, a: 0, pts: 3, pm: 3, team: 'det' },
+  ],
+  'billmccreary': [
+    { season: '1970-1971', gp: 6, g: 1, a: 2, pts: 3, pm: 4, team: 'stl' },
+  ],
+  'billnyrop': [
+    { season: '1976-1977', gp: 8, g: 1, a: 0, pts: 1, pm: 9, team: 'mtl' },
+    { season: '1977-1978', gp: 12, g: 0, a: 4, pts: 4, pm: 4, team: 'mtl' },
+  ],
+  'billplager': [
+    { season: '1971-1972', gp: 11, g: 0, a: 0, pts: 0, pm: -2, team: 'stl' },
+  ],
+  'billstewart': [
+    { season: '1978-1979', gp: 1, g: 0, a: 1, pts: 1, pm: -1, team: 'buf' },
+  ],
+  'billsutherland': [
+    { season: '1970-1971', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'stl' },
+  ],
+  'billyharris': [
+    { season: '1974-1975', gp: 17, g: 3, a: 7, pts: 10, pm: -5, team: 'nyi' },
+    { season: '1975-1976', gp: 13, g: 5, a: 2, pts: 7, pm: -3, team: 'nyi' },
+    { season: '1976-1977', gp: 12, g: 7, a: 7, pts: 14, pm: 7, team: 'nyi' },
+    { season: '1977-1978', gp: 7, g: 0, a: 0, pts: 0, pm: -4, team: 'nyi' },
+  ],
+  'billymacmillan': [
+    { season: '1975-1976', gp: 13, g: 4, a: 2, pts: 6, pm: 4, team: 'nyi' },
+    { season: '1976-1977', gp: 12, g: 2, a: 0, pts: 2, pm: -1, team: 'nyi' },
+  ],
+  'billysmith': [
+    { season: '1974-1975', gp: 6, w: 2, l: 28, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'nyi' },
+    { season: '1974-1975', gp: 6, w: 1, l: 4, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'nyi' },
+    { season: '1976-1977', gp: 10, w: 4, l: 18, sv_pct: 0.0, gaa: 1.0, so: 0, team: 'nyi' },
+    { season: '1977-1978', gp: 1, w: 7, l: 16, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'nyi' },
+    { season: '1978-1979', gp: 5, w: 5, l: 9, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'nyi' },
+    { season: '1978-1979', gp: 5, w: 2, l: 9, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'nyi' },
+  ],
+  'blainestoughton': [
+    { season: '1974-1975', gp: 7, g: 4, a: 2, pts: 6, pm: -1, team: 'tor' },
+  ],
+  'blairchapman': [
+    { season: '1976-1977', gp: 3, g: 1, a: 1, pts: 2, pm: -2, team: 'pit' },
+    { season: '1978-1979', gp: 7, g: 1, a: 0, pts: 1, pm: -2, team: 'pit' },
+  ],
+  'blakedunlop': [
+    { season: '1979-1980', gp: 3, g: 0, a: 2, pts: 2, pm: -1, team: 'stl' },
+  ],
+  'bobbaun': [
+    { season: '1970-1971', gp: 6, g: 0, a: 1, pts: 1, pm: -2, team: 'tor' },
+    { season: '1971-1972', gp: 5, g: 0, a: 0, pts: 0, pm: -4, team: 'tor' },
+  ],
+  'bobberry': [
+    { season: '1973-1974', gp: 5, g: 0, a: 0, pts: 0, pm: -4, team: 'lak' },
+    { season: '1975-1976', gp: 9, g: 1, a: 1, pts: 2, pm: -2, team: 'lak' },
+    { season: '1976-1977', gp: 9, g: 0, a: 3, pts: 3, pm: -4, team: 'lak' },
+  ],
+  'bobbourne': [
+    { season: '1974-1975', gp: 9, g: 1, a: 2, pts: 3, pm: -2, team: 'nyi' },
+    { season: '1977-1978', gp: 7, g: 2, a: 3, pts: 5, pm: 1, team: 'nyi' },
+    { season: '1979-1980', gp: 21, g: 10, a: 10, pts: 20, pm: 2, team: 'nyi' },
+  ],
+  'bobbyclarke': [
+    { season: '1972-1973', gp: 11, g: 2, a: 6, pts: 8, pm: -1, team: 'phi' },
+    { season: '1973-1974', gp: 17, g: 5, a: 11, pts: 16, pm: 1, team: 'phi' },
+    { season: '1974-1975', gp: 17, g: 4, a: 12, pts: 16, pm: 6, team: 'phi' },
+    { season: '1975-1976', gp: 16, g: 2, a: 14, pts: 16, pm: 11, team: 'phi' },
+    { season: '1976-1977', gp: 10, g: 5, a: 5, pts: 10, pm: 0, team: 'phi' },
+    { season: '1977-1978', gp: 12, g: 4, a: 7, pts: 11, pm: -5, team: 'phi' },
+    { season: '1979-1980', gp: 19, g: 8, a: 12, pts: 20, pm: 10, team: 'phi' },
+  ],
+  'bobbylalonde': [
+    { season: '1974-1975', gp: 5, g: 0, a: 0, pts: 0, pm: -4, team: 'van' },
+    { season: '1975-1976', gp: 1, g: 0, a: 0, pts: 0, pm: -2, team: 'van' },
+    { season: '1979-1980', gp: 4, g: 0, a: 1, pts: 1, pm: 1, team: 'bos' },
+  ],
+  'bobbyorr': [
+    { season: '1971-1972', gp: 15, g: 5, a: 19, pts: 24, pm: 20, team: 'bos' },
+    { season: '1972-1973', gp: 5, g: 1, a: 1, pts: 2, pm: -4, team: 'bos' },
+    { season: '1973-1974', gp: 16, g: 4, a: 14, pts: 18, pm: 7, team: 'bos' },
+    { season: '1974-1975', gp: 3, g: 1, a: 5, pts: 6, pm: 7, team: 'bos' },
+  ],
+  'bobbyrousseau': [
+    { season: '1971-1972', gp: 16, g: 6, a: 11, pts: 17, pm: 4, team: 'nyr' },
+    { season: '1972-1973', gp: 10, g: 2, a: 3, pts: 5, pm: 1, team: 'nyr' },
+  ],
+  'bobbyschmautz': [
+    { season: '1973-1974', gp: 16, g: 3, a: 6, pts: 9, pm: 13, team: 'bos' },
+    { season: '1974-1975', gp: 3, g: 1, a: 5, pts: 6, pm: 0, team: 'bos' },
+    { season: '1975-1976', gp: 11, g: 2, a: 8, pts: 10, pm: 8, team: 'bos' },
+    { season: '1977-1978', gp: 15, g: 7, a: 8, pts: 15, pm: 3, team: 'bos' },
+    { season: '1978-1979', gp: 11, g: 2, a: 2, pts: 4, pm: -1, team: 'bos' },
+  ],
+  'bobbysheehan': [
+    { season: '1970-1971', gp: 6, g: 0, a: 0, pts: 0, pm: -4, team: 'mtl' },
+    { season: '1978-1979', gp: 15, g: 4, a: 3, pts: 7, pm: 1, team: 'nyr' },
+  ],
+  'bobdailey': [
+    { season: '1974-1975', gp: 5, g: 1, a: 3, pts: 4, pm: 0, team: 'van' },
+    { season: '1975-1976', gp: 2, g: 1, a: 1, pts: 2, pm: -1, team: 'van' },
+    { season: '1976-1977', gp: 10, g: 4, a: 9, pts: 13, pm: 11, team: 'phi' },
+    { season: '1978-1979', gp: 8, g: 1, a: 2, pts: 3, pm: 0, team: 'phi' },
+  ],
+  'bobgainey': [
+    { season: '1974-1975', gp: 11, g: 2, a: 4, pts: 6, pm: 7, team: 'mtl' },
+    { season: '1976-1977', gp: 14, g: 4, a: 1, pts: 5, pm: 2, team: 'mtl' },
+    { season: '1979-1980', gp: 10, g: 1, a: 1, pts: 2, pm: 2, team: 'mtl' },
+  ],
+  'bobgassoff': [
+    { season: '1974-1975', gp: 2, g: 0, a: 0, pts: 0, pm: -2, team: 'stl' },
+    { season: '1975-1976', gp: 3, g: 0, a: 0, pts: 0, pm: 0, team: 'stl' },
+    { season: '1976-1977', gp: 4, g: 0, a: 1, pts: 1, pm: 0, team: 'stl' },
+  ],
+  'bobhess': [
+    { season: '1974-1975', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'stl' },
+    { season: '1976-1977', gp: 1, g: 0, a: 0, pts: 0, pm: -2, team: 'stl' },
+  ],
+  'bobkelly': [
+    { season: '1970-1971', gp: 4, g: 1, a: 0, pts: 1, pm: 0, team: 'phi' },
+    { season: '1974-1975', gp: 9, g: 5, a: 3, pts: 8, pm: 1, team: 'pit' },
+    { season: '1974-1975', gp: 16, g: 3, a: 3, pts: 6, pm: 8, team: 'phi' },
+    { season: '1976-1977', gp: 3, g: 1, a: 0, pts: 1, pm: -1, team: 'pit' },
+    { season: '1977-1978', gp: 12, g: 3, a: 5, pts: 8, pm: 8, team: 'phi' },
+    { season: '1978-1979', gp: 8, g: 1, a: 1, pts: 2, pm: -5, team: 'phi' },
+    { season: '1979-1980', gp: 19, g: 1, a: 1, pts: 2, pm: -1, team: 'phi' },
+  ],
+  'boblorimer': [
+    { season: '1978-1979', gp: 10, g: 1, a: 3, pts: 4, pm: 8, team: 'nyi' },
+    { season: '1979-1980', gp: 21, g: 1, a: 3, pts: 4, pm: 12, team: 'nyi' },
+  ],
+  'bobmacmillan': [
+    { season: '1976-1977', gp: 4, g: 0, a: 1, pts: 1, pm: -4, team: 'stl' },
+  ],
+  'bobmanno': [
+    { season: '1978-1979', gp: 3, g: 0, a: 1, pts: 1, pm: -1, team: 'van' },
+  ],
+  'bobmiller': [
+    { season: '1978-1979', gp: 11, g: 1, a: 1, pts: 2, pm: 2, team: 'bos' },
+    { season: '1979-1980', gp: 10, g: 3, a: 2, pts: 5, pm: 7, team: 'bos' },
+  ],
+  'bobmongrain': [
+    { season: '1979-1980', gp: 9, g: 1, a: 2, pts: 3, pm: -2, team: 'buf' },
+  ],
+  'bobmurdoch': [
+    { season: '1970-1971', gp: 5, g: 0, a: 0, pts: 0, pm: 0, team: 'mtl' },
+    { season: '1971-1972', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'mtl' },
+    { season: '1972-1973', gp: 13, g: 0, a: 3, pts: 3, pm: 2, team: 'mtl' },
+    { season: '1973-1974', gp: 5, g: 0, a: 0, pts: 0, pm: 0, team: 'lak' },
+    { season: '1976-1977', gp: 9, g: 2, a: 3, pts: 5, pm: -2, team: 'lak' },
+    { season: '1977-1978', gp: 2, g: 0, a: 1, pts: 1, pm: -4, team: 'lak' },
+  ],
+  'bobneely': [
+    { season: '1973-1974', gp: 4, g: 1, a: 3, pts: 4, pm: 0, team: 'tor' },
+    { season: '1974-1975', gp: 3, g: 0, a: 0, pts: 0, pm: -1, team: 'tor' },
+    { season: '1976-1977', gp: 9, g: 1, a: 3, pts: 4, pm: -4, team: 'tor' },
+  ],
+  'bobnevin': [
+    { season: '1970-1971', gp: 13, g: 5, a: 3, pts: 8, pm: -7, team: 'nyr' },
+    { season: '1973-1974', gp: 5, g: 1, a: 0, pts: 1, pm: -2, team: 'lak' },
+  ],
+  'bobnystrom': [
+    { season: '1974-1975', gp: 17, g: 1, a: 3, pts: 4, pm: -3, team: 'nyi' },
+    { season: '1976-1977', gp: 12, g: 0, a: 2, pts: 2, pm: -2, team: 'nyi' },
+    { season: '1977-1978', gp: 7, g: 3, a: 1, pts: 4, pm: 0, team: 'nyi' },
+    { season: '1978-1979', gp: 10, g: 3, a: 2, pts: 5, pm: 2, team: 'nyi' },
+    { season: '1979-1980', gp: 20, g: 9, a: 9, pts: 18, pm: -3, team: 'nyi' },
+  ],
+  'bobparadise': [
+    { season: '1978-1979', gp: 2, g: 0, a: 0, pts: 0, pm: 0, team: 'pit' },
+  ],
+  'bobplager': [
+    { season: '1970-1971', gp: 6, g: 0, a: 2, pts: 2, pm: -1, team: 'stl' },
+    { season: '1971-1972', gp: 11, g: 1, a: 4, pts: 5, pm: -7, team: 'stl' },
+    { season: '1975-1976', gp: 3, g: 0, a: 0, pts: 0, pm: 1, team: 'stl' },
+    { season: '1976-1977', gp: 4, g: 0, a: 0, pts: 0, pm: -4, team: 'stl' },
+  ],
+  'bobsauvé': [
+    { season: '1978-1979', gp: 3, w: 3, l: 18, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'buf' },
+    { season: '1979-1980', gp: 8, w: 10, l: 12, sv_pct: 1.0, gaa: 0.0, so: 2, team: 'buf' },
+  ],
+  'bobstewart': [
+    { season: '1979-1980', gp: 5, g: 1, a: 1, pts: 2, pm: -1, team: 'pit' },
+  ],
+  'bradpark': [
+    { season: '1971-1972', gp: 16, g: 4, a: 7, pts: 11, pm: 5, team: 'nyr' },
+    { season: '1972-1973', gp: 10, g: 2, a: 5, pts: 7, pm: 3, team: 'nyr' },
+    { season: '1973-1974', gp: 13, g: 4, a: 8, pts: 12, pm: 0, team: 'nyr' },
+    { season: '1975-1976', gp: 11, g: 3, a: 8, pts: 11, pm: -3, team: 'bos' },
+    { season: '1977-1978', gp: 15, g: 9, a: 11, pts: 20, pm: 13, team: 'bos' },
+    { season: '1978-1979', gp: 11, g: 1, a: 4, pts: 5, pm: 3, team: 'bos' },
+  ],
+  'bradselwood': [
+    { season: '1971-1972', gp: 5, g: 0, a: 0, pts: 0, pm: -5, team: 'tor' },
+  ],
+  'brentashton': [
+    { season: '1979-1980', gp: 4, g: 1, a: 0, pts: 1, pm: -1, team: 'van' },
+  ],
+  'brenthughes': [
+    { season: '1970-1971', gp: 4, g: 0, a: 0, pts: 0, pm: -3, team: 'phi' },
+  ],
+  'brettcallighen': [
+    { season: '1979-1980', gp: 3, g: 0, a: 2, pts: 2, pm: -2, team: 'edm' },
+  ],
+  'brianengblom': [
+    { season: '1976-1977', gp: 2, g: 0, a: 0, pts: 0, pm: 0, team: 'mtl' },
+    { season: '1978-1979', gp: 16, g: 0, a: 1, pts: 1, pm: 0, team: 'mtl' },
+  ],
+  'brianglennie': [
+    { season: '1970-1971', gp: 3, g: 0, a: 0, pts: 0, pm: 0, team: 'tor' },
+    { season: '1971-1972', gp: 5, g: 0, a: 0, pts: 0, pm: -2, team: 'tor' },
+    { season: '1973-1974', gp: 3, g: 0, a: 0, pts: 0, pm: -1, team: 'tor' },
+    { season: '1975-1976', gp: 6, g: 0, a: 1, pts: 1, pm: 0, team: 'tor' },
+    { season: '1977-1978', gp: 13, g: 0, a: 0, pts: 0, pm: -2, team: 'tor' },
+  ],
+  'brianpropp': [
+    { season: '1979-1980', gp: 19, g: 5, a: 10, pts: 15, pm: 12, team: 'phi' },
+  ],
+  'brianspencer': [
+    { season: '1970-1971', gp: 6, g: 0, a: 1, pts: 1, pm: 0, team: 'tor' },
+    { season: '1974-1975', gp: 15, g: 0, a: 4, pts: 4, pm: -3, team: 'buf' },
+    { season: '1975-1976', gp: 9, g: 1, a: 0, pts: 1, pm: 2, team: 'buf' },
+    { season: '1976-1977', gp: 6, g: 0, a: 0, pts: 0, pm: 0, team: 'buf' },
+  ],
+  'briansutter': [
+    { season: '1976-1977', gp: 4, g: 1, a: 0, pts: 1, pm: -2, team: 'stl' },
+    { season: '1979-1980', gp: 3, g: 0, a: 0, pts: 0, pm: -5, team: 'stl' },
+  ],
+  'britselby': [
+    { season: '1970-1971', gp: 1, g: 0, a: 0, pts: 0, pm: -1, team: 'stl' },
+  ],
+  'bruceaffleck': [
+    { season: '1974-1975', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'stl' },
+  ],
+  'brucecowick': [
+    { season: '1973-1974', gp: 8, g: 0, a: 0, pts: 0, pm: -1, team: 'phi' },
+  ],
+  'brucegamble': [
+    { season: '1970-1971', gp: 2, w: 21, l: 12, sv_pct: 3.0, gaa: 0.0, so: 3, team: 'phi' },
+    { season: '1970-1971', gp: 2, w: 4, l: 22, sv_pct: 2.0, gaa: 0.0, so: 0, team: 'phi' },
+  ],
+  'brucemacgregor': [
+    { season: '1970-1971', gp: 12, g: 0, a: 4, pts: 4, pm: -1, team: 'nyr' },
+    { season: '1972-1973', gp: 10, g: 2, a: 2, pts: 4, pm: -1, team: 'nyr' },
+    { season: '1973-1974', gp: 13, g: 6, a: 2, pts: 8, pm: 2, team: 'nyr' },
+  ],
+  'bryanmaxwell': [
+    { season: '1979-1980', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'stl' },
+  ],
+  'bryantrottier': [
+    { season: '1975-1976', gp: 13, g: 1, a: 7, pts: 8, pm: -2, team: 'nyi' },
+    { season: '1976-1977', gp: 12, g: 2, a: 8, pts: 10, pm: 4, team: 'nyi' },
+    { season: '1977-1978', gp: 7, g: 0, a: 3, pts: 3, pm: 0, team: 'nyi' },
+    { season: '1978-1979', gp: 10, g: 2, a: 4, pts: 6, pm: 3, team: 'nyi' },
+    { season: '1979-1980', gp: 21, g: 12, a: 17, pts: 29, pm: 8, team: 'nyi' },
+  ],
+  'bryanwatson': [
+    { season: '1971-1972', gp: 4, g: 0, a: 0, pts: 0, pm: -5, team: 'pit' },
+  ],
+  'butchgoring': [
+    { season: '1973-1974', gp: 5, g: 0, a: 1, pts: 1, pm: -1, team: 'lak' },
+    { season: '1974-1975', gp: 3, g: 0, a: 0, pts: 0, pm: -1, team: 'lak' },
+    { season: '1975-1976', gp: 9, g: 2, a: 3, pts: 5, pm: -2, team: 'lak' },
+    { season: '1976-1977', gp: 9, g: 7, a: 5, pts: 12, pm: -2, team: 'lak' },
+    { season: '1979-1980', gp: 21, g: 7, a: 12, pts: 19, pm: 8, team: 'nyi' },
+  ],
+  'börjesalming': [
+    { season: '1973-1974', gp: 4, g: 0, a: 1, pts: 1, pm: -2, team: 'tor' },
+    { season: '1975-1976', gp: 10, g: 3, a: 4, pts: 7, pm: -2, team: 'tor' },
+    { season: '1978-1979', gp: 6, g: 0, a: 1, pts: 1, pm: -2, team: 'tor' },
+    { season: '1979-1980', gp: 3, g: 1, a: 1, pts: 2, pm: -5, team: 'tor' },
+  ],
+  'carlbrewer': [
+    { season: '1970-1971', gp: 5, g: 0, a: 2, pts: 2, pm: -1, team: 'stl' },
+  ],
+  'carolvadnais': [
+    { season: '1971-1972', gp: 15, g: 0, a: 2, pts: 2, pm: 2, team: 'bos' },
+    { season: '1973-1974', gp: 16, g: 1, a: 12, pts: 13, pm: 7, team: 'bos' },
+    { season: '1974-1975', gp: 3, g: 1, a: 5, pts: 6, pm: 5, team: 'bos' },
+    { season: '1977-1978', gp: 3, g: 0, a: 2, pts: 2, pm: -1, team: 'nyr' },
+    { season: '1978-1979', gp: 18, g: 2, a: 9, pts: 11, pm: 17, team: 'nyr' },
+    { season: '1979-1980', gp: 9, g: 1, a: 2, pts: 3, pm: 3, team: 'nyr' },
+  ],
+  'charliesimmer': [
+    { season: '1978-1979', gp: 2, g: 1, a: 0, pts: 1, pm: -3, team: 'lak' },
+    { season: '1979-1980', gp: 3, g: 2, a: 0, pts: 2, pm: -3, team: 'lak' },
+  ],
+  'chrisevans': [
+    { season: '1972-1973', gp: 5, g: 0, a: 1, pts: 1, pm: -1, team: 'stl' },
+  ],
+  'chrisnilan': [
+    { season: '1979-1980', gp: 5, g: 0, a: 0, pts: 0, pm: 0, team: 'mtl' },
+  ],
+  'chrisoddleifson': [
+    { season: '1974-1975', gp: 5, g: 0, a: 3, pts: 3, pm: -3, team: 'van' },
+    { season: '1975-1976', gp: 2, g: 1, a: 2, pts: 3, pm: 1, team: 'van' },
+    { season: '1978-1979', gp: 3, g: 0, a: 1, pts: 1, pm: -4, team: 'van' },
+    { season: '1979-1980', gp: 4, g: 0, a: 0, pts: 0, pm: -2, team: 'van' },
+  ],
+  'christianbordeleau': [
+    { season: '1970-1971', gp: 5, g: 0, a: 1, pts: 1, pm: 1, team: 'stl' },
+  ],
+  'chuckarnason': [
+    { season: '1974-1975', gp: 9, g: 2, a: 4, pts: 6, pm: 0, team: 'pit' },
+  ],
+  'chucklefley': [
+    { season: '1970-1971', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'mtl' },
+    { season: '1972-1973', gp: 17, g: 3, a: 5, pts: 8, pm: 9, team: 'mtl' },
+    { season: '1973-1974', gp: 6, g: 0, a: 1, pts: 1, pm: -3, team: 'mtl' },
+  ],
+  'clairealexander': [
+    { season: '1975-1976', gp: 9, g: 2, a: 4, pts: 6, pm: -7, team: 'tor' },
+  ],
+  'clarkgillies': [
+    { season: '1974-1975', gp: 17, g: 4, a: 2, pts: 6, pm: -2, team: 'nyi' },
+    { season: '1975-1976', gp: 13, g: 2, a: 4, pts: 6, pm: -1, team: 'nyi' },
+    { season: '1976-1977', gp: 12, g: 4, a: 4, pts: 8, pm: 5, team: 'nyi' },
+    { season: '1978-1979', gp: 10, g: 1, a: 2, pts: 3, pm: 2, team: 'nyi' },
+  ],
+  'claudelarose': [
+    { season: '1971-1972', gp: 6, g: 2, a: 1, pts: 3, pm: 1, team: 'mtl' },
+    { season: '1973-1974', gp: 5, g: 0, a: 2, pts: 2, pm: 4, team: 'mtl' },
+    { season: '1974-1975', gp: 2, g: 1, a: 1, pts: 2, pm: 2, team: 'stl' },
+    { season: '1976-1977', gp: 4, g: 1, a: 0, pts: 1, pm: -1, team: 'stl' },
+  ],
+  'colincampbell': [
+    { season: '1974-1975', gp: 9, g: 1, a: 3, pts: 4, pm: 3, team: 'pit' },
+    { season: '1975-1976', gp: 3, g: 0, a: 0, pts: 0, pm: -1, team: 'pit' },
+    { season: '1978-1979', gp: 7, g: 1, a: 4, pts: 5, pm: -2, team: 'pit' },
+    { season: '1979-1980', gp: 3, g: 0, a: 0, pts: 0, pm: 1, team: 'edm' },
+  ],
+  'craigcameron': [
+    { season: '1970-1971', gp: 6, g: 2, a: 0, pts: 2, pm: 3, team: 'stl' },
+  ],
+  'craigmactavish': [
+    { season: '1979-1980', gp: 10, g: 2, a: 3, pts: 5, pm: -2, team: 'bos' },
+  ],
+  'craigramsay': [
+    { season: '1972-1973', gp: 6, g: 1, a: 1, pts: 2, pm: -2, team: 'buf' },
+    { season: '1974-1975', gp: 17, g: 5, a: 7, pts: 12, pm: 2, team: 'buf' },
+    { season: '1975-1976', gp: 9, g: 1, a: 2, pts: 3, pm: 3, team: 'buf' },
+    { season: '1976-1977', gp: 6, g: 0, a: 4, pts: 4, pm: 2, team: 'buf' },
+    { season: '1977-1978', gp: 8, g: 3, a: 1, pts: 4, pm: 1, team: 'buf' },
+    { season: '1979-1980', gp: 10, g: 0, a: 6, pts: 6, pm: 2, team: 'buf' },
+  ],
+  'curtbennett': [
+    { season: '1971-1972', gp: 10, g: 0, a: 0, pts: 0, pm: -4, team: 'stl' },
+  ],
+  'dalemccourt': [
+    { season: '1977-1978', gp: 7, g: 4, a: 2, pts: 6, pm: 0, team: 'det' },
+  ],
+  'dalerolfe': [
+    { season: '1971-1972', gp: 16, g: 4, a: 3, pts: 7, pm: 10, team: 'nyr' },
+    { season: '1972-1973', gp: 8, g: 0, a: 5, pts: 5, pm: 2, team: 'nyr' },
+    { season: '1973-1974', gp: 13, g: 1, a: 8, pts: 9, pm: 3, team: 'nyr' },
+  ],
+  'dallassmith': [
+    { season: '1970-1971', gp: 7, g: 0, a: 3, pts: 3, pm: -3, team: 'bos' },
+    { season: '1971-1972', gp: 15, g: 0, a: 4, pts: 4, pm: 21, team: 'bos' },
+    { season: '1972-1973', gp: 5, g: 0, a: 2, pts: 2, pm: -4, team: 'bos' },
+    { season: '1973-1974', gp: 16, g: 1, a: 7, pts: 8, pm: 9, team: 'bos' },
+    { season: '1974-1975', gp: 3, g: 0, a: 2, pts: 2, pm: 0, team: 'bos' },
+  ],
+  'danmaloney': [
+    { season: '1977-1978', gp: 13, g: 1, a: 3, pts: 4, pm: 1, team: 'tor' },
+    { season: '1978-1979', gp: 6, g: 3, a: 3, pts: 6, pm: 3, team: 'tor' },
+  ],
+  'dannygare': [
+    { season: '1974-1975', gp: 17, g: 7, a: 6, pts: 13, pm: 0, team: 'buf' },
+    { season: '1975-1976', gp: 9, g: 5, a: 2, pts: 7, pm: 4, team: 'buf' },
+    { season: '1976-1977', gp: 4, g: 0, a: 0, pts: 0, pm: -4, team: 'buf' },
+    { season: '1977-1978', gp: 8, g: 4, a: 6, pts: 10, pm: 3, team: 'buf' },
+    { season: '1979-1980', gp: 14, g: 4, a: 7, pts: 11, pm: 2, team: 'buf' },
+  ],
+  'dannygrant': [
+    { season: '1977-1978', gp: 2, g: 0, a: 2, pts: 2, pm: -1, team: 'lak' },
+  ],
+  'dannyoshea': [
+    { season: '1972-1973', gp: 5, g: 0, a: 0, pts: 0, pm: -6, team: 'stl' },
+  ],
+  'darryledestrand': [
+    { season: '1973-1974', gp: 16, g: 1, a: 2, pts: 3, pm: 4, team: 'bos' },
+    { season: '1974-1975', gp: 3, g: 0, a: 1, pts: 1, pm: -1, team: 'bos' },
+    { season: '1976-1977', gp: 3, g: 0, a: 0, pts: 0, pm: -1, team: 'bos' },
+    { season: '1977-1978', gp: 2, g: 1, a: 1, pts: 2, pm: -1, team: 'lak' },
+    { season: '1978-1979', gp: 2, g: 0, a: 0, pts: 0, pm: -3, team: 'lak' },
+  ],
+  'darrylsittler': [
+    { season: '1971-1972', gp: 3, g: 0, a: 0, pts: 0, pm: -1, team: 'tor' },
+    { season: '1973-1974', gp: 4, g: 2, a: 1, pts: 3, pm: -1, team: 'tor' },
+    { season: '1974-1975', gp: 7, g: 2, a: 1, pts: 3, pm: -2, team: 'tor' },
+    { season: '1975-1976', gp: 10, g: 5, a: 7, pts: 12, pm: -4, team: 'tor' },
+    { season: '1976-1977', gp: 9, g: 5, a: 16, pts: 21, pm: -1, team: 'tor' },
+    { season: '1977-1978', gp: 13, g: 3, a: 8, pts: 11, pm: -3, team: 'tor' },
+    { season: '1978-1979', gp: 6, g: 5, a: 4, pts: 9, pm: 3, team: 'tor' },
+    { season: '1979-1980', gp: 3, g: 1, a: 2, pts: 3, pm: -1, team: 'tor' },
+  ],
+  'daveburrows': [
+    { season: '1971-1972', gp: 4, g: 0, a: 0, pts: 0, pm: -1, team: 'pit' },
+    { season: '1975-1976', gp: 3, g: 0, a: 0, pts: 0, pm: -2, team: 'pit' },
+    { season: '1976-1977', gp: 3, g: 0, a: 2, pts: 2, pm: 3, team: 'pit' },
+    { season: '1979-1980', gp: 3, g: 0, a: 1, pts: 1, pm: -4, team: 'tor' },
+  ],
+  'davedryden': [
+    { season: '1972-1973', gp: 2, w: 10, l: 27, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'buf' },
+    { season: '1972-1973', gp: 2, w: 13, l: 17, sv_pct: 2.0, gaa: 0.0, so: 1, team: 'buf' },
+  ],
+  'davedunn': [
+    { season: '1974-1975', gp: 7, g: 1, a: 1, pts: 2, pm: 0, team: 'tor' },
+  ],
+  'davefarrish': [
+    { season: '1977-1978', gp: 3, g: 0, a: 0, pts: 0, pm: -2, team: 'nyr' },
+    { season: '1978-1979', gp: 7, g: 0, a: 2, pts: 2, pm: 6, team: 'nyr' },
+  ],
+  'daveforbes': [
+    { season: '1975-1976', gp: 12, g: 1, a: 1, pts: 2, pm: -6, team: 'bos' },
+    { season: '1976-1977', gp: 14, g: 0, a: 1, pts: 1, pm: 2, team: 'bos' },
+  ],
+  'davehoyda': [
+    { season: '1977-1978', gp: 9, g: 0, a: 0, pts: 0, pm: 1, team: 'phi' },
+  ],
+  'davehutchison': [
+    { season: '1975-1976', gp: 9, g: 0, a: 3, pts: 3, pm: 0, team: 'lak' },
+    { season: '1978-1979', gp: 6, g: 0, a: 3, pts: 3, pm: 2, team: 'tor' },
+  ],
+  'davekeon': [
+    { season: '1970-1971', gp: 6, g: 3, a: 2, pts: 5, pm: 2, team: 'tor' },
+    { season: '1973-1974', gp: 4, g: 1, a: 2, pts: 3, pm: -2, team: 'tor' },
+    { season: '1974-1975', gp: 7, g: 0, a: 5, pts: 5, pm: 0, team: 'tor' },
+  ],
+  'davelangevin': [
+    { season: '1979-1980', gp: 21, g: 0, a: 3, pts: 3, pm: 3, team: 'nyi' },
+  ],
+  'davelewis': [
+    { season: '1975-1976', gp: 13, g: 0, a: 1, pts: 1, pm: -5, team: 'nyi' },
+    { season: '1978-1979', gp: 10, g: 0, a: 0, pts: 0, pm: 2, team: 'nyi' },
+    { season: '1979-1980', gp: 4, g: 0, a: 1, pts: 1, pm: -3, team: 'lak' },
+  ],
+  'davelumley': [
+    { season: '1979-1980', gp: 3, g: 1, a: 0, pts: 1, pm: -4, team: 'edm' },
+  ],
+  'davemaloney': [
+    { season: '1977-1978', gp: 3, g: 0, a: 0, pts: 0, pm: -2, team: 'nyr' },
+    { season: '1978-1979', gp: 17, g: 3, a: 4, pts: 7, pm: 11, team: 'nyr' },
+  ],
+  'davesalvian': [
+    { season: '1976-1977', gp: 1, g: 0, a: 1, pts: 1, pm: 1, team: 'nyi' },
+  ],
+  'daveschultz': [
+    { season: '1972-1973', gp: 11, g: 1, a: 0, pts: 1, pm: -2, team: 'phi' },
+    { season: '1974-1975', gp: 17, g: 2, a: 3, pts: 5, pm: 3, team: 'phi' },
+    { season: '1976-1977', gp: 9, g: 1, a: 1, pts: 2, pm: -1, team: 'lak' },
+    { season: '1978-1979', gp: 3, g: 0, a: 2, pts: 2, pm: 0, team: 'buf' },
+  ],
+  'davesemenko': [
+    { season: '1979-1980', gp: 3, g: 0, a: 0, pts: 0, pm: 1, team: 'edm' },
+  ],
+  'deanhopkins': [
+    { season: '1979-1980', gp: 4, g: 0, a: 1, pts: 1, pm: -1, team: 'lak' },
+  ],
+  'denisdupéré': [
+    { season: '1970-1971', gp: 6, g: 0, a: 0, pts: 0, pm: 0, team: 'tor' },
+    { season: '1971-1972', gp: 5, g: 0, a: 0, pts: 0, pm: -1, team: 'tor' },
+  ],
+  'denisherron': [
+    { season: '1976-1977', gp: 3, w: 10, l: 19, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'pit' },
+    { season: '1976-1977', gp: 3, w: 2, l: 20, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'pit' },
+    { season: '1978-1979', gp: 7, w: 9, l: 20, sv_pct: 0.0, gaa: 0.0, so: 2, team: 'pit' },
+    { season: '1978-1979', gp: 7, w: 8, l: 14, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'pit' },
+    { season: '1979-1980', gp: 5, w: 5, l: 14, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'mtl' },
+  ],
+  'denispotvin': [
+    { season: '1974-1975', gp: 17, g: 5, a: 9, pts: 14, pm: -5, team: 'nyi' },
+    { season: '1975-1976', gp: 13, g: 5, a: 14, pts: 19, pm: 9, team: 'nyi' },
+    { season: '1976-1977', gp: 12, g: 6, a: 4, pts: 10, pm: 12, team: 'nyi' },
+    { season: '1979-1980', gp: 21, g: 6, a: 13, pts: 19, pm: 10, team: 'nyi' },
+  ],
+  'dennishextall': [
+    { season: '1977-1978', gp: 7, g: 1, a: 1, pts: 2, pm: -6, team: 'det' },
+  ],
+  'denniskearns': [
+    { season: '1978-1979', gp: 3, g: 1, a: 1, pts: 2, pm: 0, team: 'van' },
+  ],
+  'dennisobrien': [
+    { season: '1977-1978', gp: 14, g: 0, a: 1, pts: 1, pm: -1, team: 'bos' },
+  ],
+  'dennisowchar': [
+    { season: '1974-1975', gp: 6, g: 0, a: 1, pts: 1, pm: 1, team: 'pit' },
+    { season: '1975-1976', gp: 2, g: 0, a: 0, pts: 0, pm: -2, team: 'pit' },
+  ],
+  'dennispolonich': [
+    { season: '1977-1978', gp: 7, g: 1, a: 0, pts: 1, pm: -8, team: 'det' },
+  ],
+  'dennisververgaert': [
+    { season: '1975-1976', gp: 2, g: 1, a: 0, pts: 1, pm: -1, team: 'van' },
+    { season: '1978-1979', gp: 3, g: 0, a: 2, pts: 2, pm: -1, team: 'phi' },
+  ],
+  'dereksanderson': [
+    { season: '1971-1972', gp: 11, g: 1, a: 1, pts: 2, pm: -3, team: 'bos' },
+    { season: '1974-1975', gp: 3, g: 0, a: 0, pts: 0, pm: -3, team: 'nyr' },
+  ],
+  'dereksmith': [
+    { season: '1975-1976', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'buf' },
+    { season: '1977-1978', gp: 8, g: 3, a: 3, pts: 6, pm: 1, team: 'buf' },
+    { season: '1979-1980', gp: 13, g: 5, a: 7, pts: 12, pm: 0, team: 'buf' },
+  ],
+  'dickredmond': [
+    { season: '1979-1980', gp: 10, g: 0, a: 3, pts: 3, pm: -2, team: 'bos' },
+  ],
+  'donashby': [
+    { season: '1976-1977', gp: 9, g: 1, a: 0, pts: 1, pm: -3, team: 'tor' },
+  ],
+  'donawrey': [
+    { season: '1970-1971', gp: 7, g: 0, a: 0, pts: 0, pm: 0, team: 'bos' },
+    { season: '1971-1972', gp: 15, g: 0, a: 4, pts: 4, pm: 1, team: 'bos' },
+    { season: '1972-1973', gp: 4, g: 0, a: 0, pts: 0, pm: -3, team: 'bos' },
+    { season: '1974-1975', gp: 11, g: 0, a: 6, pts: 6, pm: 8, team: 'mtl' },
+    { season: '1976-1977', gp: 3, g: 0, a: 1, pts: 1, pm: 2, team: 'pit' },
+  ],
+  'donedwards': [
+    { season: '1979-1980', gp: 6, w: 17, l: 16, sv_pct: 1.0, gaa: 0.0, so: 1, team: 'buf' },
+    { season: '1979-1980', gp: 6, w: 2, l: 1, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'buf' },
+  ],
+  'donhowse': [
+    { season: '1979-1980', gp: 2, g: 0, a: 0, pts: 0, pm: 0, team: 'lak' },
+  ],
+  'donkozak': [
+    { season: '1973-1974', gp: 5, g: 0, a: 0, pts: 0, pm: -3, team: 'lak' },
+    { season: '1975-1976', gp: 9, g: 1, a: 0, pts: 1, pm: -1, team: 'lak' },
+    { season: '1976-1977', gp: 9, g: 4, a: 1, pts: 5, pm: -3, team: 'lak' },
+  ],
+  'donlever': [
+    { season: '1978-1979', gp: 3, g: 2, a: 1, pts: 3, pm: -1, team: 'van' },
+  ],
+  'donluce': [
+    { season: '1972-1973', gp: 6, g: 1, a: 1, pts: 2, pm: -3, team: 'buf' },
+    { season: '1974-1975', gp: 16, g: 5, a: 8, pts: 13, pm: 3, team: 'buf' },
+    { season: '1975-1976', gp: 9, g: 4, a: 3, pts: 7, pm: 4, team: 'buf' },
+    { season: '1977-1978', gp: 8, g: 0, a: 2, pts: 2, pm: 1, team: 'buf' },
+    { season: '1978-1979', gp: 3, g: 1, a: 1, pts: 2, pm: 0, team: 'buf' },
+    { season: '1979-1980', gp: 14, g: 3, a: 3, pts: 6, pm: 1, team: 'buf' },
+  ],
+  'donmaloney': [
+    { season: '1978-1979', gp: 18, g: 7, a: 13, pts: 20, pm: 3, team: 'nyr' },
+  ],
+  'donmarcotte': [
+    { season: '1971-1972', gp: 14, g: 3, a: 0, pts: 3, pm: 4, team: 'bos' },
+    { season: '1972-1973', gp: 5, g: 1, a: 1, pts: 2, pm: -1, team: 'bos' },
+    { season: '1973-1974', gp: 16, g: 4, a: 2, pts: 6, pm: 1, team: 'bos' },
+    { season: '1974-1975', gp: 3, g: 1, a: 0, pts: 1, pm: 2, team: 'bos' },
+    { season: '1975-1976', gp: 12, g: 4, a: 2, pts: 6, pm: 0, team: 'bos' },
+    { season: '1976-1977', gp: 14, g: 5, a: 6, pts: 11, pm: 9, team: 'bos' },
+    { season: '1977-1978', gp: 15, g: 5, a: 4, pts: 9, pm: 10, team: 'bos' },
+  ],
+  'donmurdoch': [
+    { season: '1977-1978', gp: 3, g: 1, a: 3, pts: 4, pm: -1, team: 'nyr' },
+    { season: '1979-1980', gp: 3, g: 2, a: 0, pts: 2, pm: -1, team: 'edm' },
+  ],
+  'donsaleski': [
+    { season: '1973-1974', gp: 17, g: 2, a: 7, pts: 9, pm: 9, team: 'phi' },
+    { season: '1974-1975', gp: 17, g: 2, a: 3, pts: 5, pm: 3, team: 'phi' },
+    { season: '1975-1976', gp: 16, g: 6, a: 5, pts: 11, pm: 8, team: 'phi' },
+    { season: '1976-1977', gp: 10, g: 0, a: 0, pts: 0, pm: -3, team: 'phi' },
+  ],
+  'dougfavell': [
+    { season: '1970-1971', gp: 2, w: 6, l: 27, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'phi' },
+    { season: '1972-1973', gp: 11, w: 16, l: 20, sv_pct: 2.0, gaa: 0.0, so: 2, team: 'phi' },
+    { season: '1973-1974', gp: 3, w: 20, l: 16, sv_pct: 2.0, gaa: 0.0, so: 3, team: 'tor' },
+  ],
+  'doughalward': [
+    { season: '1975-1976', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'bos' },
+    { season: '1976-1977', gp: 6, g: 0, a: 0, pts: 0, pm: 0, team: 'bos' },
+    { season: '1979-1980', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'lak' },
+  ],
+  'doughicks': [
+    { season: '1979-1980', gp: 3, g: 0, a: 0, pts: 0, pm: -6, team: 'edm' },
+  ],
+  'dougjarvis': [
+    { season: '1975-1976', gp: 13, g: 2, a: 1, pts: 3, pm: 3, team: 'mtl' },
+    { season: '1976-1977', gp: 14, g: 0, a: 7, pts: 7, pm: 2, team: 'mtl' },
+    { season: '1977-1978', gp: 15, g: 3, a: 5, pts: 8, pm: 1, team: 'mtl' },
+    { season: '1978-1979', gp: 12, g: 1, a: 3, pts: 4, pm: 0, team: 'mtl' },
+  ],
+  'dougpalazzari': [
+    { season: '1974-1975', gp: 2, g: 0, a: 0, pts: 0, pm: -1, team: 'stl' },
+  ],
+  'dougrisebrough': [
+    { season: '1974-1975', gp: 11, g: 3, a: 5, pts: 8, pm: 5, team: 'mtl' },
+    { season: '1976-1977', gp: 12, g: 2, a: 3, pts: 5, pm: 7, team: 'mtl' },
+    { season: '1977-1978', gp: 15, g: 2, a: 2, pts: 4, pm: -1, team: 'mtl' },
+    { season: '1978-1979', gp: 15, g: 1, a: 6, pts: 7, pm: 2, team: 'mtl' },
+  ],
+  'duanerupp': [
+    { season: '1971-1972', gp: 4, g: 0, a: 0, pts: 0, pm: -7, team: 'pit' },
+  ],
+  'duanesutter': [
+    { season: '1979-1980', gp: 21, g: 3, a: 7, pts: 10, pm: 5, team: 'nyi' },
+  ],
+  'earlanderson': [
+    { season: '1974-1975', gp: 3, g: 0, a: 1, pts: 1, pm: 0, team: 'bos' },
+    { season: '1976-1977', gp: 2, g: 0, a: 0, pts: 0, pm: -1, team: 'bos' },
+  ],
+  'eddiejohnston': [
+    { season: '1970-1971', gp: 1, w: 7, l: 18, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'bos' },
+    { season: '1971-1972', gp: 7, w: 5, l: 25, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'bos' },
+    { season: '1972-1973', gp: 3, w: 7, l: 18, sv_pct: 3.0, gaa: 0.0, so: 0, team: 'bos' },
+    { season: '1973-1974', gp: 1, w: 11, l: 24, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'tor' },
+    { season: '1973-1974', gp: 1, w: 2, l: 17, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'tor' },
+    { season: '1976-1977', gp: 3, w: 11, l: 17, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'stl' },
+    { season: '1976-1977', gp: 3, w: 4, l: 18, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'stl' },
+  ],
+  'eddiejohnstone': [
+    { season: '1978-1979', gp: 17, g: 5, a: 0, pts: 5, pm: 2, team: 'nyr' },
+    { season: '1979-1980', gp: 9, g: 0, a: 1, pts: 1, pm: -2, team: 'nyr' },
+  ],
+  'eddieshack': [
+    { season: '1971-1972', gp: 4, g: 0, a: 1, pts: 1, pm: -3, team: 'pit' },
+    { season: '1973-1974', gp: 4, g: 1, a: 0, pts: 1, pm: -3, team: 'tor' },
+  ],
+  'edgiacomin': [
+    { season: '1970-1971', gp: 12, w: 18, l: 15, sv_pct: 5.0, gaa: 0.0, so: 2, team: 'nyr' },
+    { season: '1970-1971', gp: 12, w: 4, l: 23, sv_pct: 2.0, gaa: 0.0, so: 1, team: 'nyr' },
+    { season: '1972-1973', gp: 10, w: 16, l: 20, sv_pct: 6.0, gaa: 0.0, so: 0, team: 'nyr' },
+    { season: '1972-1973', gp: 10, w: 7, l: 24, sv_pct: 1.0, gaa: 0.0, so: 3, team: 'nyr' },
+    { season: '1973-1974', gp: 13, w: 12, l: 23, sv_pct: 1.0, gaa: 0.0, so: 5, team: 'nyr' },
+    { season: '1973-1974', gp: 13, w: 1, l: 2, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'nyr' },
+    { season: '1974-1975', gp: 2, w: 10, l: 18, sv_pct: 0.0, gaa: 0.0, so: 2, team: 'nyr' },
+  ],
+  'edstaniowski': [
+    { season: '1975-1976', gp: 3, w: 0, l: 0, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'stl' },
+    { season: '1975-1976', gp: 3, w: 8, l: 16, sv_pct: 3.0, gaa: 0.0, so: 1, team: 'stl' },
+    { season: '1976-1977', gp: 3, w: 1, l: 8, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'stl' },
+  ],
+  'edvanimpe': [
+    { season: '1970-1971', gp: 4, g: 0, a: 1, pts: 1, pm: -4, team: 'phi' },
+    { season: '1972-1973', gp: 11, g: 0, a: 0, pts: 0, pm: -3, team: 'phi' },
+    { season: '1973-1974', gp: 17, g: 1, a: 2, pts: 3, pm: 2, team: 'phi' },
+  ],
+  'edwestfall': [
+    { season: '1971-1972', gp: 15, g: 4, a: 3, pts: 7, pm: 1, team: 'bos' },
+    { season: '1974-1975', gp: 17, g: 5, a: 10, pts: 15, pm: 1, team: 'nyi' },
+    { season: '1975-1976', gp: 8, g: 2, a: 3, pts: 5, pm: 0, team: 'nyi' },
+    { season: '1976-1977', gp: 12, g: 1, a: 5, pts: 6, pm: 4, team: 'nyi' },
+    { season: '1978-1979', gp: 6, g: 1, a: 2, pts: 3, pm: 2, team: 'nyi' },
+  ],
+  'erniewakely': [
+    { season: '1970-1971', gp: 3, w: 5, l: 21, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'stl' },
+    { season: '1971-1972', gp: 3, w: 3, l: 21, sv_pct: 3.0, gaa: 0.0, so: 0, team: 'stl' },
+    { season: '1971-1972', gp: 3, w: 0, l: 0, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'stl' },
+  ],
+  'errolthompson': [
+    { season: '1973-1974', gp: 2, g: 0, a: 1, pts: 1, pm: 1, team: 'tor' },
+    { season: '1974-1975', gp: 6, g: 0, a: 0, pts: 0, pm: -4, team: 'tor' },
+    { season: '1975-1976', gp: 10, g: 3, a: 3, pts: 6, pm: -3, team: 'tor' },
+    { season: '1977-1978', gp: 7, g: 2, a: 1, pts: 3, pm: -6, team: 'det' },
+  ],
+  'floydthomson': [
+    { season: '1972-1973', gp: 5, g: 0, a: 1, pts: 1, pm: -1, team: 'stl' },
+  ],
+  'franhuck': [
+    { season: '1972-1973', gp: 5, g: 2, a: 2, pts: 4, pm: -2, team: 'stl' },
+  ],
+  'frankbathe': [
+    { season: '1979-1980', gp: 1, g: 0, a: 0, pts: 0, pm: -1, team: 'phi' },
+  ],
+  'frankmahovlich': [
+    { season: '1970-1971', gp: 20, g: 14, a: 13, pts: 27, pm: 2, team: 'mtl' },
+    { season: '1971-1972', gp: 6, g: 3, a: 2, pts: 5, pm: -5, team: 'mtl' },
+    { season: '1972-1973', gp: 17, g: 9, a: 14, pts: 23, pm: 0, team: 'mtl' },
+  ],
+  'frankstmarseille': [
+    { season: '1970-1971', gp: 6, g: 2, a: 1, pts: 3, pm: -3, team: 'stl' },
+    { season: '1971-1972', gp: 11, g: 3, a: 5, pts: 8, pm: -2, team: 'stl' },
+    { season: '1974-1975', gp: 3, g: 0, a: 1, pts: 1, pm: -1, team: 'lak' },
+  ],
+  'fredstanfield': [
+    { season: '1971-1972', gp: 15, g: 7, a: 9, pts: 16, pm: 6, team: 'bos' },
+    { season: '1974-1975', gp: 17, g: 2, a: 4, pts: 6, pm: -4, team: 'buf' },
+    { season: '1975-1976', gp: 9, g: 0, a: 1, pts: 1, pm: -3, team: 'buf' },
+  ],
+  'garryhowatt': [
+    { season: '1974-1975', gp: 17, g: 3, a: 3, pts: 6, pm: -3, team: 'nyi' },
+    { season: '1975-1976', gp: 13, g: 5, a: 5, pts: 10, pm: -3, team: 'nyi' },
+  ],
+  'garrymonahan': [
+    { season: '1970-1971', gp: 6, g: 2, a: 0, pts: 2, pm: 0, team: 'tor' },
+    { season: '1973-1974', gp: 4, g: 0, a: 1, pts: 1, pm: -3, team: 'tor' },
+    { season: '1974-1975', gp: 5, g: 1, a: 0, pts: 1, pm: -4, team: 'van' },
+    { season: '1975-1976', gp: 2, g: 0, a: 0, pts: 0, pm: -1, team: 'van' },
+  ],
+  'garrypeters': [
+    { season: '1971-1972', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'bos' },
+  ],
+  'garryunger': [
+    { season: '1971-1972', gp: 11, g: 4, a: 5, pts: 9, pm: -8, team: 'stl' },
+    { season: '1972-1973', gp: 5, g: 1, a: 2, pts: 3, pm: -2, team: 'stl' },
+    { season: '1975-1976', gp: 3, g: 2, a: 1, pts: 3, pm: -2, team: 'stl' },
+    { season: '1976-1977', gp: 4, g: 0, a: 1, pts: 1, pm: -1, team: 'stl' },
+  ],
+  'garybromley': [
+    { season: '1978-1979', gp: 3, w: 7, l: 26, sv_pct: 4.0, gaa: 0.0, so: 1, team: 'van' },
+    { season: '1978-1979', gp: 3, w: 2, l: 19, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'van' },
+    { season: '1979-1980', gp: 4, w: 14, l: 21, sv_pct: 0.0, gaa: 0.0, so: 3, team: 'van' },
+    { season: '1979-1980', gp: 4, w: 3, l: 16, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'van' },
+  ],
+  'garydoak': [
+    { season: '1971-1972', gp: 12, g: 0, a: 0, pts: 0, pm: 2, team: 'nyr' },
+    { season: '1972-1973', gp: 2, g: 0, a: 0, pts: 0, pm: -1, team: 'bos' },
+    { season: '1978-1979', gp: 7, g: 0, a: 2, pts: 2, pm: 1, team: 'bos' },
+  ],
+  'garydornhoefer': [
+    { season: '1974-1975', gp: 17, g: 5, a: 5, pts: 10, pm: 11, team: 'phi' },
+    { season: '1975-1976', gp: 16, g: 3, a: 4, pts: 7, pm: 0, team: 'phi' },
+    { season: '1976-1977', gp: 9, g: 1, a: 0, pts: 1, pm: 1, team: 'phi' },
+  ],
+  'garyedwards': [
+    { season: '1973-1974', gp: 1, w: 1, l: 11, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'lak' },
+    { season: '1975-1976', gp: 2, w: 2, l: 22, sv_pct: 0.0, gaa: 0.0, so: 2, team: 'lak' },
+  ],
+  'garyinness': [
+    { season: '1974-1975', gp: 9, w: 0, l: 0, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'pit' },
+  ],
+  'garylupul': [
+    { season: '1979-1980', gp: 4, g: 1, a: 0, pts: 1, pm: -4, team: 'van' },
+  ],
+  'garymcadam': [
+    { season: '1976-1977', gp: 6, g: 1, a: 0, pts: 1, pm: 0, team: 'buf' },
+    { season: '1978-1979', gp: 7, g: 2, a: 1, pts: 3, pm: -1, team: 'pit' },
+  ],
+  'garymorrison': [
+    { season: '1979-1980', gp: 5, g: 0, a: 1, pts: 1, pm: 2, team: 'phi' },
+  ],
+  'garysabourin': [
+    { season: '1971-1972', gp: 11, g: 3, a: 3, pts: 6, pm: 0, team: 'stl' },
+    { season: '1972-1973', gp: 5, g: 1, a: 1, pts: 2, pm: -7, team: 'stl' },
+  ],
+  'garysargent': [
+    { season: '1976-1977', gp: 9, g: 3, a: 4, pts: 7, pm: -6, team: 'lak' },
+  ],
+  'garysimmons': [
+    { season: '1976-1977', gp: 1, w: 6, l: 18, sv_pct: 0.0, gaa: 0.0, so: 3, team: 'lak' },
+  ],
+  'garysmith': [
+    { season: '1974-1975', gp: 4, w: 16, l: 12, sv_pct: 3.0, gaa: 0.0, so: 2, team: 'van' },
+  ],
+  'gastongingras': [
+    { season: '1979-1980', gp: 10, g: 1, a: 6, pts: 7, pm: 6, team: 'mtl' },
+  ],
+  'genecarr': [
+    { season: '1971-1972', gp: 16, g: 1, a: 3, pts: 4, pm: 3, team: 'nyr' },
+    { season: '1972-1973', gp: 1, g: 0, a: 1, pts: 1, pm: 1, team: 'nyr' },
+    { season: '1973-1974', gp: 5, g: 2, a: 1, pts: 3, pm: 2, team: 'lak' },
+    { season: '1974-1975', gp: 3, g: 1, a: 2, pts: 3, pm: -2, team: 'lak' },
+    { season: '1976-1977', gp: 9, g: 1, a: 1, pts: 2, pm: -1, team: 'lak' },
+  ],
+  'georgeferguson': [
+    { season: '1974-1975', gp: 7, g: 1, a: 0, pts: 1, pm: -3, team: 'tor' },
+    { season: '1976-1977', gp: 9, g: 0, a: 3, pts: 3, pm: -1, team: 'tor' },
+    { season: '1977-1978', gp: 13, g: 5, a: 1, pts: 6, pm: 4, team: 'tor' },
+    { season: '1979-1980', gp: 5, g: 0, a: 3, pts: 3, pm: -2, team: 'pit' },
+  ],
+  'gerrycheevers': [
+    { season: '1970-1971', gp: 6, w: 17, l: 19, sv_pct: 2.0, gaa: 0.0, so: 2, team: 'bos' },
+    { season: '1970-1971', gp: 6, w: 5, l: 22, sv_pct: 0.0, gaa: 0.0, so: 3, team: 'bos' },
+    { season: '1971-1972', gp: 8, w: 13, l: 24, sv_pct: 2.0, gaa: 1.0, so: 0, team: 'bos' },
+    { season: '1975-1976', gp: 6, w: 19, l: 21, sv_pct: 1.0, gaa: 0.0, so: 5, team: 'bos' },
+    { season: '1975-1976', gp: 6, w: 7, l: 18, sv_pct: 1.0, gaa: 0.0, so: 1, team: 'bos' },
+    { season: '1976-1977', gp: 14, w: 12, l: 20, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'bos' },
+    { season: '1976-1977', gp: 14, w: 2, l: 4, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'bos' },
+    { season: '1977-1978', gp: 12, w: 11, l: 28, sv_pct: 2.0, gaa: 2.0, so: 1, team: 'bos' },
+  ],
+  'gerrydesjardins': [
+    { season: '1976-1977', gp: 1, w: 7, l: 25, sv_pct: 2.0, gaa: 0.0, so: 2, team: 'buf' },
+  ],
+  'gerryhart': [
+    { season: '1974-1975', gp: 17, g: 2, a: 2, pts: 4, pm: -10, team: 'nyi' },
+    { season: '1975-1976', gp: 13, g: 1, a: 3, pts: 4, pm: 4, team: 'nyi' },
+    { season: '1976-1977', gp: 12, g: 0, a: 2, pts: 2, pm: 0, team: 'nyi' },
+    { season: '1977-1978', gp: 7, g: 0, a: 0, pts: 0, pm: -1, team: 'nyi' },
+    { season: '1978-1979', gp: 9, g: 0, a: 2, pts: 2, pm: 0, team: 'nyi' },
+  ],
+  'gerrymeehan': [
+    { season: '1972-1973', gp: 6, g: 0, a: 1, pts: 1, pm: -3, team: 'buf' },
+  ],
+  'gerryodrowski': [
+    { season: '1971-1972', gp: 11, g: 0, a: 0, pts: 0, pm: -1, team: 'stl' },
+  ],
+  'gerryoflaherty': [
+    { season: '1974-1975', gp: 5, g: 2, a: 2, pts: 4, pm: -1, team: 'van' },
+    { season: '1975-1976', gp: 2, g: 0, a: 0, pts: 0, pm: -2, team: 'van' },
+  ],
+  'gilbertperreault': [
+    { season: '1972-1973', gp: 6, g: 3, a: 7, pts: 10, pm: 2, team: 'buf' },
+    { season: '1974-1975', gp: 17, g: 6, a: 9, pts: 15, pm: -3, team: 'buf' },
+    { season: '1975-1976', gp: 9, g: 4, a: 4, pts: 8, pm: -2, team: 'buf' },
+    { season: '1977-1978', gp: 8, g: 3, a: 2, pts: 5, pm: -1, team: 'buf' },
+  ],
+  'gillesgilbert': [
+    { season: '1973-1974', gp: 16, w: 19, l: 36, sv_pct: 1.0, gaa: 0.0, so: 3, team: 'bos' },
+    { season: '1975-1976', gp: 6, w: 13, l: 25, sv_pct: 3.0, gaa: 0.0, so: 0, team: 'bos' },
+    { season: '1978-1979', gp: 5, w: 3, l: 12, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'bos' },
+    { season: '1978-1979', gp: 5, w: 10, l: 12, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'bos' },
+  ],
+  'gilleslupien': [
+    { season: '1977-1978', gp: 8, g: 0, a: 0, pts: 0, pm: 0, team: 'mtl' },
+    { season: '1979-1980', gp: 4, g: 0, a: 0, pts: 0, pm: -2, team: 'mtl' },
+  ],
+  'gillesmarotte': [
+    { season: '1973-1974', gp: 12, g: 0, a: 1, pts: 1, pm: -5, team: 'nyr' },
+    { season: '1974-1975', gp: 3, g: 0, a: 1, pts: 1, pm: 0, team: 'nyr' },
+  ],
+  'gillesvillemure': [
+    { season: '1970-1971', gp: 2, w: 9, l: 20, sv_pct: 1.0, gaa: 0.0, so: 1, team: 'nyr' },
+    { season: '1971-1972', gp: 6, w: 2, l: 23, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'nyr' },
+    { season: '1972-1973', gp: 2, w: 1, l: 6, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'nyr' },
+    { season: '1973-1974', gp: 1, w: 0, l: 6, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'nyr' },
+  ],
+  'glenngoldup': [
+    { season: '1976-1977', gp: 8, g: 2, a: 2, pts: 4, pm: -1, team: 'lak' },
+    { season: '1978-1979', gp: 2, g: 0, a: 1, pts: 1, pm: -1, team: 'lak' },
+    { season: '1979-1980', gp: 4, g: 1, a: 0, pts: 1, pm: -4, team: 'lak' },
+  ],
+  'glennhall': [
+    { season: '1970-1971', gp: 3, w: 15, l: 11, sv_pct: 1.0, gaa: 0.0, so: 2, team: 'stl' },
+  ],
+  'glennresch': [
+    { season: '1975-1976', gp: 7, w: 10, l: 16, sv_pct: 2.0, gaa: 0.0, so: 1, team: 'nyi' },
+    { season: '1976-1977', gp: 3, w: 3, l: 23, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'nyi' },
+    { season: '1976-1977', gp: 3, w: 2, l: 11, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'nyi' },
+    { season: '1977-1978', gp: 7, w: 10, l: 14, sv_pct: 2.0, gaa: 0.0, so: 3, team: 'nyi' },
+    { season: '1978-1979', gp: 5, w: 7, l: 18, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'nyi' },
+    { season: '1979-1980', gp: 4, w: 4, l: 4, sv_pct: 1.0, gaa: 0.0, so: 1, team: 'nyi' },
+    { season: '1979-1980', gp: 4, w: 3, l: 16, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'nyi' },
+  ],
+  'glensather': [
+    { season: '1972-1973', gp: 9, g: 0, a: 0, pts: 0, pm: -1, team: 'nyr' },
+    { season: '1974-1975', gp: 11, g: 1, a: 1, pts: 2, pm: 2, team: 'mtl' },
+  ],
+  'gordieclark': [
+    { season: '1975-1976', gp: 1, g: 0, a: 0, pts: 0, pm: -1, team: 'bos' },
+  ],
+  'gordlane': [
+    { season: '1979-1980', gp: 21, g: 1, a: 3, pts: 4, pm: 2, team: 'nyi' },
+  ],
+  'gordmcrae': [
+    { season: '1975-1976', gp: 1, w: 8, l: 25, sv_pct: 4.0, gaa: 0.0, so: 0, team: 'tor' },
+    { season: '1975-1976', gp: 1, w: 10, l: 13, sv_pct: 4.0, gaa: 1.0, so: 0, team: 'tor' },
+  ],
+  'greggboddy': [
+    { season: '1974-1975', gp: 3, g: 0, a: 0, pts: 0, pm: 0, team: 'van' },
+  ],
+  'greggsheppard': [
+    { season: '1972-1973', gp: 5, g: 2, a: 1, pts: 3, pm: 0, team: 'bos' },
+    { season: '1973-1974', gp: 16, g: 11, a: 8, pts: 19, pm: 13, team: 'bos' },
+    { season: '1974-1975', gp: 3, g: 3, a: 1, pts: 4, pm: -1, team: 'bos' },
+    { season: '1975-1976', gp: 12, g: 5, a: 6, pts: 11, pm: 1, team: 'bos' },
+    { season: '1976-1977', gp: 14, g: 5, a: 7, pts: 12, pm: 5, team: 'bos' },
+    { season: '1978-1979', gp: 7, g: 1, a: 2, pts: 3, pm: -4, team: 'pit' },
+  ],
+  'gregmalone': [
+    { season: '1976-1977', gp: 3, g: 1, a: 1, pts: 2, pm: -3, team: 'pit' },
+    { season: '1978-1979', gp: 7, g: 0, a: 1, pts: 1, pm: -8, team: 'pit' },
+  ],
+  'gregmillen': [
+    { season: '1979-1980', gp: 5, w: 12, l: 11, sv_pct: 0.0, gaa: 1.0, so: 1, team: 'pit' },
+    { season: '1979-1980', gp: 5, w: 4, l: 15, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'pit' },
+  ],
+  'gregpolis': [
+    { season: '1971-1972', gp: 4, g: 0, a: 2, pts: 2, pm: -3, team: 'pit' },
+    { season: '1974-1975', gp: 3, g: 0, a: 0, pts: 0, pm: 1, team: 'nyr' },
+  ],
+  'guylafleur': [
+    { season: '1971-1972', gp: 6, g: 1, a: 4, pts: 5, pm: -1, team: 'mtl' },
+    { season: '1972-1973', gp: 17, g: 3, a: 5, pts: 8, pm: 3, team: 'mtl' },
+    { season: '1974-1975', gp: 11, g: 12, a: 7, pts: 19, pm: 6, team: 'mtl' },
+    { season: '1975-1976', gp: 13, g: 7, a: 10, pts: 17, pm: 10, team: 'mtl' },
+    { season: '1976-1977', gp: 14, g: 9, a: 17, pts: 26, pm: 20, team: 'mtl' },
+    { season: '1977-1978', gp: 15, g: 10, a: 11, pts: 21, pm: 10, team: 'mtl' },
+    { season: '1978-1979', gp: 16, g: 10, a: 13, pts: 23, pm: 8, team: 'mtl' },
+  ],
+  'guylapointe': [
+    { season: '1970-1971', gp: 20, g: 4, a: 5, pts: 9, pm: 7, team: 'mtl' },
+    { season: '1972-1973', gp: 17, g: 6, a: 7, pts: 13, pm: 14, team: 'mtl' },
+    { season: '1974-1975', gp: 11, g: 6, a: 4, pts: 10, pm: 7, team: 'mtl' },
+    { season: '1975-1976', gp: 13, g: 3, a: 3, pts: 6, pm: 3, team: 'mtl' },
+    { season: '1976-1977', gp: 12, g: 3, a: 9, pts: 12, pm: 8, team: 'mtl' },
+    { season: '1979-1980', gp: 2, g: 0, a: 0, pts: 0, pm: 1, team: 'mtl' },
+  ],
+  'guytrottier': [
+    { season: '1970-1971', gp: 5, g: 0, a: 0, pts: 0, pm: 0, team: 'tor' },
+    { season: '1971-1972', gp: 4, g: 1, a: 0, pts: 1, pm: 0, team: 'tor' },
+  ],
+  'haroldsnepsts': [
+    { season: '1975-1976', gp: 2, g: 0, a: 0, pts: 0, pm: -1, team: 'van' },
+    { season: '1978-1979', gp: 3, g: 0, a: 0, pts: 0, pm: -3, team: 'van' },
+  ],
+  'hartlandmonahan': [
+    { season: '1977-1978', gp: 2, g: 0, a: 0, pts: 0, pm: -2, team: 'lak' },
+    { season: '1979-1980', gp: 3, g: 0, a: 0, pts: 0, pm: 1, team: 'stl' },
+  ],
+  'harveybennett': [
+    { season: '1976-1977', gp: 4, g: 0, a: 0, pts: 0, pm: 0, team: 'phi' },
+  ],
+  'henririchard': [
+    { season: '1970-1971', gp: 20, g: 5, a: 7, pts: 12, pm: 4, team: 'mtl' },
+    { season: '1971-1972', gp: 6, g: 0, a: 3, pts: 3, pm: 2, team: 'mtl' },
+    { season: '1973-1974', gp: 6, g: 2, a: 2, pts: 4, pm: 2, team: 'mtl' },
+    { season: '1974-1975', gp: 6, g: 1, a: 2, pts: 3, pm: -3, team: 'mtl' },
+  ],
+  'ianturnbull': [
+    { season: '1973-1974', gp: 4, g: 0, a: 0, pts: 0, pm: -4, team: 'tor' },
+    { season: '1974-1975', gp: 7, g: 0, a: 2, pts: 2, pm: 0, team: 'tor' },
+    { season: '1975-1976', gp: 10, g: 2, a: 9, pts: 11, pm: -1, team: 'tor' },
+    { season: '1977-1978', gp: 13, g: 6, a: 10, pts: 16, pm: 3, team: 'tor' },
+    { season: '1979-1980', gp: 3, g: 0, a: 3, pts: 3, pm: -3, team: 'tor' },
+  ],
+  'ingehammarström': [
+    { season: '1974-1975', gp: 7, g: 1, a: 3, pts: 4, pm: 0, team: 'tor' },
+    { season: '1976-1977', gp: 2, g: 0, a: 0, pts: 0, pm: 0, team: 'tor' },
+  ],
+  'ivanboldirev': [
+    { season: '1979-1980', gp: 4, g: 0, a: 2, pts: 2, pm: 1, team: 'van' },
+  ],
+  'jackbrownschidle': [
+    { season: '1979-1980', gp: 3, g: 0, a: 0, pts: 0, pm: -2, team: 'stl' },
+  ],
+  'jackegers': [
+    { season: '1970-1971', gp: 3, g: 0, a: 0, pts: 0, pm: -4, team: 'nyr' },
+    { season: '1971-1972', gp: 11, g: 1, a: 4, pts: 5, pm: -2, team: 'stl' },
+    { season: '1972-1973', gp: 5, g: 0, a: 1, pts: 1, pm: -5, team: 'stl' },
+    { season: '1973-1974', gp: 8, g: 1, a: 0, pts: 1, pm: 0, team: 'nyr' },
+  ],
+  'jackvaliquette': [
+    { season: '1975-1976', gp: 10, g: 2, a: 3, pts: 5, pm: -2, team: 'tor' },
+    { season: '1977-1978', gp: 13, g: 1, a: 3, pts: 4, pm: 0, team: 'tor' },
+  ],
+  'jacquescaron': [
+    { season: '1971-1972', gp: 9, w: 7, l: 6, sv_pct: 2.0, gaa: 0.0, so: 1, team: 'stl' },
+    { season: '1972-1973', gp: 3, w: 19, l: 18, sv_pct: 2.0, gaa: 0.0, so: 2, team: 'stl' },
+  ],
+  'jacqueslaperrière': [
+    { season: '1971-1972', gp: 4, g: 0, a: 0, pts: 0, pm: -1, team: 'mtl' },
+  ],
+  'jacqueslemaire': [
+    { season: '1971-1972', gp: 6, g: 2, a: 1, pts: 3, pm: -3, team: 'mtl' },
+    { season: '1972-1973', gp: 17, g: 7, a: 13, pts: 20, pm: 10, team: 'mtl' },
+    { season: '1973-1974', gp: 6, g: 0, a: 4, pts: 4, pm: 0, team: 'mtl' },
+    { season: '1975-1976', gp: 13, g: 3, a: 3, pts: 6, pm: 5, team: 'mtl' },
+    { season: '1976-1977', gp: 14, g: 7, a: 12, pts: 19, pm: 12, team: 'mtl' },
+    { season: '1977-1978', gp: 15, g: 6, a: 8, pts: 14, pm: 13, team: 'mtl' },
+    { season: '1978-1979', gp: 16, g: 11, a: 12, pts: 23, pm: 3, team: 'mtl' },
+  ],
+  'jacquesplante': [
+    { season: '1970-1971', gp: 3, w: 1, l: 3, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'tor' },
+    { season: '1971-1972', gp: 1, w: 12, l: 17, sv_pct: 3.0, gaa: 0.0, so: 1, team: 'tor' },
+    { season: '1971-1972', gp: 1, w: 9, l: 7, sv_pct: 3.0, gaa: 0.0, so: 1, team: 'tor' },
+    { season: '1972-1973', gp: 2, w: 15, l: 19, sv_pct: 1.0, gaa: 0.0, so: 1, team: 'bos' },
+    { season: '1972-1973', gp: 2, w: 13, l: 17, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'bos' },
+  ],
+  'jacquesrichard': [
+    { season: '1975-1976', gp: 9, g: 1, a: 1, pts: 2, pm: -1, team: 'buf' },
+  ],
+  'jctremblay': [
+    { season: '1970-1971', gp: 20, g: 3, a: 14, pts: 17, pm: 5, team: 'mtl' },
+    { season: '1971-1972', gp: 6, g: 0, a: 2, pts: 2, pm: -3, team: 'mtl' },
+  ],
+  'jean-guygendron': [
+    { season: '1970-1971', gp: 4, g: 0, a: 1, pts: 1, pm: -3, team: 'phi' },
+  ],
+  'jeanbéliveau': [
+    { season: '1970-1971', gp: 20, g: 6, a: 16, pts: 22, pm: 13, team: 'mtl' },
+  ],
+  'jeanhamel': [
+    { season: '1972-1973', gp: 2, g: 0, a: 0, pts: 0, pm: -1, team: 'stl' },
+    { season: '1977-1978', gp: 7, g: 0, a: 0, pts: 0, pm: -8, team: 'det' },
+  ],
+  'jeanpotvin': [
+    { season: '1974-1975', gp: 15, g: 2, a: 4, pts: 6, pm: -2, team: 'nyi' },
+    { season: '1975-1976', gp: 13, g: 0, a: 1, pts: 1, pm: -1, team: 'nyi' },
+  ],
+  'jeanpronovost': [
+    { season: '1971-1972', gp: 4, g: 1, a: 1, pts: 2, pm: 1, team: 'pit' },
+    { season: '1976-1977', gp: 3, g: 2, a: 1, pts: 3, pm: -2, team: 'pit' },
+  ],
+  'jeanratelle': [
+    { season: '1971-1972', gp: 6, g: 0, a: 1, pts: 1, pm: -3, team: 'nyr' },
+    { season: '1972-1973', gp: 10, g: 2, a: 7, pts: 9, pm: 6, team: 'nyr' },
+    { season: '1974-1975', gp: 3, g: 1, a: 5, pts: 6, pm: 3, team: 'nyr' },
+    { season: '1975-1976', gp: 12, g: 8, a: 8, pts: 16, pm: 2, team: 'bos' },
+    { season: '1977-1978', gp: 15, g: 3, a: 7, pts: 10, pm: 6, team: 'bos' },
+    { season: '1978-1979', gp: 11, g: 7, a: 6, pts: 13, pm: 5, team: 'bos' },
+    { season: '1979-1980', gp: 3, g: 0, a: 0, pts: 0, pm: -1, team: 'bos' },
+  ],
+  'jeregillis': [
+    { season: '1978-1979', gp: 1, g: 0, a: 1, pts: 1, pm: 0, team: 'van' },
+  ],
+  'jerrybutler': [
+    { season: '1973-1974', gp: 12, g: 0, a: 2, pts: 2, pm: 3, team: 'nyr' },
+    { season: '1974-1975', gp: 3, g: 1, a: 0, pts: 1, pm: 0, team: 'nyr' },
+    { season: '1975-1976', gp: 3, g: 0, a: 0, pts: 0, pm: -1, team: 'stl' },
+    { season: '1976-1977', gp: 4, g: 0, a: 0, pts: 0, pm: -8, team: 'stl' },
+    { season: '1979-1980', gp: 4, g: 0, a: 0, pts: 0, pm: -1, team: 'van' },
+  ],
+  'jerrykorab': [
+    { season: '1974-1975', gp: 16, g: 3, a: 2, pts: 5, pm: -5, team: 'buf' },
+    { season: '1975-1976', gp: 9, g: 1, a: 3, pts: 4, pm: -5, team: 'buf' },
+    { season: '1976-1977', gp: 6, g: 2, a: 4, pts: 6, pm: -4, team: 'buf' },
+    { season: '1977-1978', gp: 8, g: 0, a: 5, pts: 5, pm: 2, team: 'buf' },
+    { season: '1978-1979', gp: 3, g: 1, a: 0, pts: 1, pm: -1, team: 'buf' },
+  ],
+  'jimdorey': [
+    { season: '1970-1971', gp: 6, g: 0, a: 1, pts: 1, pm: -1, team: 'tor' },
+    { season: '1971-1972', gp: 1, g: 0, a: 0, pts: 0, pm: -1, team: 'nyr' },
+  ],
+  'jimhamilton': [
+    { season: '1978-1979', gp: 5, g: 3, a: 0, pts: 3, pm: -1, team: 'pit' },
+  ],
+  'jimharrison': [
+    { season: '1970-1971', gp: 6, g: 0, a: 1, pts: 1, pm: -2, team: 'tor' },
+  ],
+  'jimlorentz': [
+    { season: '1970-1971', gp: 6, g: 0, a: 1, pts: 1, pm: -2, team: 'stl' },
+    { season: '1972-1973', gp: 6, g: 0, a: 3, pts: 3, pm: -3, team: 'buf' },
+    { season: '1974-1975', gp: 17, g: 6, a: 4, pts: 10, pm: -2, team: 'buf' },
+    { season: '1976-1977', gp: 6, g: 4, a: 0, pts: 4, pm: 1, team: 'buf' },
+  ],
+  'jimmckenny': [
+    { season: '1970-1971', gp: 6, g: 2, a: 1, pts: 3, pm: -1, team: 'tor' },
+    { season: '1971-1972', gp: 5, g: 3, a: 0, pts: 3, pm: -1, team: 'tor' },
+    { season: '1973-1974', gp: 4, g: 0, a: 2, pts: 2, pm: -5, team: 'tor' },
+    { season: '1974-1975', gp: 7, g: 0, a: 1, pts: 1, pm: 0, team: 'tor' },
+    { season: '1975-1976', gp: 6, g: 2, a: 3, pts: 5, pm: 1, team: 'tor' },
+    { season: '1976-1977', gp: 9, g: 0, a: 2, pts: 2, pm: -2, team: 'tor' },
+  ],
+  'jimmyjones': [
+    { season: '1977-1978', gp: 13, g: 1, a: 5, pts: 6, pm: 1, team: 'tor' },
+    { season: '1978-1979', gp: 6, g: 0, a: 0, pts: 0, pm: -2, team: 'tor' },
+  ],
+  'jimmywatson': [
+    { season: '1974-1975', gp: 17, g: 1, a: 8, pts: 9, pm: 16, team: 'phi' },
+    { season: '1975-1976', gp: 16, g: 1, a: 8, pts: 9, pm: 11, team: 'phi' },
+    { season: '1976-1977', gp: 10, g: 1, a: 2, pts: 3, pm: 6, team: 'phi' },
+    { season: '1977-1978', gp: 12, g: 1, a: 7, pts: 8, pm: 4, team: 'phi' },
+    { season: '1978-1979', gp: 8, g: 0, a: 2, pts: 2, pm: -5, team: 'phi' },
+    { season: '1979-1980', gp: 15, g: 0, a: 4, pts: 4, pm: 16, team: 'phi' },
+  ],
+  'jimneilson': [
+    { season: '1970-1971', gp: 13, g: 0, a: 3, pts: 3, pm: -5, team: 'nyr' },
+    { season: '1971-1972', gp: 10, g: 0, a: 3, pts: 3, pm: 1, team: 'nyr' },
+  ],
+  'jimroberts': [
+    { season: '1970-1971', gp: 6, g: 2, a: 1, pts: 3, pm: 1, team: 'stl' },
+    { season: '1972-1973', gp: 17, g: 0, a: 2, pts: 2, pm: 2, team: 'mtl' },
+    { season: '1973-1974', gp: 6, g: 0, a: 0, pts: 0, pm: -3, team: 'mtl' },
+    { season: '1975-1976', gp: 13, g: 3, a: 1, pts: 4, pm: 5, team: 'mtl' },
+    { season: '1976-1977', gp: 14, g: 3, a: 0, pts: 3, pm: 1, team: 'mtl' },
+  ],
+  'jimrutherford': [
+    { season: '1971-1972', gp: 4, w: 14, l: 15, sv_pct: 0.0, gaa: 0.0, so: 3, team: 'pit' },
+    { season: '1977-1978', gp: 3, w: 2, l: 8, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'det' },
+    { season: '1977-1978', gp: 3, w: 10, l: 14, sv_pct: 0.0, gaa: 1.0, so: 0, team: 'det' },
+  ],
+  'jimschoenfeld': [
+    { season: '1975-1976', gp: 8, g: 0, a: 3, pts: 3, pm: -3, team: 'buf' },
+    { season: '1978-1979', gp: 3, g: 0, a: 1, pts: 1, pm: 1, team: 'buf' },
+    { season: '1979-1980', gp: 14, g: 0, a: 3, pts: 3, pm: 5, team: 'buf' },
+  ],
+  'jiřícrha': [
+    { season: '1979-1980', gp: 2, w: 12, l: 6, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'tor' },
+  ],
+  'jocelynguevremont': [
+    { season: '1975-1976', gp: 9, g: 0, a: 5, pts: 5, pm: 5, team: 'buf' },
+    { season: '1976-1977', gp: 6, g: 3, a: 4, pts: 7, pm: 4, team: 'buf' },
+  ],
+  'joekowal': [
+    { season: '1977-1978', gp: 2, g: 0, a: 0, pts: 0, pm: 0, team: 'buf' },
+  ],
+  'joelquenneville': [
+    { season: '1978-1979', gp: 6, g: 0, a: 1, pts: 1, pm: 3, team: 'tor' },
+  ],
+  'joemullen': [
+    { season: '1979-1980', gp: 1, g: 0, a: 0, pts: 0, pm: -1, team: 'stl' },
+  ],
+  'joewatson': [
+    { season: '1970-1971', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'phi' },
+    { season: '1973-1974', gp: 17, g: 1, a: 4, pts: 5, pm: 8, team: 'phi' },
+    { season: '1974-1975', gp: 17, g: 0, a: 4, pts: 4, pm: 2, team: 'phi' },
+  ],
+  'joezanussi': [
+    { season: '1975-1976', gp: 4, g: 0, a: 1, pts: 1, pm: 0, team: 'bos' },
+  ],
+  'johnanderson': [
+    { season: '1977-1978', gp: 2, g: 0, a: 0, pts: 0, pm: -1, team: 'tor' },
+    { season: '1979-1980', gp: 3, g: 1, a: 1, pts: 2, pm: -1, team: 'tor' },
+  ],
+  'johnarbour': [
+    { season: '1970-1971', gp: 5, g: 0, a: 0, pts: 0, pm: -2, team: 'stl' },
+  ],
+  'johnbednarski': [
+    { season: '1974-1975', gp: 1, g: 0, a: 0, pts: 0, pm: -1, team: 'nyr' },
+  ],
+  'johndavidson': [
+    { season: '1974-1975', gp: 1, w: 1, l: 1, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'stl' },
+    { season: '1974-1975', gp: 1, w: 2, l: 20, sv_pct: 1.0, gaa: 0.0, so: 1, team: 'stl' },
+    { season: '1978-1979', gp: 18, w: 23, l: 8, sv_pct: 2.0, gaa: 0.0, so: 4, team: 'nyr' },
+    { season: '1978-1979', gp: 18, w: 9, l: 13, sv_pct: 4.0, gaa: 0.0, so: 0, team: 'nyr' },
+    { season: '1979-1980', gp: 9, w: 9, l: 10, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'nyr' },
+    { season: '1979-1980', gp: 9, w: 10, l: 9, sv_pct: 3.0, gaa: 0.0, so: 1, team: 'nyr' },
+  ],
+  'johnferguson': [
+    { season: '1970-1971', gp: 18, g: 4, a: 6, pts: 10, pm: 9, team: 'mtl' },
+  ],
+  'johngould': [
+    { season: '1975-1976', gp: 2, g: 1, a: 0, pts: 1, pm: 1, team: 'van' },
+  ],
+  'johngrisdale': [
+    { season: '1974-1975', gp: 5, g: 0, a: 1, pts: 1, pm: -3, team: 'van' },
+  ],
+  'johnmckenzie': [
+    { season: '1971-1972', gp: 15, g: 5, a: 12, pts: 17, pm: 9, team: 'bos' },
+  ],
+  'johnnybucyk': [
+    { season: '1970-1971', gp: 7, g: 2, a: 5, pts: 7, pm: 4, team: 'bos' },
+    { season: '1971-1972', gp: 15, g: 9, a: 11, pts: 20, pm: 6, team: 'bos' },
+    { season: '1972-1973', gp: 5, g: 0, a: 3, pts: 3, pm: -3, team: 'bos' },
+    { season: '1973-1974', gp: 16, g: 8, a: 10, pts: 18, pm: 10, team: 'bos' },
+    { season: '1974-1975', gp: 3, g: 1, a: 0, pts: 1, pm: -2, team: 'bos' },
+    { season: '1975-1976', gp: 12, g: 2, a: 7, pts: 9, pm: 0, team: 'bos' },
+  ],
+  'johnpaddock': [
+    { season: '1979-1980', gp: 3, g: 2, a: 0, pts: 2, pm: 0, team: 'phi' },
+  ],
+  'johnpaulkelly': [
+    { season: '1979-1980', gp: 3, g: 0, a: 0, pts: 0, pm: -1, team: 'lak' },
+  ],
+  'johntonelli': [
+    { season: '1978-1979', gp: 10, g: 1, a: 6, pts: 7, pm: 7, team: 'nyi' },
+    { season: '1979-1980', gp: 21, g: 7, a: 9, pts: 16, pm: -3, team: 'nyi' },
+  ],
+  'johnvanboxmeer': [
+    { season: '1973-1974', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'mtl' },
+    { season: '1979-1980', gp: 14, g: 3, a: 5, pts: 8, pm: -2, team: 'buf' },
+  ],
+  'johnwensink': [
+    { season: '1978-1979', gp: 8, g: 0, a: 1, pts: 1, pm: 0, team: 'bos' },
+    { season: '1979-1980', gp: 3, g: 0, a: 0, pts: 0, pm: -1, team: 'bos' },
+  ],
+  'jpparisé': [
+    { season: '1974-1975', gp: 17, g: 8, a: 8, pts: 16, pm: -3, team: 'nyi' },
+    { season: '1975-1976', gp: 13, g: 4, a: 6, pts: 10, pm: 7, team: 'nyi' },
+    { season: '1976-1977', gp: 11, g: 4, a: 4, pts: 8, pm: 1, team: 'nyi' },
+  ],
+  'judedrouin': [
+    { season: '1974-1975', gp: 17, g: 6, a: 12, pts: 18, pm: -4, team: 'nyi' },
+    { season: '1975-1976', gp: 13, g: 6, a: 9, pts: 15, pm: 8, team: 'nyi' },
+    { season: '1976-1977', gp: 12, g: 5, a: 6, pts: 11, pm: 4, team: 'nyi' },
+    { season: '1977-1978', gp: 5, g: 0, a: 0, pts: 0, pm: -3, team: 'nyi' },
+  ],
+  'juhawiding': [
+    { season: '1973-1974', gp: 5, g: 1, a: 0, pts: 1, pm: -4, team: 'lak' },
+    { season: '1974-1975', gp: 3, g: 0, a: 2, pts: 2, pm: 1, team: 'lak' },
+  ],
+  'kenbreitenbach': [
+    { season: '1976-1977', gp: 4, g: 0, a: 0, pts: 0, pm: -2, team: 'buf' },
+  ],
+  'kendryden': [
+    { season: '1970-1971', gp: 20, w: 1, l: 2, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'mtl' },
+    { season: '1971-1972', gp: 6, w: 15, l: 21, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'mtl' },
+    { season: '1971-1972', gp: 6, w: 4, l: 10, sv_pct: 1.0, gaa: 0.0, so: 1, team: 'mtl' },
+    { season: '1972-1973', gp: 17, w: 18, l: 18, sv_pct: 0.0, gaa: 0.0, so: 2, team: 'mtl' },
+    { season: '1974-1975', gp: 11, w: 15, l: 20, sv_pct: 2.0, gaa: 0.0, so: 2, team: 'mtl' },
+    { season: '1975-1976', gp: 13, w: 15, l: 24, sv_pct: 9.0, gaa: 0.0, so: 3, team: 'mtl' },
+    { season: '1975-1976', gp: 13, w: 0, l: 27, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'mtl' },
+    { season: '1978-1979', gp: 16, w: 5, l: 17, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'mtl' },
+  ],
+  'kenhodge': [
+    { season: '1970-1971', gp: 7, g: 2, a: 5, pts: 7, pm: 2, team: 'bos' },
+    { season: '1971-1972', gp: 15, g: 9, a: 8, pts: 17, pm: 10, team: 'bos' },
+    { season: '1972-1973', gp: 5, g: 1, a: 0, pts: 1, pm: -6, team: 'bos' },
+    { season: '1973-1974', gp: 16, g: 6, a: 10, pts: 16, pm: -2, team: 'bos' },
+    { season: '1975-1976', gp: 12, g: 4, a: 6, pts: 10, pm: 1, team: 'bos' },
+  ],
+  'kenlinseman': [
+    { season: '1979-1980', gp: 17, g: 4, a: 18, pts: 22, pm: 13, team: 'phi' },
+  ],
+  'kenlockett': [
+    { season: '1974-1975', gp: 1, w: 9, l: 24, sv_pct: 6.0, gaa: 1.0, so: 4, team: 'van' },
+    { season: '1974-1975', gp: 1, w: 1, l: 4, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'van' },
+  ],
+  'kenschinkel': [
+    { season: '1971-1972', gp: 3, g: 2, a: 0, pts: 2, pm: -2, team: 'pit' },
+  ],
+  'kevinlowe': [
+    { season: '1979-1980', gp: 3, g: 0, a: 1, pts: 1, pm: 0, team: 'edm' },
+  ],
+  'kevinmccarthy': [
+    { season: '1977-1978', gp: 10, g: 0, a: 1, pts: 1, pm: 2, team: 'phi' },
+    { season: '1979-1980', gp: 4, g: 1, a: 0, pts: 1, pm: -1, team: 'van' },
+  ],
+  'kevinoshea': [
+    { season: '1972-1973', gp: 1, g: 0, a: 0, pts: 0, pm: -1, team: 'stl' },
+  ],
+  'kimdavis': [
+    { season: '1979-1980', gp: 4, g: 0, a: 0, pts: 0, pm: -1, team: 'pit' },
+  ],
+  'kurtwalker': [
+    { season: '1977-1978', gp: 10, g: 0, a: 0, pts: 0, pm: 0, team: 'tor' },
+  ],
+  'lannymcdonald': [
+    { season: '1974-1975', gp: 7, g: 0, a: 0, pts: 0, pm: -4, team: 'tor' },
+    { season: '1975-1976', gp: 10, g: 4, a: 4, pts: 8, pm: -6, team: 'tor' },
+    { season: '1976-1977', gp: 9, g: 10, a: 7, pts: 17, pm: 0, team: 'tor' },
+    { season: '1977-1978', gp: 13, g: 3, a: 4, pts: 7, pm: -5, team: 'tor' },
+    { season: '1978-1979', gp: 6, g: 3, a: 2, pts: 5, pm: 1, team: 'tor' },
+  ],
+  'larrybignell': [
+    { season: '1974-1975', gp: 3, g: 0, a: 0, pts: 0, pm: -1, team: 'pit' },
+  ],
+  'larrybrown': [
+    { season: '1970-1971', gp: 11, g: 0, a: 1, pts: 1, pm: 3, team: 'nyr' },
+    { season: '1974-1975', gp: 3, g: 0, a: 2, pts: 2, pm: -1, team: 'lak' },
+    { season: '1975-1976', gp: 9, g: 0, a: 0, pts: 0, pm: -3, team: 'lak' },
+  ],
+  'larrycarriere': [
+    { season: '1972-1973', gp: 6, g: 0, a: 1, pts: 1, pm: -2, team: 'buf' },
+    { season: '1974-1975', gp: 17, g: 0, a: 2, pts: 2, pm: 0, team: 'buf' },
+    { season: '1979-1980', gp: 2, g: 0, a: 0, pts: 0, pm: -1, team: 'tor' },
+  ],
+  'larrygiroux': [
+    { season: '1977-1978', gp: 2, g: 0, a: 0, pts: 0, pm: 1, team: 'det' },
+  ],
+  'larrygoodenough': [
+    { season: '1974-1975', gp: 5, g: 0, a: 4, pts: 4, pm: 0, team: 'phi' },
+    { season: '1975-1976', gp: 16, g: 3, a: 11, pts: 14, pm: 8, team: 'phi' },
+  ],
+  'larryhillman': [
+    { season: '1970-1971', gp: 4, g: 0, a: 2, pts: 2, pm: -2, team: 'phi' },
+  ],
+  'larryhornung': [
+    { season: '1971-1972', gp: 11, g: 0, a: 2, pts: 2, pm: -4, team: 'stl' },
+  ],
+  'larrymickey': [
+    { season: '1972-1973', gp: 6, g: 1, a: 0, pts: 1, pm: -3, team: 'buf' },
+  ],
+  'larrypatey': [
+    { season: '1976-1977', gp: 4, g: 1, a: 0, pts: 1, pm: -1, team: 'stl' },
+  ],
+  'larryrobinson': [
+    { season: '1972-1973', gp: 11, g: 1, a: 4, pts: 5, pm: 6, team: 'mtl' },
+    { season: '1973-1974', gp: 6, g: 0, a: 1, pts: 1, pm: -1, team: 'mtl' },
+    { season: '1975-1976', gp: 13, g: 3, a: 3, pts: 6, pm: 11, team: 'mtl' },
+    { season: '1977-1978', gp: 15, g: 4, a: 17, pts: 21, pm: 21, team: 'mtl' },
+    { season: '1979-1980', gp: 10, g: 0, a: 4, pts: 4, pm: 9, team: 'mtl' },
+  ],
+  'larrysacharuk': [
+    { season: '1974-1975', gp: 2, g: 1, a: 1, pts: 2, pm: -1, team: 'stl' },
+  ],
+  'larslindgren': [
+    { season: '1978-1979', gp: 3, g: 0, a: 0, pts: 0, pm: 0, team: 'van' },
+    { season: '1979-1980', gp: 2, g: 0, a: 1, pts: 1, pm: 0, team: 'van' },
+  ],
+  'leefogolin': [
+    { season: '1974-1975', gp: 8, g: 0, a: 0, pts: 0, pm: 0, team: 'buf' },
+    { season: '1975-1976', gp: 9, g: 0, a: 4, pts: 4, pm: 0, team: 'buf' },
+    { season: '1976-1977', gp: 4, g: 0, a: 0, pts: 0, pm: -1, team: 'buf' },
+    { season: '1978-1979', gp: 3, g: 0, a: 0, pts: 0, pm: 0, team: 'buf' },
+    { season: '1979-1980', gp: 3, g: 0, a: 0, pts: 0, pm: -5, team: 'edm' },
+  ],
+  'lenfrig': [
+    { season: '1979-1980', gp: 3, g: 0, a: 0, pts: 0, pm: -3, team: 'stl' },
+  ],
+  'leonrochefort': [
+    { season: '1970-1971', gp: 10, g: 0, a: 0, pts: 0, pm: 0, team: 'mtl' },
+  ],
+  'lewmorrison': [
+    { season: '1974-1975', gp: 9, g: 0, a: 0, pts: 0, pm: 1, team: 'pit' },
+    { season: '1975-1976', gp: 3, g: 0, a: 0, pts: 0, pm: 0, team: 'pit' },
+    { season: '1976-1977', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'pit' },
+  ],
+  'lexhudson': [
+    { season: '1978-1979', gp: 2, g: 0, a: 0, pts: 0, pm: 0, team: 'pit' },
+  ],
+  'lornehenning': [
+    { season: '1975-1976', gp: 13, g: 2, a: 0, pts: 2, pm: 0, team: 'nyi' },
+    { season: '1976-1977', gp: 12, g: 0, a: 1, pts: 1, pm: 1, team: 'nyi' },
+    { season: '1978-1979', gp: 10, g: 2, a: 0, pts: 2, pm: 0, team: 'nyi' },
+    { season: '1979-1980', gp: 21, g: 3, a: 4, pts: 7, pm: 5, team: 'nyi' },
+  ],
+  'lowellmacdonald': [
+    { season: '1974-1975', gp: 9, g: 4, a: 2, pts: 6, pm: 2, team: 'pit' },
+  ],
+  'luciendeblois': [
+    { season: '1977-1978', gp: 3, g: 0, a: 0, pts: 0, pm: -1, team: 'nyr' },
+    { season: '1978-1979', gp: 9, g: 2, a: 0, pts: 2, pm: -1, team: 'nyr' },
+  ],
+  'marceldionne': [
+    { season: '1975-1976', gp: 9, g: 6, a: 1, pts: 7, pm: 0, team: 'lak' },
+    { season: '1976-1977', gp: 9, g: 5, a: 9, pts: 14, pm: -4, team: 'lak' },
+    { season: '1977-1978', gp: 2, g: 0, a: 0, pts: 0, pm: -1, team: 'lak' },
+    { season: '1978-1979', gp: 2, g: 0, a: 1, pts: 1, pm: -5, team: 'lak' },
+    { season: '1979-1980', gp: 4, g: 0, a: 3, pts: 3, pm: -4, team: 'lak' },
+  ],
+  'marctardif': [
+    { season: '1970-1971', gp: 20, g: 3, a: 1, pts: 4, pm: -7, team: 'mtl' },
+    { season: '1971-1972', gp: 6, g: 2, a: 3, pts: 5, pm: 1, team: 'mtl' },
+    { season: '1972-1973', gp: 14, g: 6, a: 6, pts: 12, pm: 7, team: 'mtl' },
+  ],
+  'mariofaubert': [
+    { season: '1976-1977', gp: 3, g: 1, a: 0, pts: 1, pm: -1, team: 'pit' },
+    { season: '1979-1980', gp: 2, g: 0, a: 1, pts: 1, pm: -2, team: 'pit' },
+  ],
+  'mariolessard': [
+    { season: '1978-1979', gp: 2, w: 11, l: 15, sv_pct: 2.0, gaa: 0.0, so: 2, team: 'lak' },
+    { season: '1978-1979', gp: 2, w: 1, l: 19, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'lak' },
+    { season: '1979-1980', gp: 4, w: 6, l: 20, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'lak' },
+    { season: '1979-1980', gp: 4, w: 1, l: 18, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'lak' },
+  ],
+  'mariomarois': [
+    { season: '1978-1979', gp: 18, g: 0, a: 6, pts: 6, pm: 4, team: 'nyr' },
+    { season: '1979-1980', gp: 9, g: 0, a: 2, pts: 2, pm: -2, team: 'nyr' },
+  ],
+  'mariotremblay': [
+    { season: '1974-1975', gp: 11, g: 0, a: 1, pts: 1, pm: 1, team: 'mtl' },
+    { season: '1975-1976', gp: 10, g: 0, a: 1, pts: 1, pm: 0, team: 'mtl' },
+    { season: '1977-1978', gp: 5, g: 2, a: 1, pts: 3, pm: 0, team: 'mtl' },
+    { season: '1978-1979', gp: 13, g: 3, a: 4, pts: 7, pm: 0, team: 'mtl' },
+    { season: '1979-1980', gp: 10, g: 0, a: 11, pts: 11, pm: 7, team: 'mtl' },
+  ],
+  'markheaslip': [
+    { season: '1978-1979', gp: 2, g: 0, a: 0, pts: 0, pm: 0, team: 'lak' },
+  ],
+  'markmessier': [
+    { season: '1979-1980', gp: 3, g: 1, a: 2, pts: 3, pm: 2, team: 'edm' },
+  ],
+  'marknapier': [
+    { season: '1978-1979', gp: 12, g: 3, a: 2, pts: 5, pm: 2, team: 'mtl' },
+    { season: '1979-1980', gp: 10, g: 2, a: 6, pts: 8, pm: -2, team: 'mtl' },
+  ],
+  'melbridgman': [
+    { season: '1975-1976', gp: 16, g: 6, a: 8, pts: 14, pm: 1, team: 'phi' },
+    { season: '1976-1977', gp: 7, g: 1, a: 0, pts: 1, pm: 0, team: 'phi' },
+    { season: '1977-1978', gp: 12, g: 1, a: 7, pts: 8, pm: 0, team: 'phi' },
+    { season: '1979-1980', gp: 19, g: 2, a: 9, pts: 11, pm: 8, team: 'phi' },
+  ],
+  'michelbelhumeur': [
+    { season: '1972-1973', gp: 1, w: 3, l: 20, sv_pct: 1.0, gaa: 0.0, so: 1, team: 'phi' },
+  ],
+  'micheldeziel': [
+    { season: '1974-1975', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'buf' },
+  ],
+  'michellarocque': [
+    { season: '1973-1974', gp: 6, w: 10, l: 41, sv_pct: 6.0, gaa: 0.0, so: 0, team: 'mtl' },
+    { season: '1978-1979', gp: 1, w: 15, l: 11, sv_pct: 0.0, gaa: 0.0, so: 2, team: 'mtl' },
+    { season: '1978-1979', gp: 1, w: 3, l: 17, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'mtl' },
+    { season: '1979-1980', gp: 5, w: 8, l: 18, sv_pct: 0.0, gaa: 0.0, so: 2, team: 'mtl' },
+    { season: '1979-1980', gp: 5, w: 3, l: 16, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'mtl' },
+  ],
+  'michelplasse': [
+    { season: '1975-1976', gp: 3, w: 0, l: 4, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'pit' },
+    { season: '1975-1976', gp: 3, w: 6, l: 18, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'pit' },
+  ],
+  'mikebossy': [
+    { season: '1977-1978', gp: 7, g: 2, a: 2, pts: 4, pm: 3, team: 'nyi' },
+    { season: '1978-1979', gp: 10, g: 6, a: 2, pts: 8, pm: 5, team: 'nyi' },
+    { season: '1979-1980', gp: 16, g: 10, a: 13, pts: 23, pm: -4, team: 'nyi' },
+  ],
+  'mikecorrigan': [
+    { season: '1973-1974', gp: 3, g: 0, a: 1, pts: 1, pm: -2, team: 'lak' },
+    { season: '1974-1975', gp: 3, g: 0, a: 0, pts: 0, pm: -3, team: 'lak' },
+    { season: '1975-1976', gp: 9, g: 2, a: 2, pts: 4, pm: -1, team: 'lak' },
+    { season: '1976-1977', gp: 2, g: 0, a: 0, pts: 0, pm: 1, team: 'pit' },
+  ],
+  'mikecrombeen': [
+    { season: '1979-1980', gp: 2, g: 0, a: 0, pts: 0, pm: 0, team: 'stl' },
+  ],
+  'mikekaszycki': [
+    { season: '1977-1978', gp: 7, g: 1, a: 3, pts: 4, pm: 2, team: 'nyi' },
+    { season: '1978-1979', gp: 8, g: 1, a: 3, pts: 4, pm: 3, team: 'nyi' },
+    { season: '1979-1980', gp: 2, g: 0, a: 0, pts: 0, pm: 0, team: 'tor' },
+  ],
+  'mikeliut': [
+    { season: '1979-1980', gp: 3, w: 4, l: 21, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'stl' },
+  ],
+  'mikemcewen': [
+    { season: '1978-1979', gp: 18, g: 2, a: 11, pts: 13, pm: -5, team: 'nyr' },
+  ],
+  'mikemilbury': [
+    { season: '1975-1976', gp: 11, g: 0, a: 0, pts: 0, pm: -2, team: 'bos' },
+    { season: '1976-1977', gp: 13, g: 2, a: 2, pts: 4, pm: 3, team: 'bos' },
+    { season: '1977-1978', gp: 15, g: 1, a: 8, pts: 9, pm: 10, team: 'bos' },
+    { season: '1978-1979', gp: 11, g: 1, a: 7, pts: 8, pm: 4, team: 'bos' },
+  ],
+  'mikemurphy': [
+    { season: '1971-1972', gp: 11, g: 2, a: 3, pts: 5, pm: -9, team: 'stl' },
+    { season: '1973-1974', gp: 5, g: 0, a: 4, pts: 4, pm: 1, team: 'lak' },
+    { season: '1974-1975', gp: 3, g: 3, a: 0, pts: 3, pm: -4, team: 'lak' },
+    { season: '1976-1977', gp: 9, g: 4, a: 9, pts: 13, pm: 1, team: 'lak' },
+    { season: '1979-1980', gp: 4, g: 1, a: 0, pts: 1, pm: -2, team: 'lak' },
+  ],
+  'mikepalmateer': [
+    { season: '1978-1979', gp: 5, w: 10, l: 15, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'tor' },
+    { season: '1979-1980', gp: 1, w: 1, l: 1, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'tor' },
+    { season: '1979-1980', gp: 1, w: 9, l: 9, sv_pct: 0.0, gaa: 0.0, so: 2, team: 'tor' },
+  ],
+  'mikepelyk': [
+    { season: '1970-1971', gp: 6, g: 0, a: 0, pts: 0, pm: 1, team: 'tor' },
+    { season: '1977-1978', gp: 12, g: 0, a: 1, pts: 1, pm: 0, team: 'tor' },
+  ],
+  'mikepolich': [
+    { season: '1976-1977', gp: 5, g: 0, a: 0, pts: 0, pm: 0, team: 'mtl' },
+  ],
+  'mikeramsey': [
+    { season: '1979-1980', gp: 13, g: 1, a: 2, pts: 3, pm: -3, team: 'buf' },
+  ],
+  'mikerobitaille': [
+    { season: '1972-1973', gp: 6, g: 0, a: 0, pts: 0, pm: -1, team: 'buf' },
+    { season: '1974-1975', gp: 5, g: 0, a: 1, pts: 1, pm: -5, team: 'van' },
+    { season: '1975-1976', gp: 2, g: 0, a: 0, pts: 0, pm: -1, team: 'van' },
+  ],
+  'mikewalton': [
+    { season: '1970-1971', gp: 5, g: 2, a: 0, pts: 2, pm: -3, team: 'bos' },
+    { season: '1971-1972', gp: 15, g: 6, a: 6, pts: 12, pm: 1, team: 'bos' },
+    { season: '1975-1976', gp: 2, g: 0, a: 0, pts: 0, pm: -2, team: 'van' },
+  ],
+  'murraywilson': [
+    { season: '1972-1973', gp: 16, g: 2, a: 4, pts: 6, pm: -1, team: 'mtl' },
+    { season: '1973-1974', gp: 5, g: 1, a: 0, pts: 1, pm: -1, team: 'mtl' },
+    { season: '1974-1975', gp: 5, g: 0, a: 3, pts: 3, pm: 1, team: 'mtl' },
+    { season: '1975-1976', gp: 12, g: 1, a: 1, pts: 2, pm: 1, team: 'mtl' },
+    { season: '1976-1977', gp: 14, g: 1, a: 6, pts: 7, pm: 0, team: 'mtl' },
+  ],
+  'neilkomadoski': [
+    { season: '1973-1974', gp: 2, g: 0, a: 0, pts: 0, pm: 0, team: 'lak' },
+    { season: '1974-1975', gp: 3, g: 0, a: 0, pts: 0, pm: 0, team: 'lak' },
+    { season: '1975-1976', gp: 9, g: 0, a: 0, pts: 0, pm: 0, team: 'lak' },
+  ],
+  'nickbeverley': [
+    { season: '1974-1975', gp: 3, g: 0, a: 1, pts: 1, pm: 2, team: 'nyr' },
+  ],
+  'nickfotiu': [
+    { season: '1977-1978', gp: 3, g: 0, a: 0, pts: 0, pm: 0, team: 'nyr' },
+    { season: '1978-1979', gp: 4, g: 0, a: 0, pts: 0, pm: 0, team: 'nyr' },
+  ],
+  'nickharbaruk': [
+    { season: '1971-1972', gp: 4, g: 0, a: 1, pts: 1, pm: -2, team: 'pit' },
+  ],
+  'nicklibett': [
+    { season: '1977-1978', gp: 7, g: 3, a: 1, pts: 4, pm: -8, team: 'det' },
+  ],
+  'noelpicard': [
+    { season: '1970-1971', gp: 6, g: 1, a: 1, pts: 2, pm: -1, team: 'stl' },
+  ],
+  'normbarnes': [
+    { season: '1978-1979', gp: 2, g: 0, a: 0, pts: 0, pm: -2, team: 'phi' },
+  ],
+  'normullman': [
+    { season: '1970-1971', gp: 6, g: 0, a: 2, pts: 2, pm: -1, team: 'tor' },
+    { season: '1971-1972', gp: 5, g: 1, a: 3, pts: 4, pm: -6, team: 'tor' },
+    { season: '1973-1974', gp: 4, g: 1, a: 1, pts: 2, pm: -2, team: 'tor' },
+    { season: '1974-1975', gp: 7, g: 0, a: 0, pts: 0, pm: -2, team: 'tor' },
+  ],
+  'orestkindrachuk': [
+    { season: '1973-1974', gp: 17, g: 5, a: 4, pts: 9, pm: 8, team: 'phi' },
+    { season: '1974-1975', gp: 14, g: 0, a: 2, pts: 2, pm: -3, team: 'phi' },
+    { season: '1975-1976', gp: 16, g: 4, a: 7, pts: 11, pm: 3, team: 'phi' },
+    { season: '1976-1977', gp: 10, g: 2, a: 1, pts: 3, pm: 1, team: 'phi' },
+    { season: '1977-1978', gp: 12, g: 5, a: 5, pts: 10, pm: 3, team: 'phi' },
+    { season: '1978-1979', gp: 7, g: 4, a: 1, pts: 5, pm: 0, team: 'pit' },
+  ],
+  'patboutette': [
+    { season: '1975-1976', gp: 10, g: 1, a: 4, pts: 5, pm: -1, team: 'tor' },
+    { season: '1977-1978', gp: 13, g: 3, a: 3, pts: 6, pm: 1, team: 'tor' },
+    { season: '1978-1979', gp: 6, g: 2, a: 2, pts: 4, pm: 0, team: 'tor' },
+  ],
+  'patconacher': [
+    { season: '1979-1980', gp: 3, g: 0, a: 1, pts: 1, pm: 1, team: 'nyr' },
+  ],
+  'pathickey': [
+    { season: '1977-1978', gp: 3, g: 2, a: 0, pts: 2, pm: -2, team: 'nyr' },
+    { season: '1978-1979', gp: 18, g: 1, a: 7, pts: 8, pm: 1, team: 'nyr' },
+    { season: '1979-1980', gp: 3, g: 0, a: 0, pts: 0, pm: -4, team: 'tor' },
+  ],
+  'pathughes': [
+    { season: '1978-1979', gp: 8, g: 1, a: 2, pts: 3, pm: -3, team: 'mtl' },
+    { season: '1979-1980', gp: 5, g: 0, a: 0, pts: 0, pm: -4, team: 'pit' },
+  ],
+  'patprice': [
+    { season: '1977-1978', gp: 5, g: 0, a: 1, pts: 1, pm: -2, team: 'nyi' },
+    { season: '1978-1979', gp: 7, g: 0, a: 1, pts: 1, pm: -1, team: 'nyi' },
+    { season: '1979-1980', gp: 3, g: 0, a: 0, pts: 0, pm: 0, team: 'edm' },
+  ],
+  'paulcurtis': [
+    { season: '1972-1973', gp: 5, g: 0, a: 0, pts: 0, pm: -4, team: 'stl' },
+  ],
+  'paulharrison': [
+    { season: '1978-1979', gp: 2, w: 2, l: 27, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'tor' },
+    { season: '1978-1979', gp: 2, w: 2, l: 18, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'tor' },
+  ],
+  'paulhenderson': [
+    { season: '1970-1971', gp: 6, g: 5, a: 1, pts: 6, pm: -1, team: 'tor' },
+  ],
+  'paulholmgren': [
+    { season: '1976-1977', gp: 10, g: 1, a: 1, pts: 2, pm: -2, team: 'phi' },
+    { season: '1977-1978', gp: 12, g: 1, a: 4, pts: 5, pm: -7, team: 'phi' },
+  ],
+  'paulinbordeleau': [
+    { season: '1974-1975', gp: 5, g: 2, a: 1, pts: 3, pm: 0, team: 'van' },
+  ],
+  'paulmcintosh': [
+    { season: '1974-1975', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'buf' },
+    { season: '1975-1976', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'buf' },
+  ],
+  'paulwoods': [
+    { season: '1977-1978', gp: 7, g: 0, a: 5, pts: 5, pm: 4, team: 'det' },
+  ],
+  'perryturnbull': [
+    { season: '1979-1980', gp: 3, g: 1, a: 1, pts: 2, pm: -2, team: 'stl' },
+  ],
+  'petemahovlich': [
+    { season: '1970-1971', gp: 20, g: 10, a: 6, pts: 16, pm: -3, team: 'mtl' },
+    { season: '1971-1972', gp: 6, g: 0, a: 2, pts: 2, pm: -2, team: 'mtl' },
+    { season: '1973-1974', gp: 6, g: 2, a: 1, pts: 3, pm: -5, team: 'mtl' },
+    { season: '1974-1975', gp: 11, g: 6, a: 10, pts: 16, pm: 10, team: 'mtl' },
+    { season: '1975-1976', gp: 13, g: 4, a: 8, pts: 12, pm: 5, team: 'mtl' },
+    { season: '1976-1977', gp: 13, g: 4, a: 5, pts: 9, pm: 2, team: 'mtl' },
+    { season: '1978-1979', gp: 2, g: 0, a: 1, pts: 1, pm: 0, team: 'pit' },
+  ],
+  'petepeeters': [
+    { season: '1979-1980', gp: 13, w: 7, l: 13, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'phi' },
+  ],
+  'peterdriscoll': [
+    { season: '1979-1980', gp: 3, g: 0, a: 0, pts: 0, pm: -1, team: 'edm' },
+  ],
+  'petermcduffe': [
+    { season: '1971-1972', gp: 1, w: 15, l: 17, sv_pct: 1.0, gaa: 0.0, so: 4, team: 'stl' },
+    { season: '1971-1972', gp: 1, w: 4, l: 5, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'stl' },
+  ],
+  'petermcnab': [
+    { season: '1974-1975', gp: 17, g: 2, a: 6, pts: 8, pm: -2, team: 'buf' },
+    { season: '1976-1977', gp: 14, g: 5, a: 3, pts: 8, pm: -5, team: 'bos' },
+    { season: '1977-1978', gp: 15, g: 8, a: 11, pts: 19, pm: 7, team: 'bos' },
+    { season: '1978-1979', gp: 11, g: 5, a: 3, pts: 8, pm: 1, team: 'bos' },
+    { season: '1979-1980', gp: 10, g: 8, a: 6, pts: 14, pm: 1, team: 'bos' },
+  ],
+  'petestemkowski': [
+    { season: '1970-1971', gp: 13, g: 3, a: 2, pts: 5, pm: -4, team: 'nyr' },
+    { season: '1971-1972', gp: 16, g: 4, a: 8, pts: 12, pm: -1, team: 'nyr' },
+    { season: '1972-1973', gp: 10, g: 4, a: 2, pts: 6, pm: -2, team: 'nyr' },
+    { season: '1973-1974', gp: 13, g: 6, a: 6, pts: 12, pm: 3, team: 'nyr' },
+    { season: '1974-1975', gp: 3, g: 1, a: 0, pts: 1, pm: 0, team: 'nyr' },
+    { season: '1977-1978', gp: 2, g: 1, a: 0, pts: 1, pm: 0, team: 'lak' },
+  ],
+  'philesposito': [
+    { season: '1970-1971', gp: 7, g: 3, a: 7, pts: 10, pm: 0, team: 'bos' },
+    { season: '1971-1972', gp: 15, g: 9, a: 15, pts: 24, pm: 16, team: 'bos' },
+    { season: '1972-1973', gp: 2, g: 0, a: 1, pts: 1, pm: -4, team: 'bos' },
+    { season: '1973-1974', gp: 16, g: 9, a: 5, pts: 14, pm: -2, team: 'bos' },
+    { season: '1974-1975', gp: 3, g: 4, a: 1, pts: 5, pm: 2, team: 'bos' },
+    { season: '1978-1979', gp: 18, g: 8, a: 12, pts: 20, pm: -1, team: 'nyr' },
+  ],
+  'philgoyette': [
+    { season: '1971-1972', gp: 13, g: 1, a: 3, pts: 4, pm: 0, team: 'nyr' },
+  ],
+  'philmyre': [
+    { season: '1979-1980', gp: 6, w: 3, l: 20, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'phi' },
+  ],
+  'philroberto': [
+    { season: '1971-1972', gp: 11, g: 7, a: 6, pts: 13, pm: -8, team: 'stl' },
+    { season: '1972-1973', gp: 5, g: 2, a: 1, pts: 3, pm: -6, team: 'stl' },
+  ],
+  'pierrebouchard': [
+    { season: '1971-1972', gp: 1, g: 0, a: 0, pts: 0, pm: 1, team: 'mtl' },
+    { season: '1972-1973', gp: 17, g: 1, a: 3, pts: 4, pm: 14, team: 'mtl' },
+    { season: '1973-1974', gp: 6, g: 0, a: 2, pts: 2, pm: 3, team: 'mtl' },
+    { season: '1974-1975', gp: 10, g: 0, a: 2, pts: 2, pm: 5, team: 'mtl' },
+    { season: '1975-1976', gp: 13, g: 2, a: 0, pts: 2, pm: 0, team: 'mtl' },
+    { season: '1976-1977', gp: 6, g: 0, a: 1, pts: 1, pm: 4, team: 'mtl' },
+  ],
+  'pierrejarry': [
+    { season: '1971-1972', gp: 5, g: 0, a: 1, pts: 1, pm: -2, team: 'tor' },
+  ],
+  'pierrelarouche': [
+    { season: '1976-1977', gp: 3, g: 0, a: 3, pts: 3, pm: 0, team: 'pit' },
+    { season: '1977-1978', gp: 5, g: 2, a: 1, pts: 3, pm: 2, team: 'mtl' },
+  ],
+  'pierremondou': [
+    { season: '1977-1978', gp: 15, g: 3, a: 7, pts: 10, pm: 8, team: 'mtl' },
+    { season: '1978-1979', gp: 16, g: 3, a: 6, pts: 9, pm: 5, team: 'mtl' },
+  ],
+  'pierreplante': [
+    { season: '1972-1973', gp: 5, g: 2, a: 0, pts: 2, pm: 0, team: 'stl' },
+    { season: '1974-1975', gp: 2, g: 0, a: 0, pts: 0, pm: -2, team: 'stl' },
+    { season: '1976-1977', gp: 4, g: 0, a: 0, pts: 0, pm: -2, team: 'stl' },
+  ],
+  'pitmartin': [
+    { season: '1978-1979', gp: 3, g: 0, a: 1, pts: 1, pm: -2, team: 'van' },
+  ],
+  'ralphstewart': [
+    { season: '1975-1976', gp: 6, g: 1, a: 1, pts: 2, pm: -1, team: 'nyi' },
+  ],
+  'randycarlyle': [
+    { season: '1978-1979', gp: 7, g: 0, a: 0, pts: 0, pm: -4, team: 'pit' },
+  ],
+  'randyholt': [
+    { season: '1978-1979', gp: 2, g: 0, a: 0, pts: 0, pm: 0, team: 'lak' },
+  ],
+  'randymanery': [
+    { season: '1978-1979', gp: 2, g: 0, a: 0, pts: 0, pm: 0, team: 'lak' },
+  ],
+  'randyrota': [
+    { season: '1973-1974', gp: 5, g: 0, a: 1, pts: 1, pm: 0, team: 'lak' },
+  ],
+  'raymaluta': [
+    { season: '1975-1976', gp: 2, g: 0, a: 0, pts: 0, pm: 0, team: 'bos' },
+  ],
+  'raymarkham': [
+    { season: '1979-1980', gp: 7, g: 1, a: 0, pts: 1, pm: 1, team: 'nyr' },
+  ],
+  'redberenson': [
+    { season: '1975-1976', gp: 3, g: 1, a: 2, pts: 3, pm: 0, team: 'stl' },
+    { season: '1976-1977', gp: 4, g: 0, a: 0, pts: 0, pm: -8, team: 'stl' },
+  ],
+  'reedlarson': [
+    { season: '1977-1978', gp: 7, g: 0, a: 2, pts: 2, pm: -5, team: 'det' },
+  ],
+  'reggieleach': [
+    { season: '1970-1971', gp: 3, g: 0, a: 0, pts: 0, pm: 0, team: 'bos' },
+    { season: '1974-1975', gp: 17, g: 8, a: 2, pts: 10, pm: 5, team: 'phi' },
+    { season: '1975-1976', gp: 16, g: 19, a: 5, pts: 24, pm: 14, team: 'phi' },
+    { season: '1976-1977', gp: 10, g: 4, a: 5, pts: 9, pm: 2, team: 'phi' },
+    { season: '1977-1978', gp: 12, g: 2, a: 2, pts: 4, pm: -3, team: 'phi' },
+    { season: '1979-1980', gp: 19, g: 9, a: 7, pts: 16, pm: 8, team: 'phi' },
+  ],
+  'renérobert': [
+    { season: '1972-1973', gp: 6, g: 5, a: 3, pts: 8, pm: 1, team: 'buf' },
+    { season: '1974-1975', gp: 16, g: 5, a: 8, pts: 13, pm: -2, team: 'buf' },
+    { season: '1975-1976', gp: 9, g: 3, a: 2, pts: 5, pm: -3, team: 'buf' },
+  ],
+  'richardmulhern': [
+    { season: '1979-1980', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'tor' },
+  ],
+  'richiedunn': [
+    { season: '1979-1980', gp: 14, g: 2, a: 8, pts: 10, pm: 7, team: 'buf' },
+  ],
+  'richleduc': [
+    { season: '1973-1974', gp: 5, g: 0, a: 0, pts: 0, pm: -1, team: 'bos' },
+  ],
+  'rickblight': [
+    { season: '1978-1979', gp: 3, g: 0, a: 4, pts: 4, pm: 2, team: 'van' },
+  ],
+  'rickbowness': [
+    { season: '1977-1978', gp: 4, g: 0, a: 0, pts: 0, pm: 0, team: 'det' },
+  ],
+  'rickchartraw': [
+    { season: '1976-1977', gp: 13, g: 2, a: 1, pts: 3, pm: 4, team: 'mtl' },
+    { season: '1977-1978', gp: 10, g: 1, a: 0, pts: 1, pm: 1, team: 'mtl' },
+    { season: '1978-1979', gp: 16, g: 2, a: 1, pts: 3, pm: 5, team: 'mtl' },
+    { season: '1979-1980', gp: 10, g: 2, a: 2, pts: 4, pm: 5, team: 'mtl' },
+  ],
+  'rickdudley': [
+    { season: '1978-1979', gp: 3, g: 1, a: 1, pts: 2, pm: 2, team: 'buf' },
+  ],
+  'rickhampton': [
+    { season: '1978-1979', gp: 2, g: 0, a: 0, pts: 0, pm: 0, team: 'lak' },
+  ],
+  'rickkehoe': [
+    { season: '1975-1976', gp: 3, g: 0, a: 0, pts: 0, pm: -2, team: 'pit' },
+    { season: '1976-1977', gp: 3, g: 0, a: 2, pts: 2, pm: -2, team: 'pit' },
+    { season: '1978-1979', gp: 7, g: 0, a: 2, pts: 2, pm: 1, team: 'pit' },
+  ],
+  'ricklapointe': [
+    { season: '1976-1977', gp: 10, g: 0, a: 0, pts: 0, pm: -5, team: 'phi' },
+    { season: '1978-1979', gp: 7, g: 0, a: 1, pts: 1, pm: -4, team: 'phi' },
+    { season: '1979-1980', gp: 3, g: 0, a: 1, pts: 1, pm: -4, team: 'stl' },
+  ],
+  'rickley': [
+    { season: '1970-1971', gp: 6, g: 0, a: 2, pts: 2, pm: 2, team: 'tor' },
+    { season: '1971-1972', gp: 5, g: 0, a: 0, pts: 0, pm: -2, team: 'tor' },
+  ],
+  'rickmacleish': [
+    { season: '1972-1973', gp: 10, g: 3, a: 4, pts: 7, pm: -2, team: 'phi' },
+    { season: '1973-1974', gp: 17, g: 13, a: 9, pts: 22, pm: 0, team: 'phi' },
+    { season: '1974-1975', gp: 17, g: 11, a: 9, pts: 20, pm: 17, team: 'phi' },
+    { season: '1976-1977', gp: 10, g: 4, a: 9, pts: 13, pm: 1, team: 'phi' },
+    { season: '1977-1978', gp: 12, g: 7, a: 9, pts: 16, pm: 1, team: 'phi' },
+    { season: '1978-1979', gp: 7, g: 0, a: 1, pts: 1, pm: -5, team: 'phi' },
+    { season: '1979-1980', gp: 19, g: 9, a: 6, pts: 15, pm: 1, team: 'phi' },
+  ],
+  'rickmartin': [
+    { season: '1974-1975', gp: 17, g: 7, a: 8, pts: 15, pm: -4, team: 'buf' },
+    { season: '1975-1976', gp: 9, g: 4, a: 7, pts: 11, pm: -1, team: 'buf' },
+    { season: '1976-1977', gp: 6, g: 2, a: 1, pts: 3, pm: -1, team: 'buf' },
+    { season: '1978-1979', gp: 3, g: 0, a: 3, pts: 3, pm: 1, team: 'buf' },
+  ],
+  'rickmiddleton': [
+    { season: '1976-1977', gp: 13, g: 5, a: 4, pts: 9, pm: 4, team: 'bos' },
+    { season: '1978-1979', gp: 11, g: 4, a: 8, pts: 12, pm: 3, team: 'bos' },
+  ],
+  'ricksmith': [
+    { season: '1970-1971', gp: 6, g: 0, a: 0, pts: 0, pm: 1, team: 'bos' },
+    { season: '1976-1977', gp: 14, g: 0, a: 9, pts: 9, pm: 11, team: 'bos' },
+    { season: '1977-1978', gp: 15, g: 1, a: 5, pts: 6, pm: -1, team: 'bos' },
+    { season: '1978-1979', gp: 11, g: 0, a: 4, pts: 4, pm: 2, team: 'bos' },
+    { season: '1979-1980', gp: 6, g: 1, a: 1, pts: 2, pm: -2, team: 'bos' },
+  ],
+  'rickvaive': [
+    { season: '1979-1980', gp: 3, g: 1, a: 0, pts: 1, pm: -5, team: 'tor' },
+  ],
+  'ricseiling': [
+    { season: '1977-1978', gp: 8, g: 0, a: 2, pts: 2, pm: 3, team: 'buf' },
+    { season: '1978-1979', gp: 3, g: 0, a: 1, pts: 1, pm: 0, team: 'buf' },
+    { season: '1979-1980', gp: 14, g: 5, a: 4, pts: 9, pm: 7, team: 'buf' },
+  ],
+  'ristosiltanen': [
+    { season: '1979-1980', gp: 2, g: 0, a: 0, pts: 0, pm: 0, team: 'edm' },
+  ],
+  'robbiemoore': [
+    { season: '1978-1979', gp: 5, w: 9, l: 13, sv_pct: 0.0, gaa: 2.0, so: 0, team: 'phi' },
+  ],
+  'robertpalmer': [
+    { season: '1978-1979', gp: 2, g: 0, a: 0, pts: 0, pm: -5, team: 'lak' },
+  ],
+  'robmcclanahan': [
+    { season: '1979-1980', gp: 10, g: 0, a: 1, pts: 1, pm: -3, team: 'buf' },
+  ],
+  'robtudor': [
+    { season: '1978-1979', gp: 2, g: 0, a: 0, pts: 0, pm: 0, team: 'van' },
+  ],
+  'rodgilbert': [
+    { season: '1971-1972', gp: 16, g: 7, a: 8, pts: 15, pm: 2, team: 'nyr' },
+    { season: '1973-1974', gp: 13, g: 3, a: 5, pts: 8, pm: -4, team: 'nyr' },
+  ],
+  'rodlangway': [
+    { season: '1978-1979', gp: 8, g: 0, a: 0, pts: 0, pm: -2, team: 'mtl' },
+    { season: '1979-1980', gp: 10, g: 3, a: 3, pts: 6, pm: 6, team: 'mtl' },
+  ],
+  'rodseiling': [
+    { season: '1973-1974', gp: 13, g: 0, a: 2, pts: 2, pm: 0, team: 'nyr' },
+    { season: '1975-1976', gp: 10, g: 0, a: 1, pts: 1, pm: -9, team: 'tor' },
+    { season: '1976-1977', gp: 4, g: 0, a: 0, pts: 0, pm: -7, team: 'stl' },
+  ],
+  'rogercrozier': [
+    { season: '1972-1973', gp: 4, w: 8, l: 35, sv_pct: 0.0, gaa: 0.0, so: 2, team: 'buf' },
+    { season: '1974-1975', gp: 5, w: 11, l: 25, sv_pct: 2.0, gaa: 0.0, so: 1, team: 'buf' },
+  ],
+  'rogievachon': [
+    { season: '1974-1975', gp: 3, w: 4, l: 24, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'lak' },
+    { season: '1975-1976', gp: 7, w: 15, l: 13, sv_pct: 1.0, gaa: 2.0, so: 1, team: 'lak' },
+    { season: '1976-1977', gp: 9, w: 4, l: 18, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'lak' },
+    { season: '1977-1978', gp: 2, w: 6, l: 12, sv_pct: 4.0, gaa: 0.0, so: 0, team: 'lak' },
+  ],
+  'ronduguay': [
+    { season: '1977-1978', gp: 3, g: 1, a: 1, pts: 2, pm: -2, team: 'nyr' },
+    { season: '1978-1979', gp: 18, g: 5, a: 4, pts: 9, pm: 8, team: 'nyr' },
+    { season: '1979-1980', gp: 9, g: 5, a: 2, pts: 7, pm: -3, team: 'nyr' },
+  ],
+  'ronellis': [
+    { season: '1970-1971', gp: 6, g: 1, a: 1, pts: 2, pm: -1, team: 'tor' },
+    { season: '1974-1975', gp: 7, g: 3, a: 0, pts: 3, pm: -3, team: 'tor' },
+    { season: '1977-1978', gp: 13, g: 3, a: 2, pts: 5, pm: 4, team: 'tor' },
+    { season: '1979-1980', gp: 3, g: 0, a: 0, pts: 0, pm: 0, team: 'tor' },
+  ],
+  'rongrahame': [
+    { season: '1977-1978', gp: 4, w: 9, l: 25, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'bos' },
+    { season: '1977-1978', gp: 4, w: 9, l: 15, sv_pct: 6.0, gaa: 0.0, so: 2, team: 'bos' },
+  ],
+  'rongreschner': [
+    { season: '1974-1975', gp: 3, g: 0, a: 1, pts: 1, pm: 0, team: 'nyr' },
+    { season: '1977-1978', gp: 3, g: 0, a: 0, pts: 0, pm: -4, team: 'nyr' },
+    { season: '1978-1979', gp: 18, g: 7, a: 5, pts: 12, pm: 4, team: 'nyr' },
+    { season: '1979-1980', gp: 9, g: 0, a: 6, pts: 6, pm: -1, team: 'nyr' },
+  ],
+  'ronharris': [
+    { season: '1972-1973', gp: 10, g: 0, a: 3, pts: 3, pm: 4, team: 'nyr' },
+  ],
+  'ronlow': [
+    { season: '1979-1980', gp: 3, w: 9, l: 16, sv_pct: 0.0, gaa: 0.0, so: 3, team: 'edm' },
+    { season: '1979-1980', gp: 3, w: 5, l: 14, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'edm' },
+  ],
+  'ronschock': [
+    { season: '1977-1978', gp: 2, g: 0, a: 0, pts: 0, pm: 0, team: 'buf' },
+  ],
+  'ronsedlbauer': [
+    { season: '1974-1975', gp: 5, g: 0, a: 0, pts: 0, pm: -5, team: 'van' },
+  ],
+  'ronstackhouse': [
+    { season: '1974-1975', gp: 9, g: 2, a: 6, pts: 8, pm: -1, team: 'pit' },
+    { season: '1976-1977', gp: 3, g: 2, a: 1, pts: 3, pm: -4, team: 'pit' },
+    { season: '1979-1980', gp: 5, g: 1, a: 0, pts: 1, pm: -4, team: 'pit' },
+  ],
+  'ronstewart': [
+    { season: '1970-1971', gp: 13, g: 1, a: 0, pts: 1, pm: 1, team: 'nyr' },
+    { season: '1971-1972', gp: 8, g: 2, a: 1, pts: 3, pm: 2, team: 'nyr' },
+  ],
+  'ronwilson': [
+    { season: '1978-1979', gp: 3, g: 0, a: 1, pts: 1, pm: 0, team: 'tor' },
+    { season: '1979-1980', gp: 3, g: 1, a: 2, pts: 3, pm: 1, team: 'tor' },
+  ],
+  'rosslonsberry': [
+    { season: '1972-1973', gp: 11, g: 4, a: 3, pts: 7, pm: -1, team: 'phi' },
+    { season: '1974-1975', gp: 17, g: 4, a: 3, pts: 7, pm: 2, team: 'phi' },
+    { season: '1975-1976', gp: 16, g: 4, a: 3, pts: 7, pm: -3, team: 'phi' },
+    { season: '1976-1977', gp: 10, g: 1, a: 2, pts: 3, pm: -2, team: 'phi' },
+    { season: '1978-1979', gp: 7, g: 0, a: 2, pts: 2, pm: -3, team: 'pit' },
+    { season: '1979-1980', gp: 5, g: 2, a: 1, pts: 3, pm: -1, team: 'pit' },
+  ],
+  'russanderson': [
+    { season: '1978-1979', gp: 2, g: 0, a: 0, pts: 0, pm: 0, team: 'pit' },
+    { season: '1979-1980', gp: 5, g: 0, a: 2, pts: 2, pm: -5, team: 'pit' },
+  ],
+  'réjeanhoule': [
+    { season: '1970-1971', gp: 20, g: 2, a: 5, pts: 7, pm: 2, team: 'mtl' },
+    { season: '1976-1977', gp: 6, g: 0, a: 1, pts: 1, pm: -1, team: 'mtl' },
+    { season: '1977-1978', gp: 15, g: 3, a: 8, pts: 11, pm: 7, team: 'mtl' },
+    { season: '1979-1980', gp: 10, g: 4, a: 5, pts: 9, pm: 4, team: 'mtl' },
+  ],
+  'sergesavard': [
+    { season: '1971-1972', gp: 6, g: 0, a: 0, pts: 0, pm: 0, team: 'mtl' },
+    { season: '1974-1975', gp: 11, g: 1, a: 7, pts: 8, pm: 2, team: 'mtl' },
+    { season: '1975-1976', gp: 13, g: 3, a: 6, pts: 9, pm: 15, team: 'mtl' },
+    { season: '1976-1977', gp: 14, g: 2, a: 7, pts: 9, pm: 11, team: 'mtl' },
+    { season: '1978-1979', gp: 16, g: 2, a: 7, pts: 9, pm: 8, team: 'mtl' },
+  ],
+  'sheldonkannegiesser': [
+    { season: '1972-1973', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'nyr' },
+    { season: '1974-1975', gp: 3, g: 0, a: 1, pts: 1, pm: -2, team: 'lak' },
+    { season: '1975-1976', gp: 9, g: 0, a: 0, pts: 0, pm: 0, team: 'lak' },
+  ],
+  'simonnolet': [
+    { season: '1970-1971', gp: 4, g: 2, a: 1, pts: 3, pm: -4, team: 'phi' },
+    { season: '1973-1974', gp: 15, g: 1, a: 1, pts: 2, pm: 0, team: 'phi' },
+  ],
+  'stangilbertson': [
+    { season: '1975-1976', gp: 3, g: 1, a: 1, pts: 2, pm: 0, team: 'pit' },
+  ],
+  'stanjonathan': [
+    { season: '1976-1977', gp: 14, g: 4, a: 2, pts: 6, pm: -1, team: 'bos' },
+    { season: '1977-1978', gp: 15, g: 0, a: 1, pts: 1, pm: -5, team: 'bos' },
+  ],
+  'stansmyl': [
+    { season: '1978-1979', gp: 2, g: 1, a: 1, pts: 2, pm: -1, team: 'van' },
+  ],
+  'stanweir': [
+    { season: '1975-1976', gp: 9, g: 1, a: 3, pts: 4, pm: -3, team: 'tor' },
+    { season: '1977-1978', gp: 13, g: 3, a: 1, pts: 4, pm: -3, team: 'tor' },
+  ],
+  'stefanpersson': [
+    { season: '1978-1979', gp: 10, g: 0, a: 4, pts: 4, pm: -4, team: 'nyi' },
+  ],
+  'steveandrascik': [
+    { season: '1971-1972', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'nyr' },
+  ],
+  'stevecardwell': [
+    { season: '1971-1972', gp: 4, g: 0, a: 0, pts: 0, pm: -1, team: 'pit' },
+  ],
+  'stevedurbano': [
+    { season: '1972-1973', gp: 5, g: 0, a: 2, pts: 2, pm: -2, team: 'stl' },
+  ],
+  'stevejensen': [
+    { season: '1978-1979', gp: 2, g: 0, a: 0, pts: 0, pm: -1, team: 'lak' },
+    { season: '1979-1980', gp: 4, g: 0, a: 0, pts: 0, pm: -3, team: 'lak' },
+  ],
+  'stevelangdon': [
+    { season: '1975-1976', gp: 4, g: 0, a: 0, pts: 0, pm: -2, team: 'bos' },
+  ],
+  'steveshutt': [
+    { season: '1972-1973', gp: 1, g: 0, a: 0, pts: 0, pm: -2, team: 'mtl' },
+    { season: '1974-1975', gp: 9, g: 1, a: 6, pts: 7, pm: 2, team: 'mtl' },
+    { season: '1976-1977', gp: 14, g: 8, a: 10, pts: 18, pm: 18, team: 'mtl' },
+    { season: '1977-1978', gp: 15, g: 9, a: 8, pts: 17, pm: 9, team: 'mtl' },
+    { season: '1978-1979', gp: 11, g: 4, a: 7, pts: 11, pm: 7, team: 'mtl' },
+  ],
+  'stevevickers': [
+    { season: '1972-1973', gp: 10, g: 5, a: 4, pts: 9, pm: 3, team: 'nyr' },
+    { season: '1973-1974', gp: 13, g: 4, a: 4, pts: 8, pm: 0, team: 'nyr' },
+    { season: '1974-1975', gp: 3, g: 2, a: 4, pts: 6, pm: 2, team: 'nyr' },
+    { season: '1978-1979', gp: 18, g: 5, a: 3, pts: 8, pm: 4, team: 'nyr' },
+    { season: '1979-1980', gp: 9, g: 2, a: 2, pts: 4, pm: 1, team: 'nyr' },
+  ],
+  'sylapps': [
+    { season: '1974-1975', gp: 9, g: 2, a: 3, pts: 5, pm: 0, team: 'pit' },
+    { season: '1975-1976', gp: 3, g: 0, a: 1, pts: 1, pm: -1, team: 'pit' },
+    { season: '1977-1978', gp: 2, g: 0, a: 1, pts: 1, pm: -3, team: 'lak' },
+    { season: '1978-1979', gp: 2, g: 1, a: 0, pts: 1, pm: -2, team: 'lak' },
+  ],
+  'tedgreen': [
+    { season: '1970-1971', gp: 7, g: 1, a: 0, pts: 1, pm: -1, team: 'bos' },
+    { season: '1971-1972', gp: 10, g: 0, a: 0, pts: 0, pm: -1, team: 'bos' },
+  ],
+  'tedirvine': [
+    { season: '1970-1971', gp: 12, g: 1, a: 2, pts: 3, pm: -5, team: 'nyr' },
+    { season: '1971-1972', gp: 16, g: 4, a: 5, pts: 9, pm: -2, team: 'nyr' },
+    { season: '1972-1973', gp: 10, g: 1, a: 3, pts: 4, pm: 1, team: 'nyr' },
+    { season: '1973-1974', gp: 13, g: 3, a: 5, pts: 8, pm: -1, team: 'nyr' },
+    { season: '1974-1975', gp: 3, g: 0, a: 1, pts: 1, pm: 1, team: 'nyr' },
+    { season: '1976-1977', gp: 3, g: 0, a: 0, pts: 0, pm: -2, team: 'stl' },
+  ],
+  'terrycrisp': [
+    { season: '1970-1971', gp: 6, g: 1, a: 0, pts: 1, pm: 3, team: 'stl' },
+    { season: '1971-1972', gp: 11, g: 1, a: 3, pts: 4, pm: -2, team: 'stl' },
+    { season: '1972-1973', gp: 11, g: 3, a: 2, pts: 5, pm: -1, team: 'phi' },
+    { season: '1974-1975', gp: 9, g: 2, a: 4, pts: 6, pm: 3, team: 'phi' },
+  ],
+  'terryharper': [
+    { season: '1970-1971', gp: 20, g: 0, a: 6, pts: 6, pm: 5, team: 'mtl' },
+    { season: '1977-1978', gp: 7, g: 0, a: 1, pts: 1, pm: -6, team: 'det' },
+    { season: '1979-1980', gp: 3, g: 0, a: 0, pts: 0, pm: 0, team: 'stl' },
+  ],
+  'terrymartin': [
+    { season: '1976-1977', gp: 3, g: 0, a: 2, pts: 2, pm: 0, team: 'buf' },
+    { season: '1977-1978', gp: 8, g: 2, a: 0, pts: 2, pm: -3, team: 'buf' },
+  ],
+  'terrymurray': [
+    { season: '1975-1976', gp: 6, g: 0, a: 1, pts: 1, pm: 2, team: 'phi' },
+  ],
+  'terryoreilly': [
+    { season: '1974-1975', gp: 3, g: 0, a: 0, pts: 0, pm: 1, team: 'bos' },
+    { season: '1975-1976', gp: 12, g: 3, a: 1, pts: 4, pm: -4, team: 'bos' },
+    { season: '1977-1978', gp: 15, g: 5, a: 10, pts: 15, pm: 11, team: 'bos' },
+    { season: '1978-1979', gp: 11, g: 0, a: 6, pts: 6, pm: 6, team: 'bos' },
+    { season: '1979-1980', gp: 10, g: 3, a: 6, pts: 9, pm: -2, team: 'bos' },
+  ],
+  'thomasgradin': [
+    { season: '1978-1979', gp: 3, g: 4, a: 1, pts: 5, pm: -1, team: 'van' },
+    { season: '1979-1980', gp: 4, g: 0, a: 2, pts: 2, pm: -2, team: 'van' },
+  ],
+  'tigerwilliams': [
+    { season: '1974-1975', gp: 7, g: 1, a: 3, pts: 4, pm: -2, team: 'tor' },
+    { season: '1975-1976', gp: 10, g: 0, a: 0, pts: 0, pm: -2, team: 'tor' },
+    { season: '1976-1977', gp: 9, g: 3, a: 6, pts: 9, pm: 3, team: 'tor' },
+  ],
+  'timecclestone': [
+    { season: '1973-1974', gp: 4, g: 0, a: 1, pts: 1, pm: -2, team: 'tor' },
+  ],
+  'timhorton': [
+    { season: '1970-1971', gp: 13, g: 1, a: 4, pts: 5, pm: 1, team: 'nyr' },
+  ],
+  'tombladon': [
+    { season: '1972-1973', gp: 11, g: 0, a: 4, pts: 4, pm: -3, team: 'phi' },
+    { season: '1973-1974', gp: 16, g: 4, a: 6, pts: 10, pm: 3, team: 'phi' },
+    { season: '1976-1977', gp: 10, g: 1, a: 3, pts: 4, pm: -4, team: 'phi' },
+    { season: '1977-1978', gp: 12, g: 0, a: 2, pts: 2, pm: -4, team: 'phi' },
+    { season: '1978-1979', gp: 7, g: 0, a: 4, pts: 4, pm: -7, team: 'pit' },
+  ],
+  'tomgorence': [
+    { season: '1978-1979', gp: 7, g: 3, a: 1, pts: 4, pm: -5, team: 'phi' },
+    { season: '1979-1980', gp: 15, g: 3, a: 3, pts: 6, pm: 6, team: 'phi' },
+  ],
+  'tomwilliams': [
+    { season: '1973-1974', gp: 5, g: 3, a: 1, pts: 4, pm: 2, team: 'lak' },
+    { season: '1975-1976', gp: 9, g: 2, a: 2, pts: 4, pm: 1, team: 'lak' },
+    { season: '1976-1977', gp: 9, g: 3, a: 4, pts: 7, pm: -3, team: 'lak' },
+  ],
+  'tonymckegney': [
+    { season: '1978-1979', gp: 2, g: 0, a: 1, pts: 1, pm: -1, team: 'buf' },
+    { season: '1979-1980', gp: 14, g: 3, a: 4, pts: 7, pm: 2, team: 'buf' },
+  ],
+  'tracypratt': [
+    { season: '1974-1975', gp: 3, g: 0, a: 0, pts: 0, pm: -4, team: 'van' },
+    { season: '1976-1977', gp: 4, g: 0, a: 0, pts: 0, pm: 0, team: 'tor' },
+  ],
+  'ulfnilsson': [
+    { season: '1978-1979', gp: 2, g: 0, a: 0, pts: 0, pm: -1, team: 'nyr' },
+    { season: '1979-1980', gp: 9, g: 0, a: 6, pts: 6, pm: 1, team: 'nyr' },
+  ],
+  'valfonteyne': [
+    { season: '1971-1972', gp: 4, g: 0, a: 0, pts: 0, pm: -2, team: 'pit' },
+  ],
+  'vichadfield': [
+    { season: '1970-1971', gp: 13, g: 8, a: 5, pts: 13, pm: 6, team: 'nyr' },
+    { season: '1972-1973', gp: 9, g: 2, a: 2, pts: 4, pm: 2, team: 'nyr' },
+    { season: '1973-1974', gp: 6, g: 1, a: 0, pts: 1, pm: 0, team: 'nyr' },
+    { season: '1974-1975', gp: 9, g: 4, a: 2, pts: 6, pm: -2, team: 'pit' },
+    { season: '1975-1976', gp: 3, g: 1, a: 0, pts: 1, pm: -2, team: 'pit' },
+  ],
+  'vicvenasky': [
+    { season: '1975-1976', gp: 9, g: 0, a: 1, pts: 1, pm: -2, team: 'lak' },
+    { season: '1976-1977', gp: 9, g: 1, a: 4, pts: 5, pm: -1, team: 'lak' },
+    { season: '1977-1978', gp: 1, g: 0, a: 0, pts: 0, pm: -1, team: 'lak' },
+    { season: '1978-1979', gp: 2, g: 0, a: 0, pts: 0, pm: 0, team: 'lak' },
+  ],
+  'václavnedomanský': [
+    { season: '1977-1978', gp: 7, g: 3, a: 5, pts: 8, pm: -5, team: 'det' },
+  ],
+  'waltmckechnie': [
+    { season: '1978-1979', gp: 6, g: 4, a: 3, pts: 7, pm: 4, team: 'tor' },
+  ],
+  'walttkaczuk': [
+    { season: '1970-1971', gp: 13, g: 1, a: 5, pts: 6, pm: -3, team: 'nyr' },
+    { season: '1971-1972', gp: 16, g: 4, a: 6, pts: 10, pm: 4, team: 'nyr' },
+    { season: '1972-1973', gp: 10, g: 7, a: 2, pts: 9, pm: 4, team: 'nyr' },
+    { season: '1973-1974', gp: 13, g: 0, a: 5, pts: 5, pm: 3, team: 'nyr' },
+    { season: '1974-1975', gp: 3, g: 1, a: 2, pts: 3, pm: 1, team: 'nyr' },
+    { season: '1978-1979', gp: 18, g: 4, a: 7, pts: 11, pm: 8, team: 'nyr' },
+    { season: '1979-1980', gp: 7, g: 0, a: 1, pts: 1, pm: -1, team: 'nyr' },
+  ],
+  'waynebabych': [
+    { season: '1979-1980', gp: 3, g: 1, a: 2, pts: 3, pm: -1, team: 'stl' },
+  ],
+  'waynebianchin': [
+    { season: '1976-1977', gp: 3, g: 0, a: 1, pts: 1, pm: -1, team: 'pit' },
+  ],
+  'waynecarleton': [
+    { season: '1970-1971', gp: 4, g: 0, a: 0, pts: 0, pm: -5, team: 'bos' },
+  ],
+  'waynecashman': [
+    { season: '1970-1971', gp: 7, g: 3, a: 2, pts: 5, pm: 1, team: 'bos' },
+    { season: '1972-1973', gp: 5, g: 1, a: 1, pts: 2, pm: -5, team: 'bos' },
+    { season: '1973-1974', gp: 16, g: 5, a: 9, pts: 14, pm: -2, team: 'bos' },
+    { season: '1974-1975', gp: 1, g: 0, a: 2, pts: 2, pm: 1, team: 'bos' },
+    { season: '1976-1977', gp: 14, g: 1, a: 8, pts: 9, pm: 3, team: 'bos' },
+    { season: '1978-1979', gp: 10, g: 4, a: 5, pts: 9, pm: -3, team: 'bos' },
+    { season: '1979-1980', gp: 10, g: 3, a: 3, pts: 6, pm: -3, team: 'bos' },
+  ],
+  'wayneconnelly': [
+    { season: '1970-1971', gp: 6, g: 2, a: 1, pts: 3, pm: -1, team: 'stl' },
+  ],
+  'waynedillon': [
+    { season: '1977-1978', gp: 3, g: 0, a: 1, pts: 1, pm: -2, team: 'nyr' },
+  ],
+  'waynemerrick': [
+    { season: '1972-1973', gp: 5, g: 0, a: 1, pts: 1, pm: -2, team: 'stl' },
+    { season: '1977-1978', gp: 7, g: 1, a: 0, pts: 1, pm: -1, team: 'nyi' },
+    { season: '1978-1979', gp: 10, g: 2, a: 3, pts: 5, pm: -1, team: 'nyi' },
+    { season: '1979-1980', gp: 21, g: 2, a: 4, pts: 6, pm: -9, team: 'nyi' },
+  ],
+  'waynestephenson': [
+    { season: '1972-1973', gp: 3, w: 2, l: 31, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'stl' },
+    { season: '1975-1976', gp: 8, w: 9, l: 17, sv_pct: 0.0, gaa: 0.0, so: 2, team: 'phi' },
+    { season: '1976-1977', gp: 9, w: 11, l: 11, sv_pct: 2.0, gaa: 3.0, so: 1, team: 'phi' },
+    { season: '1978-1979', gp: 4, w: 3, l: 18, sv_pct: 1.0, gaa: 1.0, so: 0, team: 'phi' },
+  ],
+  'waynethomas': [
+    { season: '1975-1976', gp: 10, w: 13, l: 15, sv_pct: 2.0, gaa: 1.0, so: 2, team: 'tor' },
+    { season: '1976-1977', gp: 4, w: 11, l: 12, sv_pct: 1.0, gaa: 0.0, so: 0, team: 'tor' },
+    { season: '1976-1977', gp: 4, w: 3, l: 19, sv_pct: 0.0, gaa: 0.0, so: 1, team: 'tor' },
+    { season: '1977-1978', gp: 1, w: 1, l: 10, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'nyr' },
+    { season: '1977-1978', gp: 1, w: 0, l: 23, sv_pct: 0.0, gaa: 0.0, so: 0, team: 'nyr' },
+  ],
+  'wilfpaiement': [
+    { season: '1979-1980', gp: 3, g: 0, a: 2, pts: 2, pm: 0, team: 'tor' },
+  ],
+  'williebrossart': [
+    { season: '1973-1974', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'tor' },
+  ],
+  'yvancournoyer': [
+    { season: '1970-1971', gp: 20, g: 10, a: 12, pts: 22, pm: 14, team: 'mtl' },
+    { season: '1971-1972', gp: 6, g: 2, a: 1, pts: 3, pm: 0, team: 'mtl' },
+    { season: '1972-1973', gp: 17, g: 15, a: 10, pts: 25, pm: 6, team: 'mtl' },
+    { season: '1973-1974', gp: 6, g: 5, a: 2, pts: 7, pm: -1, team: 'mtl' },
+    { season: '1974-1975', gp: 11, g: 5, a: 6, pts: 11, pm: 5, team: 'mtl' },
+    { season: '1975-1976', gp: 13, g: 3, a: 6, pts: 9, pm: 1, team: 'mtl' },
+    { season: '1977-1978', gp: 15, g: 7, a: 4, pts: 11, pm: 7, team: 'mtl' },
+  ],
+  'yvanjoly': [
+    { season: '1979-1980', gp: 1, g: 0, a: 0, pts: 0, pm: 0, team: 'mtl' },
+  ],
+  'yvonlambert': [
+    { season: '1973-1974', gp: 5, g: 0, a: 0, pts: 0, pm: -2, team: 'mtl' },
+    { season: '1974-1975', gp: 11, g: 4, a: 2, pts: 6, pm: -1, team: 'mtl' },
+    { season: '1976-1977', gp: 14, g: 3, a: 3, pts: 6, pm: 5, team: 'mtl' },
+    { season: '1979-1980', gp: 10, g: 8, a: 4, pts: 12, pm: 8, team: 'mtl' },
+  ],
+};
