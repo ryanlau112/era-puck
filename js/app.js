@@ -167,7 +167,7 @@ function render() {
     <div class="footer">
       Era Puck is an unofficial fan project and is not affiliated with, endorsed by, or licensed by the NHL or any of its teams. Player names and statistics are historical public record used for informational and entertainment purposes only.
     </div>
-    <div class="version">v1.0.0</div>
+    <div class="version">v1.1.1</div>
 
     <div class="modal-overlay" id="howToModal">
       <div class="modal">
@@ -196,7 +196,7 @@ function howToContent() {
     ['Era Diversity', 'To simulate, your lineup must include at least one player from each decade: <strong>60s, 70s, 80s, 90s, 2000s, 2010s</strong>.'],
     ['Positional Fit', 'Natural position = no penalty. One slot off = -10%. Way out of position = -25%. <strong>FLEX</strong> elites can play anywhere.'],
     ['Era Modifier', 'Players perform best in their home decade. Penalties grow the further they are from their era — old-school legends struggle more in modern sims.'],
-    ['Special Tags', '<strong>OFF_ANCHOR</strong> boosts scoring. <strong>DEF_ANCHOR</strong> boosts defense. <strong>TIMELESS</strong> and <strong>CHAMPION</strong> get extra boosts.'],
+    ['Archetypes', 'Players are labeled by role (<strong>Offensive</strong>, <strong>Defensive</strong>, <strong>Two-Way</strong>, <strong>Enforcer</strong>) based on their season profile. Labels do not directly change attributes.'],
     ['Chase 82-0', 'Simulate a full 82-game NHL season. Your team rating (goals, assists, plus/minus, save %, GAA) determines wins. Can you go perfect?'],
   ];
   return rules.map(([title, text], i) => `
